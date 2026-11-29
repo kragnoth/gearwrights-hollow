@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Incision: Eroded Yard replaced by Crimson Forest (needs kskills_perks 1.3.0); its gore growths now appear as flesh pockets in Crimson Forest and Soul Sand Valley with Purger/See/Seer. No more roof-piercing pillars, Thumps or Mooch.
 - Cog & Cultivar 0.2.17. Hallmarked: appraisal on. Tarbound anti-magnet radius 4. Champion/elite mobs drop Hallmarked parcels.
 - Nether research stations now stand on cavern floors instead of inside or on top of the netherrack.
 - Nether foundry no longer leaves invisible structure-void blocks in the world.
