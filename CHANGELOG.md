@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+- Cog & Cultivar 0.2.17. Hallmarked: appraisal on. Tarbound anti-magnet radius 4. Champion/elite mobs drop Hallmarked parcels.
+- Nether research stations now stand on cavern floors instead of inside or on top of the netherrack.
 - Nether foundry no longer leaves invisible structure-void blocks in the world.
 
 ## 1.0.7 Alpha (2026-11-26)
