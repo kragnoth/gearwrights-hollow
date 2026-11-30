@@ -1,6 +1,13 @@
 # Changelog
 
-## Unreleased
+## 1.0.0 Beta (2026-11-30)
+First beta. All of Kragnoth's mods in the pack are now released on CurseForge.
+- Added Blightworks (Create-powered mob farms) and Kragnoth's Creative Engineering.
+- Updated Cog & Cultivar 0.2.21 and Kragnoth's Skill Perks 1.3.1.
+- Quest fixes: Tar and Spirits' Someone Was Here, A Coin for the Box, Dead Air and The Sexton's Count now complete on
+  reaching the structure (they waited for Tarbound advancements whose structures this pack replaces); Derelict
+  Conservatory can be completed again (Cog & Cultivar's conservatories generate, new chunks only).
+- Configs from the beta playtest instance; Neko's Deer Creeper resource pack enabled.
 - Neko's Deer Creeper gets an Excalibur-style recolour (kubejs/assets).
 - Crop Growth perk now also speeds Cog & Cultivar trellis crops, My Nether's Delight crops and fungus colonies (kskills_perks growable tag, in kubejs/data).
 - Incision: Eroded Yard replaced by Crimson Forest (needs kskills_perks 1.3.0); its gore growths now appear as flesh pockets in Crimson Forest and Soul Sand Valley with Purger/See/Seer. No more roof-piercing pillars, Thumps or Mooch.
