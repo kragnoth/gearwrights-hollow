@@ -33,7 +33,11 @@ NEW = {
  'xo_f_vein_f_reach': ('Seam Sense × Spadework', None, None, dict(shovel=.05)), 'xo_f_reach_f_luck': ("Spadework × Prospector's Luck", None, None, dict(shovel=.05)),
 }
 # not reach, but a stat its branch cannot feel: luck does nothing for crops, and little for a mage
-WEAK = {'i_till': dict(fortune=.05), 'xo_i_till_i_tinker': dict(fortune=.03), 'xo_h35_a_i_till': dict(fortune=.03), 'o_travel': dict(sigil=2), 'o_spoke': dict(sigil=3)}
+WEAK = {'i_till': dict(fortune=.05), 'xo_i_till_i_tinker': dict(fortune=.03), 'xo_h35_a_i_till': dict(fortune=.03), 'o_travel': dict(sigil=2), 'o_spoke': dict(sigil=3),
+ 'f_ring_d': dict(fortune=.03), 'f_frag': dict(fortune=.05), 'f_frag_n': dict(fortune=.1), 'x_seam_29': dict(fortune=.04), 'h29_n': dict(fortune=.06),
+ 'o_root': dict(sigil=2), 'o_gate': dict(sigil=4), 'x_seam_34': dict(sigil=2), 'h34_n': dict(sigil=3), 'x_seam_35': dict(sigil=2), 'h35_n': dict(sigil=3), 'arc_oi_a': dict(sigil=4)}
+# two skills with one name each
+NAME = {'w_ring_d': 'Red Edge', 'd_ring_e': 'Flat Flight'}
 
 def swap(v, gone, fx, words):
     rs = v['rewards']; at = next((i for i, r in enumerate(rs) if gone(r['data'].get('attribute', ''))), None)
@@ -60,6 +64,8 @@ for k, (name, flavour, icon, fx) in NEW.items():
         e = v['extra_description']; q = next((p for p in e if isinstance(p, dict) and p.get('italic')), None)
         q['text'] = flavour + '\n'
 for k, fx in WEAK.items(): n += swap(d[k], lambda a: a == M + 'generic.luck', fx, ('Luck',))
+for k, t in NAME.items():
+    if d[k]['title']['text'] != t: d[k]['title']['text'] = t; n += 1
 s = json.dumps(d)
 assert '_interaction_range' not in s and 'Reach' not in s.replace("Reaching", ''), 'reach left over'
 raw = open(P).read(); ind = '\t' if '\n\t' in raw else 2 if '\n  "' in raw else None
