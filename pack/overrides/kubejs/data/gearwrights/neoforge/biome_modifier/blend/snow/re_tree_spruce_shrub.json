@@ -1,0 +1,18 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:snowy_taiga",
+    "minecraft:grove",
+    "regions_unexplored:cold_boreal_taiga",
+    "regions_unexplored:frozen_pine_taiga",
+    "regions_unexplored:cold_deciduous_forest",
+    "regions_unexplored:icy_heights",
+    "environmental:snowy_pine_barrens",
+    "environmental:snowy_old_growth_pine_barrens",
+    "windswept:snowy_pine_barrens",
+    "windswept:snowy_chestnut_forest",
+    "atmospheric:kousa_jungle"
+  ],
+  "features": "gearwrights:blend/snow/re_tree_spruce_shrub",
+  "step": "vegetal_decoration"
+}

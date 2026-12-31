@@ -1,0 +1,17 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:bamboo_jungle",
+    "regions_unexplored:rainforest",
+    "regions_unexplored:sparse_rainforest",
+    "regions_unexplored:tropics",
+    "regions_unexplored:eucalyptus_forest",
+    "regions_unexplored:bamboo_forest",
+    "atmospheric:rainforest",
+    "atmospheric:rainforest_basin",
+    "atmospheric:sparse_rainforest",
+    "atmospheric:sparse_rainforest_basin"
+  ],
+  "features": "gearwrights:blend/tropic/re_tree_palm_shrub",
+  "step": "vegetal_decoration"
+}

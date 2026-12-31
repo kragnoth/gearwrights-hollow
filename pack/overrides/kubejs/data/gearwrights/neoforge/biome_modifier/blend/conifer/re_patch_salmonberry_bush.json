@@ -1,0 +1,26 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:taiga",
+    "minecraft:old_growth_pine_taiga",
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:windswept_forest",
+    "minecraft:windswept_hills",
+    "regions_unexplored:pine_taiga",
+    "regions_unexplored:boreal_taiga",
+    "regions_unexplored:golden_boreal_taiga",
+    "regions_unexplored:old_growth_boreal_taiga",
+    "regions_unexplored:old_growth_golden_boreal_taiga",
+    "regions_unexplored:blackwood_taiga",
+    "regions_unexplored:pine_slopes",
+    "regions_unexplored:mountains",
+    "regions_unexplored:towering_cliffs",
+    "environmental:pine_barrens",
+    "environmental:old_growth_pine_barrens",
+    "environmental:pine_slopes",
+    "windswept:pine_barrens",
+    "atmospheric:hot_springs"
+  ],
+  "features": "gearwrights:blend/conifer/re_patch_salmonberry_bush",
+  "step": "vegetal_decoration"
+}

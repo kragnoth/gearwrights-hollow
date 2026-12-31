@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "environmental:blossom_woods"
+  ],
+  "features": "gearwrights:blend/edge/environmental_plum_tree_blossom_woods",
+  "step": "vegetal_decoration"
+}

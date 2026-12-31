@@ -1,0 +1,25 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:plains",
+    "minecraft:sunflower_plains",
+    "minecraft:meadow",
+    "regions_unexplored:grassland",
+    "regions_unexplored:prairie",
+    "regions_unexplored:barley_fields",
+    "regions_unexplored:clover_plains",
+    "regions_unexplored:flower_fields",
+    "regions_unexplored:highland_fields",
+    "regions_unexplored:poppy_fields",
+    "regions_unexplored:rocky_meadow",
+    "regions_unexplored:shrubland",
+    "regions_unexplored:chalk_cliffs",
+    "regions_unexplored:pumpkin_fields",
+    "windswept:lavender_fields",
+    "windswept:lavender_hills",
+    "environmental:blossom_valleys",
+    "autumnity:pumpkin_fields"
+  ],
+  "features": "gearwrights:blend/meadow/en_patch_giant_tall_grass_plains",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,14 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:baobab_savanna",
+    "regions_unexplored:steppe",
+    "regions_unexplored:dry_bushland",
+    "windswept:flowering_savanna",
+    "atmospheric:aspen_parkland",
+    "atmospheric:laurel_forest",
+    "atmospheric:grimwoods"
+  ],
+  "features": "gearwrights:blend/savanna/re_tree_acacia_shrub",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "autumnity:maple_forest"
+  ],
+  "features": "gearwrights:blend/edge/autumnity_maple_forest_vegetation",
+  "step": "vegetal_decoration"
+}

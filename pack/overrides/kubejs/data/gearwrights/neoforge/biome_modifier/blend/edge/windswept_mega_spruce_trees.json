@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "windswept:pine_barrens",
+    "windswept:snowy_pine_barrens"
+  ],
+  "features": "gearwrights:blend/edge/windswept_mega_spruce_trees",
+  "step": "vegetal_decoration"
+}

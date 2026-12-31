@@ -1,0 +1,15 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:jungle",
+    "minecraft:bamboo_jungle",
+    "minecraft:sparse_jungle",
+    "regions_unexplored:rainforest",
+    "regions_unexplored:sparse_rainforest",
+    "regions_unexplored:tropics",
+    "regions_unexplored:eucalyptus_forest",
+    "regions_unexplored:bamboo_forest"
+  ],
+  "features": "gearwrights:blend/tropic/at_passion_vines",
+  "step": "vegetal_decoration"
+}

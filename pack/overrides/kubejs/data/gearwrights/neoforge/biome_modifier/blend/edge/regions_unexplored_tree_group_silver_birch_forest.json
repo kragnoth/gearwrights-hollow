@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:silver_birch_forest"
+  ],
+  "features": "gearwrights:blend/edge/regions_unexplored_tree_group_silver_birch_forest",
+  "step": "vegetal_decoration"
+}

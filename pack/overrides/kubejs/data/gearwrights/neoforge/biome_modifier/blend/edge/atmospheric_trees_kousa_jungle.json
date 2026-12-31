@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "atmospheric:kousa_jungle"
+  ],
+  "features": "gearwrights:blend/edge/atmospheric_trees_kousa_jungle",
+  "step": "vegetal_decoration"
+}

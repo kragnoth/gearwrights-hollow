@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:swamp",
+    "minecraft:mangrove_swamp",
+    "regions_unexplored:fen",
+    "regions_unexplored:bayou",
+    "regions_unexplored:old_growth_bayou",
+    "regions_unexplored:fungal_fen"
+  ],
+  "features": "gearwrights:blend/wet/re_tree_cypress",
+  "step": "vegetal_decoration"
+}

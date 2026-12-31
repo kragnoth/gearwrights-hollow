@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "atmospheric:hot_springs"
+  ],
+  "features": "gearwrights:blend/edge/minecraft_trees_taiga",
+  "step": "vegetal_decoration"
+}

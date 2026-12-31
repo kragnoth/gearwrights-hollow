@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "autumnity:pumpkin_fields"
+  ],
+  "features": "gearwrights:blend/edge/autumnity_pumpkin_fields_vegetation",
+  "step": "vegetal_decoration"
+}

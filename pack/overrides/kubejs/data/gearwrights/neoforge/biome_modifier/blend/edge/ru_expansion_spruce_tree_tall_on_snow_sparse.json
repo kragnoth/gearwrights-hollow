@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:grove"
+  ],
+  "features": "gearwrights:blend/edge/ru_expansion_spruce_tree_tall_on_snow_sparse",
+  "step": "vegetal_decoration"
+}

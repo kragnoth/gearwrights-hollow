@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "atmospheric:grimwoods"
+  ],
+  "features": "gearwrights:blend/edge/atmospheric_trees_grimwoods",
+  "step": "vegetal_decoration"
+}

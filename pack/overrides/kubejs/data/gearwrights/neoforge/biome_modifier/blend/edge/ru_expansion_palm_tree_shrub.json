@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:jungle",
+    "minecraft:sparse_jungle"
+  ],
+  "features": "gearwrights:blend/edge/ru_expansion_palm_tree_shrub",
+  "step": "vegetal_decoration"
+}

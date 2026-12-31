@@ -1,0 +1,22 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:desert",
+    "minecraft:badlands",
+    "minecraft:eroded_badlands",
+    "minecraft:wooded_badlands",
+    "regions_unexplored:joshua_desert",
+    "regions_unexplored:saguaro_desert",
+    "regions_unexplored:outback",
+    "regions_unexplored:dry_bushland",
+    "regions_unexplored:arid_mountains",
+    "atmospheric:dunes",
+    "atmospheric:flourishing_dunes",
+    "atmospheric:rocky_dunes",
+    "atmospheric:petrified_dunes",
+    "atmospheric:scrubland",
+    "atmospheric:spiny_thicket"
+  ],
+  "features": "gearwrights:blend/desert/re_tree_joshua_small",
+  "step": "vegetal_decoration"
+}

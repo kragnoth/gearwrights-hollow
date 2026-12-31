@@ -1,0 +1,18 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:maple_forest",
+    "regions_unexplored:windswept_maple_forest",
+    "regions_unexplored:temperate_grove",
+    "regions_unexplored:autumnal_maple_forest",
+    "regions_unexplored:pumpkin_fields",
+    "regions_unexplored:golden_boreal_taiga",
+    "regions_unexplored:old_growth_golden_boreal_taiga",
+    "autumnity:maple_forest",
+    "autumnity:pumpkin_fields",
+    "windswept:chestnut_forest",
+    "minecraft:dappled_forest"
+  ],
+  "features": "gearwrights:blend/autumn/au_red_maple_tree_fallen_leaves_bees_0002",
+  "step": "vegetal_decoration"
+}

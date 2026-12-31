@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:autumnal_maple_forest",
+    "regions_unexplored:pumpkin_fields"
+  ],
+  "features": "gearwrights:blend/edge/regions_unexplored_tree_group_autumnal_maple_forest",
+  "step": "vegetal_decoration"
+}

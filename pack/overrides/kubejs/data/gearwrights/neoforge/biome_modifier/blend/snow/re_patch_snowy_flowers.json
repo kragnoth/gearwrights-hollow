@@ -1,0 +1,16 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:cold_boreal_taiga",
+    "regions_unexplored:frozen_tundra",
+    "regions_unexplored:tundra",
+    "environmental:snowy_pine_barrens",
+    "environmental:snowy_old_growth_pine_barrens",
+    "windswept:snowy_pine_barrens",
+    "windswept:snowy_chestnut_forest",
+    "windswept:tundra",
+    "atmospheric:kousa_jungle"
+  ],
+  "features": "gearwrights:blend/snow/re_patch_snowy_flowers",
+  "step": "vegetal_decoration"
+}

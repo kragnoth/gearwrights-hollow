@@ -1,0 +1,14 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:cherry_grove",
+    "regions_unexplored:magnolia_woodland",
+    "regions_unexplored:wisteria_grove",
+    "regions_unexplored:mauve_hills",
+    "regions_unexplored:rocky_meadow",
+    "environmental:blossom_woods",
+    "windswept:lavender_hills"
+  ],
+  "features": "gearwrights:blend/blossom/en_flower_white_lotus",
+  "step": "vegetal_decoration"
+}

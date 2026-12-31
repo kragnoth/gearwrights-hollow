@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "atmospheric:spiny_thicket"
+  ],
+  "features": "gearwrights:blend/edge/atmospheric_trees_spiny_thicket",
+  "step": "vegetal_decoration"
+}

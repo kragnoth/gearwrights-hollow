@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased (beta/blended-biomes)
+Needs a new world. Everything in beta/worldbuilding, plus:
+- Biomes from different mods run into each other. 96 biomes borrow plants, shrubs and ground cover from similar biomes of other mods, in drifts rather than evenly, and trees spill a chunk or two over a shared border. Marshes, tundra and snowy plains borrow no trees.
+- Grass and leaf colours fade over a wider strip between biomes (biome blend 5).
+- Made by tools/worldgen/blend_biomes.py; run it again after adding or updating biome mods.
+
 ## Unreleased (beta/worldbuilding)
 - Kragnoth's mods updated: Blightworks 1.3.0.2, Cog & Cultivar 0.2.28, Hallmarked 1.23.5, Skill Perks 1.8.0, Mob Rules 0.7.2, Rust & Rebar 3.6.2.5, Tarbound 0.68.0, Wasteland Visions 0.24.7, Workbench Wisdom 2.0.7 (as jars until they are on CurseForge).
 - Marks of the Maker: the inlay, Seal and Ashen Altar quests now say what to use, on which gear and at what odds; four new quests (two inlays, armour inlays, tempering, sealing). Inlays, Unappraised finds and tempering complete by doing them instead of ticking a box.

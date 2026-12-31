@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:snowy_taiga",
+    "minecraft:taiga"
+  ],
+  "features": "gearwrights:blend/edge/ru_expansion_pine_tree_tall_sparse",
+  "step": "vegetal_decoration"
+}

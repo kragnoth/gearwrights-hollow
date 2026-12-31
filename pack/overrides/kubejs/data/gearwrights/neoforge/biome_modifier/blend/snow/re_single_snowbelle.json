@@ -1,0 +1,20 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:snowy_taiga",
+    "minecraft:grove",
+    "minecraft:snowy_plains",
+    "regions_unexplored:frozen_pine_taiga",
+    "regions_unexplored:icy_heights",
+    "regions_unexplored:frozen_tundra",
+    "regions_unexplored:tundra",
+    "environmental:snowy_pine_barrens",
+    "environmental:snowy_old_growth_pine_barrens",
+    "windswept:snowy_pine_barrens",
+    "windswept:snowy_chestnut_forest",
+    "windswept:tundra",
+    "atmospheric:kousa_jungle"
+  ],
+  "features": "gearwrights:blend/snow/re_single_snowbelle",
+  "step": "vegetal_decoration"
+}

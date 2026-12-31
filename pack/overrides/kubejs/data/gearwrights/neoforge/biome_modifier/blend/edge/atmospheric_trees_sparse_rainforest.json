@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "atmospheric:sparse_rainforest"
+  ],
+  "features": "gearwrights:blend/edge/atmospheric_trees_sparse_rainforest",
+  "step": "vegetal_decoration"
+}

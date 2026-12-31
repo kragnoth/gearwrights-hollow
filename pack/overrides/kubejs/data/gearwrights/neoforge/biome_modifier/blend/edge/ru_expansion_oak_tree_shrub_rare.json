@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:plains",
+    "minecraft:sunflower_plains"
+  ],
+  "features": "gearwrights:blend/edge/ru_expansion_oak_tree_shrub_rare",
+  "step": "vegetal_decoration"
+}

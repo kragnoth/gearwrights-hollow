@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "windswept:flowering_savanna"
+  ],
+  "features": "gearwrights:blend/edge/windswept_windswept_savanna_trees",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,15 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:jungle",
+    "minecraft:bamboo_jungle",
+    "minecraft:sparse_jungle",
+    "regions_unexplored:bamboo_forest",
+    "atmospheric:rainforest",
+    "atmospheric:rainforest_basin",
+    "atmospheric:sparse_rainforest",
+    "atmospheric:sparse_rainforest_basin"
+  ],
+  "features": "gearwrights:blend/tropic/re_patch_elephant_ear_sparse",
+  "step": "vegetal_decoration"
+}

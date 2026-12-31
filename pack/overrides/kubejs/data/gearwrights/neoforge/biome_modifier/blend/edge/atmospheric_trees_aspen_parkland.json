@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "atmospheric:aspen_parkland"
+  ],
+  "features": "gearwrights:blend/edge/atmospheric_trees_aspen_parkland",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:savanna",
+    "minecraft:savanna_plateau",
+    "minecraft:windswept_savanna"
+  ],
+  "features": "gearwrights:blend/edge/ru_expansion_acacia_shrub",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "environmental:pine_slopes"
+  ],
+  "features": "gearwrights:blend/edge/environmental_trees_pine_slopes",
+  "step": "vegetal_decoration"
+}

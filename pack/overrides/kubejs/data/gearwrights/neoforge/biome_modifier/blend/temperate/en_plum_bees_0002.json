@@ -1,0 +1,26 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:forest",
+    "minecraft:flower_forest",
+    "minecraft:birch_forest",
+    "minecraft:old_growth_birch_forest",
+    "minecraft:dark_forest",
+    "minecraft:dappled_forest",
+    "regions_unexplored:deciduous_forest",
+    "regions_unexplored:old_growth_forest",
+    "regions_unexplored:silver_birch_forest",
+    "regions_unexplored:temperate_grove",
+    "regions_unexplored:maple_forest",
+    "regions_unexplored:windswept_maple_forest",
+    "regions_unexplored:willow_forest",
+    "regions_unexplored:orchard",
+    "regions_unexplored:shrubland",
+    "regions_unexplored:magnolia_woodland",
+    "regions_unexplored:autumnal_maple_forest",
+    "autumnity:maple_forest",
+    "windswept:chestnut_forest"
+  ],
+  "features": "gearwrights:blend/temperate/en_plum_bees_0002",
+  "step": "vegetal_decoration"
+}

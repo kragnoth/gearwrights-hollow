@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:birch_forest"
+  ],
+  "features": "gearwrights:blend/edge/ru_expansion_birch_tree_aspen_dense",
+  "step": "vegetal_decoration"
+}

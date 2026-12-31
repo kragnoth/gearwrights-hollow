@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "windswept:chestnut_forest",
+    "windswept:snowy_chestnut_forest"
+  ],
+  "features": "gearwrights:blend/edge/windswept_chestnut_trees",
+  "step": "vegetal_decoration"
+}

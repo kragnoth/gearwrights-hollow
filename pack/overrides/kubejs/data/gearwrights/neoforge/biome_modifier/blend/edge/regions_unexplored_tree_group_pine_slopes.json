@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:pine_slopes"
+  ],
+  "features": "gearwrights:blend/edge/regions_unexplored_tree_group_pine_slopes",
+  "step": "vegetal_decoration"
+}

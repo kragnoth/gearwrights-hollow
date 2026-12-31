@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:sparse_rainforest"
+  ],
+  "features": "gearwrights:blend/edge/regions_unexplored_tree_group_sparse_rainforest",
+  "step": "vegetal_decoration"
+}

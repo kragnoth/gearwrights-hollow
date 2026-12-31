@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:dark_forest"
+  ],
+  "features": "gearwrights:blend/edge/ru_expansion_big_oak_tree_sparse",
+  "step": "vegetal_decoration"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:mangrove_swamp"
+  ],
+  "features": "gearwrights:blend/edge/minecraft_trees_mangrove",
+  "step": "vegetal_decoration"
+}

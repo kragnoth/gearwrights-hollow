@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:highland_fields"
+  ],
+  "features": "gearwrights:blend/edge/regions_unexplored_tree_group_highland_fields",
+  "step": "vegetal_decoration"
+}

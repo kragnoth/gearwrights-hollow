@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "environmental:marsh"
+  ],
+  "features": "gearwrights:blend/edge/environmental_trees_marsh",
+  "step": "vegetal_decoration"
+}

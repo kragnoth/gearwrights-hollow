@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:river",
+    "regions_unexplored:muddy_river",
+    "regions_unexplored:cold_river",
+    "minecraft:swamp",
+    "regions_unexplored:willow_forest"
+  ],
+  "features": "gearwrights:blend/bank/en_cattails",
+  "step": "vegetal_decoration"
+}

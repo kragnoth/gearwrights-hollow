@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "atmospheric:laurel_forest"
+  ],
+  "features": "gearwrights:blend/edge/atmospheric_trees_laurel_forest_large",
+  "step": "vegetal_decoration"
+}

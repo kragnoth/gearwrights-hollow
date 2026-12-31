@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "environmental:blossom_valleys"
+  ],
+  "features": "gearwrights:blend/edge/environmental_pine_trees_blossom_valleys",
+  "step": "vegetal_decoration"
+}

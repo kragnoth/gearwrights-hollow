@@ -1,0 +1,16 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "regions_unexplored:maple_forest",
+    "regions_unexplored:autumnal_maple_forest",
+    "regions_unexplored:pumpkin_fields",
+    "regions_unexplored:golden_boreal_taiga",
+    "regions_unexplored:old_growth_golden_boreal_taiga",
+    "autumnity:maple_forest",
+    "autumnity:pumpkin_fields",
+    "windswept:chestnut_forest",
+    "minecraft:dappled_forest"
+  ],
+  "features": "gearwrights:blend/autumn/re_patch_purple_coneflower",
+  "step": "vegetal_decoration"
+}

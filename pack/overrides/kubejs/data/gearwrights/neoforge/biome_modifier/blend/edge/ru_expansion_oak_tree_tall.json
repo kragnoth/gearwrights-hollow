@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:forest"
+  ],
+  "features": "gearwrights:blend/edge/ru_expansion_oak_tree_tall",
+  "step": "vegetal_decoration"
+}
