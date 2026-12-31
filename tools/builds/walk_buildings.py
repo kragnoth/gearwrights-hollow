@@ -3,15 +3,27 @@
 buildings.py <walk program> <shapes.txt> <data folder>... [-v] [-only=text]     later folders win; shapes.txt holds the game's own collision boxes"""
 import sys, os, glob, re, math, collections, subprocess, tempfile, struct, json
 sys.dont_write_bytecode = True
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import nbtio
-from road_beds import state, text
+def state(t):
+    n, _, p = t.partition('['); s = {'Name': n}
+    if p: s['Properties'] = dict(kv.split('=') for kv in p[:-1].split(','))
+    return s
+def text(s): return s['Name'] + ('[' + ','.join(f'{k}={v}' for k, v in sorted(s['Properties'].items())) + ']' if s.get('Properties') else '')
 from concurrent.futures import ProcessPoolExecutor
 A = [a for a in sys.argv[1:] if a[0] != '-']; PROG, SHAPES, DATA = A[0], A[1], A[2:]; VERB = '-v' in sys.argv
 ONLY = next((a[6:] for a in sys.argv if a.startswith('-only=')), '')
 THING = re.compile(r'(_bed|:chest|trapped_chest|barrel|crafting_table|lectern|smoker|:furnace|blast_furnace|loom|stonecutter|composter|cauldron|brewing_stand|grindstone|smithing_table|fletching_table|cartography_table|bell|waystone)$')
 DIR = {'north': (0, -1), 'south': (0, 1), 'west': (-1, 0), 'east': (1, 0)}
 M = 4; AIR = 'minecraft:air'
+
+DEF = json.load(open(os.path.join(os.path.dirname(os.path.abspath(SHAPES)), 'defaults.json')))
+def full(t):
+    """a state with the properties it leaves out"""
+    n, _, p = t.partition('['); d = DEF.get(n, n)
+    if '[' not in d: return n
+    q = dict(k.split('=') for k in d[d.index('[') + 1:-1].split(',')); q.update(k.split('=') for k in p[:-1].split(',') if k)
+    return n + '[' + ','.join(f'{k}={v}' for k, v in sorted(q.items())) + ']'
 
 def check(job):
     rel, path = job; n = nbtio.load(path); X, Y, Z = n['size']; g = {}; start = None
@@ -21,7 +33,7 @@ def check(job):
             if t['name'] == 'minecraft:building_entrance': start = tuple(b['pos'])
             s = state(t['final_state'])
         if s['Name'] == 'minecraft:structure_void': continue
-        g[tuple(b['pos'])] = text(s)
+        g[tuple(b['pos'])] = full(text(s))
     if start is None: return None
     name = lambda p: g.get(p, AIR).split('[')[0]
     for p, s in list(g.items()):
@@ -81,7 +93,7 @@ if __name__ == '__main__':
         for f in glob.glob(d + '/**/structure/**/*.nbt', recursive=True): files[os.path.relpath(f, d)] = f
     jobs = [(k, f) for k, f in sorted(files.items()) if ONLY in k and not re.search(r'/(streets|street_ends|hamlet|beds|decor)/|signature_street|workshop_street', k)]
     tot = collections.Counter(); kinds = collections.Counter(); hit = collections.Counter(); out = []
-    with ProcessPoolExecutor(6) as ex:
+    with ProcessPoolExecutor(3) as ex:
         for r in ex.map(check, jobs, chunksize=4):
             if r is None: continue
             tot.update(r[1]); out.append(r)
