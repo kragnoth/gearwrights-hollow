@@ -1,0 +1,41 @@
+{
+ "parent": "minecraft:adventure/root",
+ "display": {
+  "icon": {
+   "id": "blightworks:ender_loam"
+  },
+  "title": "Make Ender Loam",
+  "description": "Chorus fruit on Grave Loam",
+  "show_toast": false,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "used": {
+   "trigger": "minecraft:item_used_on_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:location_check",
+      "predicate": {
+       "block": {
+        "blocks": "blightworks:ender_loam"
+       }
+      }
+     },
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:chorus_fruit"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "used"
+  ]
+ ]
+}

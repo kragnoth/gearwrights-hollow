@@ -1,0 +1,44 @@
+{
+ "parent": "minecraft:adventure/root",
+ "display": {
+  "icon": {
+   "id": "blightworks:blight_lens"
+  },
+  "title": "Read loam through a Blight Lens",
+  "description": "Right-click loam with it",
+  "show_toast": false,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "used": {
+   "trigger": "minecraft:item_used_on_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:location_check",
+      "predicate": {
+       "block": {
+        "blocks": "#blightworks:loam"
+       }
+      }
+     },
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": [
+        "blightworks:blight_lens",
+        "blightworks:lensed_goggles"
+       ]
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "used"
+  ]
+ ]
+}

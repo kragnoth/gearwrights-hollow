@@ -1,0 +1,129 @@
+{
+ "parent": "minecraft:adventure/root",
+ "display": {
+  "icon": {
+   "id": "blightworks:slime_loam"
+  },
+  "title": "Season some Grave Loam",
+  "description": "Slimeball, magma cream, blue ice, kelp or chorus fruit",
+  "show_toast": false,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "slime": {
+   "trigger": "minecraft:item_used_on_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:location_check",
+      "predicate": {
+       "block": {
+        "blocks": "blightworks:slime_loam"
+       }
+      }
+     },
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:slime_ball"
+      }
+     }
+    ]
+   }
+  },
+  "magma": {
+   "trigger": "minecraft:item_used_on_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:location_check",
+      "predicate": {
+       "block": {
+        "blocks": "blightworks:magma_loam"
+       }
+      }
+     },
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:magma_cream"
+      }
+     }
+    ]
+   }
+  },
+  "frozen": {
+   "trigger": "minecraft:item_used_on_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:location_check",
+      "predicate": {
+       "block": {
+        "blocks": "blightworks:frozen_loam"
+       }
+      }
+     },
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:blue_ice"
+      }
+     }
+    ]
+   }
+  },
+  "drowned": {
+   "trigger": "minecraft:item_used_on_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:location_check",
+      "predicate": {
+       "block": {
+        "blocks": "blightworks:drowned_loam"
+       }
+      }
+     },
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:kelp"
+      }
+     }
+    ]
+   }
+  },
+  "ender": {
+   "trigger": "minecraft:item_used_on_block",
+   "conditions": {
+    "location": [
+     {
+      "condition": "minecraft:location_check",
+      "predicate": {
+       "block": {
+        "blocks": "blightworks:ender_loam"
+       }
+      }
+     },
+     {
+      "condition": "minecraft:match_tool",
+      "predicate": {
+       "items": "minecraft:chorus_fruit"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "slime",
+   "magma",
+   "frozen",
+   "drowned",
+   "ender"
+  ]
+ ]
+}

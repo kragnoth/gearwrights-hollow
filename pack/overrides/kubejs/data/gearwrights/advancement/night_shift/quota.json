@@ -1,0 +1,23 @@
+{
+ "parent": "minecraft:adventure/root",
+ "display": {
+  "icon": {
+   "id": "create:experience_nugget"
+  },
+  "title": "Grinder Heads kill 100 blighted mobs near you",
+  "description": "Within 48 blocks",
+  "show_toast": false,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "code": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "code"
+  ]
+ ]
+}

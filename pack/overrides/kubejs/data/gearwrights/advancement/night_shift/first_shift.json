@@ -1,0 +1,23 @@
+{
+ "parent": "minecraft:adventure/root",
+ "display": {
+  "icon": {
+   "id": "blightworks:grinder_head"
+  },
+  "title": "A Grinder Head kills a blighted mob near you",
+  "description": "Within 48 blocks",
+  "show_toast": false,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "code": {
+   "trigger": "minecraft:impossible"
+  }
+ },
+ "requirements": [
+  [
+   "code"
+  ]
+ ]
+}

@@ -275,7 +275,7 @@
 	quest.32F0732C2DD29F30.quest_desc: ["Four scrap, four gold. The toughest metal in the world."]
 	quest.3D4A1BEBF9C314F1.title: "Three Skulls"
 	quest.3D4A1BEBF9C314F1.quest_subtitle: "Grim harvest"
-	quest.3D4A1BEBF9C314F1.quest_desc: ["Wither skeletons in the fortress drop their skulls, rarely. Three of them, and soul sand, call something worse."]
+	quest.3D4A1BEBF9C314F1.quest_desc: ["Wither skeletons in the foundry drop their skulls, rarely. Three of them, and soul sand, call something worse."]
 	quest.4965BC2D6846DA0F.title: "The Wither"
 	quest.4965BC2D6846DA0F.quest_subtitle: "Summon it somewhere you don't mind losing"
 	quest.4965BC2D6846DA0F.quest_desc: ["Soul sand in a T, three skulls on top. Kill the Wither for a &eNether Star&r: stellar alloy and the Gearwright's Seal both need one."]
@@ -846,4 +846,51 @@
 	quest.7EC8AFFE4D90AD2F.title: "The Escapement"
 	quest.7EC8AFFE4D90AD2F.quest_subtitle: "The world runs on without asking"
 	quest.7EC8AFFE4D90AD2F.quest_desc: ["Build a movement from residue, shadow steel and refined radiance; bleed it on an altar; wind it with the void; set it on the Hollow's altar.", "The first one lets you go. After that the Foundry is behind a lens, and every Escapement it gives you costs Distilled Residue gathered through it.", "An Escapement sits at the heart of every creative machine the Guild ever built."]
+	chapter.2B1160A7D0B9F4A2.title: "The Night Shift"
+	chapter.2B1160A7D0B9F4A2.chapter_subtitle: ["Blightworks: farm the dark, on rotation"]
+	quest.2B1160A7D0B9F501.title: "A Blight in a Bottle"
+	quest.2B1160A7D0B9F501.quest_subtitle: "One wither skeleton in ten"
+	quest.2B1160A7D0B9F501.quest_desc: ["&2Witherbile&r drops from about &eone wither skeleton in ten&r. It doesn't have to be your kill.", "The Nether foundries keep the only steady supply. Start with one bottle: it goes a long way.", "This chapter ends in a machine that fights the night for you and hands you what it was carrying."]
+	quest.2B1160A7D0B9F502.title: "Spoil the Ground"
+	quest.2B1160A7D0B9F502.quest_subtitle: "&cNot on your lawn"
+	quest.2B1160A7D0B9F502.quest_desc: ["Use the bottle on dirt or grass and it turns to &2Grave Loam&r. The blight &cbursts outward at once&r, through all the dirt it can reach: a dozen blocks or so, even in daylight. In the dark it keeps creeping.", "&6Fence it first.&r It only crosses from dirt to touching dirt, corners included. A border of stone &eone block wide&r stops it, and so does a solid block on top.", "&6A good first plot:&r a room of stone, five by five, with a dirt floor and three blocks of air. Leave the door for last."]
+	quest.2B1160A7D0B9F503.title: "Looking Down on Soil"
+	quest.2B1160A7D0B9F503.quest_subtitle: "The Blight Lens"
+	quest.2B1160A7D0B9F503.quest_desc: ["Gold nuggets, a glass pane and a chain. Right-click loam and it tells you &ewhat can spawn there&r, how likely each one is, and what's in the way. Worn on your head, it shows a short version as you look.", "&6Loam wants:&r light &e4&r or less, and two free blocks above. Endermen and wither skeletons need three.", "&6It stops at&r ten blighted mobs within eight blocks. Clear them faster and more will come.", "&cBlighted mobs hit two and a half times as hard&r and run a fifth faster. They fade after 30 seconds. Standing outside is a fine plan."]
+	quest.2B1160A7D0B9F504.title: "Second Opinion"
+	quest.2B1160A7D0B9F504.quest_subtitle: "Two instruments, one head"
+	quest.2B1160A7D0B9F504.quest_desc: ["Rivet the Lens to a pair of Engineer's Goggles. You keep Create's speed and stress readings and get the Lens's report on loam, in one slot."]
+	quest.2B1160A7D0B9F505.title: "Watching the Dark"
+	quest.2B1160A7D0B9F505.quest_subtitle: "Blackout Glass"
+	quest.2B1160A7D0B9F505.quest_desc: ["Tinted glass and powdered obsidian. You see in, &eno light gets through&r, and no creeper or wither can break it.", "It comes as panes, a door and a trapdoor too. Those let light in only while they stand open, and zombies can't break them down."]
+	quest.2B1160A7D0B9F506.title: "A Light That Lies"
+	quest.2B1160A7D0B9F506.quest_subtitle: "Bright to you, dark to them"
+	quest.2B1160A7D0B9F506.quest_desc: ["Glowstone dust and lapis. A &9Lapis Light&r is as bright as glowstone to your eyes, and spawning still sees darkness. Hang one in the farm and watch it work.", "With redstone around it, it becomes a lamp you can switch.", "&cDon't light your base with these.&r The monsters won't notice them there either."]
+	quest.2B1160A7D0B9F507.title: "Night on a Hook"
+	quest.2B1160A7D0B9F507.quest_subtitle: "The Gloom Lantern"
+	quest.2B1160A7D0B9F507.quest_desc: ["A lantern, Blackout Glass and a bottle of Witherbile. Loam within &eeight blocks&r behaves as if it were midnight, even under the noon sun.", "Now the farm needs no roof. The light itself doesn't change, so nothing else spawns because of it."]
+	quest.2B1160A7D0B9F508.title: "Half a Step Up"
+	quest.2B1160A7D0B9F508.quest_subtitle: "Low Belts"
+	quest.2B1160A7D0B9F508.quest_desc: ["A belt half a block high, laid straight on the loam. &eMobs spawn on top of it&r and ride away.", "&6You need:&r a Low Shaft with Gear at one end, a plain Low Shaft at the other, both with their axle across the belt, up to 32 blocks apart. Use the Low Belt Connector on one end, then the other.", "&6Power&r comes in from below the geared end: a shaft or cogwheel under the floor. If it runs the wrong way, reverse the rotation.", "&6Mind the clock.&r Riders still fade after 30 seconds. At &e32 RPM&r a belt moves about 40 blocks in that time; at 16 RPM only 20."]
+	quest.2B1160A7D0B9F509.title: "The Grinder Head"
+	quest.2B1160A7D0B9F509.quest_subtitle: "A saw with a long shift"
+	quest.2B1160A7D0B9F509.quest_desc: ["A mechanical saw on brass. Set it at the end of the belt, turn it at &e16 RPM or more&r, and it cuts whatever touches the drum, twice a second. It leaves players alone.", "&6Speed is damage:&r 2 a hit at 16 RPM, 3 at 64, 7 at 256. It is hungry, though: 64 RPM takes 512 stress units, 256 takes 2048.", "Creepers don't light their fuse at it."]
+	quest.2B1160A7D0B9F50A.title: "First Shift"
+	quest.2B1160A7D0B9F50A.quest_subtitle: "Loam, belt, blade"
+	quest.2B1160A7D0B9F50A.quest_desc: ["Let a Grinder Head kill a blighted mob while you're within 48 blocks.", "&6Its kills count as a player's&r, so rare drops come too. Loot and experience, as nuggets, go &einto the head&r. Put a hopper, chute or funnel on it, or sneak and right-click with an empty hand.", "When the head is full, the rest falls on the floor. Give it a chest before you walk away.", "&6Nothing coming?&r Ask the Lens: too bright, too low, or too crowded."]
+	quest.2B1160A7D0B9F50B.title: "Making Quota"
+	quest.2B1160A7D0B9F50B.quest_subtitle: "One hundred by morning"
+	quest.2B1160A7D0B9F50B.quest_desc: ["A hundred blighted mobs through your grinders, with you nearby.", "&6To speed it up:&r more loam under more belt, and more RPM on the head, so the plot is never full. Two belts can feed one head from both sides.", "&dA blighted mob drops a weakened soul one time in fifty.&r Refined radiance and tar both want them, and nobody has to scrape soul sand.", "&6On the move:&r a Grinder Head also cuts on a bearing, a gantry or the front of a train. The loot goes into chests and vaults on the same contraption."]
+	quest.2B1160A7D0B9F50C.title: "Season to Taste"
+	quest.2B1160A7D0B9F50C.quest_subtitle: "Choose who turns up"
+	quest.2B1160A7D0B9F50C.quest_desc: ["Plain loam breeds what the biome breeds. Right-click it to add a guest; one item turns up to &e16&r blocks.", "&aSlimeball:&r slimes, without looking for a slime chunk.", "&6Magma cream:&r magma cubes, but only in the Nether.", "&bBlue ice:&r strays, with their slowing arrows.", "&3Kelp:&r drowned, on dry land.", "&dChorus fruit:&r endermen, and nothing else.", "Seasoned loam doesn't spread. Witherbile turns it back."]
+	quest.2B1160A7D0B9F50D.title: "Dry-Land Divers"
+	quest.2B1160A7D0B9F50D.quest_subtitle: "Kelp on Grave Loam"
+	quest.2B1160A7D0B9F50D.quest_desc: ["In the Hollow the drowned went down with their gear on. About &eone in twenty&r drops a copper diving helmet, one in twenty the boots, and one in thirty a backtank.", "Drowned Loam brings them to your belt, no ocean needed. Soon there is a tank for everyone."]
+	quest.2B1160A7D0B9F50E.title: "Nowhere to Blink"
+	quest.2B1160A7D0B9F50E.quest_subtitle: "Chorus fruit on Grave Loam"
+	quest.2B1160A7D0B9F50E.quest_desc: ["&dEnder Loam&r breeds only endermen, in any dimension. These &ecan't teleport&r and don't carry blocks off.", "They need &ethree blocks&r of headroom above the loam; over a belt, build it a little higher still. Don't look them in the eye through the glass."]
+	quest.2B1160A7D0B9F50F.title: "The Foundry's Own Stock"
+	quest.2B1160A7D0B9F50F.quest_subtitle: "Back where the bottle came from"
+	quest.2B1160A7D0B9F50F.quest_desc: ["Loam breeds what the &eplace&r breeds, not only the biome. Inside a Nether foundry that means blazes, piglins and &7wither skeletons&r.", "Carry dirt to the foundry, lay it &einside the walls&r and use Witherbile on it there. The Lens will tell you if you're standing in the right spot: about one guest in three should be a wither skeleton. In a derelict foundry it's better than half.", "Leave three blocks of headroom. Then bring the belt, the blade and a lot of patience: skulls, blaze rods, and more Witherbile than you'll ever need."]
 }

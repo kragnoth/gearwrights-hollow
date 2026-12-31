@@ -1,0 +1,462 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2b1160a7d0b9f4a2"
+	group: "1DC99C37467B3A92"
+	icon: {
+		id: "blightworks:grinder_head"
+	}
+	id: "2B1160A7D0B9F4A2"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["35B1CCDBAD614213"]
+			icon: {
+				id: "blightworks:witherbile"
+			}
+			id: "2B1160A7D0B9F501"
+			rewards: [
+				{
+					count: 32
+					id: "0B1160A701000001"
+					item: { count: 1, id: "minecraft:dirt" }
+					type: "item"
+				}
+				{
+					id: "0B1160A7010000FF"
+					type: "xp"
+					xp: 80
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "0B1160A7010000AA"
+				item: { count: 1, id: "blightworks:witherbile" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B1160A7D0B9F501"]
+			icon: {
+				id: "blightworks:grave_loam"
+			}
+			id: "2B1160A7D0B9F502"
+			rewards: [
+				{
+					count: 8
+					id: "0B1160A702000001"
+					item: { count: 1, id: "minecraft:tinted_glass" }
+					type: "item"
+				}
+				{
+					id: "0B1160A7020000FF"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [{
+				advancement: "gearwrights:night_shift/blighted_soil"
+				criterion: ""
+				id: "0B1160A7020000AA"
+				type: "advancement"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B1160A7D0B9F502"]
+			icon: {
+				id: "blightworks:blight_lens"
+			}
+			id: "2B1160A7D0B9F503"
+			rewards: [
+				{
+					count: 8
+					id: "0B1160A703000001"
+					item: { count: 1, id: "create:powdered_obsidian" }
+					type: "item"
+				}
+				{
+					id: "0B1160A7030000FF"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [{
+				advancement: "gearwrights:night_shift/lens"
+				criterion: ""
+				id: "0B1160A7030000AA"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: -1.75d
+		}
+		{
+			dependencies: ["2B1160A7D0B9F503" "32E0A65FD167F57B"]
+			icon: {
+				id: "blightworks:lensed_goggles"
+			}
+			id: "2B1160A7D0B9F504"
+			rewards: [
+				{
+					count: 8
+					id: "0B1160A704000001"
+					item: { count: 1, id: "create:experience_nugget" }
+					type: "item"
+				}
+				{
+					id: "0B1160A7040000FF"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [{
+				id: "0B1160A7040000AA"
+				item: { count: 1, id: "blightworks:lensed_goggles" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.625d
+		}
+		{
+			dependencies: ["2B1160A7D0B9F503"]
+			icon: {
+				id: "blightworks:blackout_glass"
+			}
+			id: "2B1160A7D0B9F505"
+			rewards: [
+				{
+					count: 8
+					id: "0B1160A705000001"
+					item: { count: 1, id: "minecraft:lapis_lazuli" }
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0B1160A705000002"
+					item: { count: 1, id: "minecraft:glowstone_dust" }
+					type: "item"
+				}
+				{
+					id: "0B1160A7050000FF"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [{
+				id: "0B1160A7050000AA"
+				item: { count: 1, id: "blightworks:blackout_glass" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.75d
+		}
+		{
+			dependencies: ["2B1160A7D0B9F505"]
+			icon: {
+				id: "blightworks:lapis_light"
+			}
+			id: "2B1160A7D0B9F506"
+			rewards: [
+				{
+					count: 16
+					id: "0B1160A706000001"
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
+					id: "0B1160A7060000FF"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [{
+				id: "0B1160A7060000AA"
+				item: { count: 1, id: "blightworks:lapis_light" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.625d
+		}
+		{
+			dependencies: ["2B1160A7D0B9F505"]
+			icon: {
+				id: "blightworks:gloom_lantern"
+			}
+			id: "2B1160A7D0B9F507"
+			rewards: [
+				{
+					count: 2
+					id: "0B1160A707000001"
+					item: { count: 1, id: "minecraft:lantern" }
+					type: "item"
+				}
+				{
+					id: "0B1160A7070000FF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "0B1160A7070000AA"
+				item: { count: 1, id: "blightworks:gloom_lantern" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.75d
+		}
+		{
+			dependencies: ["2B1160A7D0B9F502" "3424FB5E01665A34"]
+			icon: {
+				id: "blightworks:low_belt_connector"
+			}
+			id: "2B1160A7D0B9F508"
+			rewards: [
+				{
+					count: 8
+					id: "0B1160A708000001"
+					item: { count: 1, id: "create:shaft" }
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0B1160A708000002"
+					item: { count: 1, id: "create:cogwheel" }
+					type: "item"
+				}
+				{
+					id: "0B1160A7080000FF"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [{
+				advancement: "gearwrights:night_shift/belt"
+				criterion: ""
+				id: "0B1160A7080000AA"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B1160A7D0B9F508" "00E2BA4FA89B0FA6"]
+			icon: {
+				id: "blightworks:grinder_head"
+			}
+			id: "2B1160A7D0B9F509"
+			rewards: [
+				{
+					count: 8
+					id: "0B1160A709000001"
+					item: { count: 1, id: "create:cogwheel" }
+					type: "item"
+				}
+				{
+					count: 1
+					id: "0B1160A709000002"
+					item: { count: 1, id: "minecraft:hopper" }
+					type: "item"
+				}
+				{
+					id: "0B1160A7090000FF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "0B1160A7090000AA"
+				item: { count: 1, id: "blightworks:grinder_head" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B1160A7D0B9F509"]
+			icon: {
+				id: "create:mechanical_saw"
+			}
+			id: "2B1160A7D0B9F50A"
+			rewards: [
+				{
+					count: 1
+					id: "0B1160A70A000001"
+					item: { count: 1, id: "blightworks:witherbile" }
+					type: "item"
+				}
+				{
+					count: 16
+					id: "0B1160A70A000002"
+					item: { count: 1, id: "create:experience_nugget" }
+					type: "item"
+				}
+				{
+					id: "0B1160A70A0000FF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [{
+				advancement: "gearwrights:night_shift/first_shift"
+				criterion: ""
+				id: "0B1160A70A0000AA"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B1160A7D0B9F50A"]
+			icon: {
+				id: "create:experience_nugget"
+			}
+			id: "2B1160A7D0B9F50B"
+			rewards: [
+				{
+					id: "0B1160A70B000001"
+					table_id: 684263201442110978L
+					type: "random"
+				}
+				{
+					id: "0B1160A70B0000FF"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				advancement: "gearwrights:night_shift/quota"
+				criterion: ""
+				id: "0B1160A70B0000AA"
+				type: "advancement"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B1160A7D0B9F502"]
+			icon: {
+				id: "blightworks:slime_loam"
+			}
+			id: "2B1160A7D0B9F50C"
+			rewards: [
+				{
+					count: 8
+					id: "0B1160A70C000001"
+					item: { count: 1, id: "minecraft:slime_ball" }
+					type: "item"
+				}
+				{
+					id: "0B1160A70C0000FF"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [{
+				advancement: "gearwrights:night_shift/seasoned"
+				criterion: ""
+				id: "0B1160A70C0000AA"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2B1160A7D0B9F50C"]
+			icon: {
+				id: "blightworks:drowned_loam"
+			}
+			id: "2B1160A7D0B9F50D"
+			rewards: [
+				{
+					count: 16
+					id: "0B1160A70D000001"
+					item: { count: 1, id: "minecraft:kelp" }
+					type: "item"
+				}
+				{
+					id: "0B1160A70D0000FF"
+					type: "xp"
+					xp: 80
+				}
+			]
+			tasks: [{
+				advancement: "gearwrights:night_shift/drowned"
+				criterion: ""
+				id: "0B1160A70D0000AA"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 1.75d
+		}
+		{
+			dependencies: ["2B1160A7D0B9F50C" "244DF6AF8B1FC0A4"]
+			icon: {
+				id: "blightworks:ender_loam"
+			}
+			id: "2B1160A7D0B9F50E"
+			rewards: [
+				{
+					count: 4
+					id: "0B1160A70E000001"
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
+					id: "0B1160A70E0000FF"
+					type: "xp"
+					xp: 120
+				}
+			]
+			tasks: [{
+				advancement: "gearwrights:night_shift/ender"
+				criterion: ""
+				id: "0B1160A70E0000AA"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 2.625d
+		}
+		{
+			dependencies: ["2B1160A7D0B9F50B"]
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			id: "2B1160A7D0B9F50F"
+			rewards: [
+				{
+					count: 1
+					id: "0B1160A70F000001"
+					item: { count: 1, id: "minecraft:wither_skeleton_skull" }
+					type: "item"
+				}
+				{
+					count: 1
+					id: "0B1160A70F000002"
+					item: { count: 1, id: "blightworks:witherbile" }
+					type: "item"
+				}
+				{
+					id: "0B1160A70F0000FF"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "gearwrights:night_shift/foundry"
+				criterion: ""
+				id: "0B1160A70F0000AA"
+				type: "advancement"
+			}]
+			x: 12.0d
+			y: 0.0d
+		}
+	]
+}
