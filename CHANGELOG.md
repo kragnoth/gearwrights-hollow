@@ -7,6 +7,13 @@
 - New quest chapter, The Night Shift (Industry): 15 Blightworks quests from the first bottle of Witherbile to a wither skeleton farm in a Nether foundry. Soil, lens, belt, seasoned loam and grinder kills complete by doing them; the hundred-kill quest counts blighted mobs ground up within 48 blocks of you.
 - Three Skulls now names the foundry; this pack has no Nether fortresses.
 - Hallmarked: held weapons, tools and bows no longer change max health, so swapping away from one never costs hearts. *of Vigor* gives 2-6% life steal on weapons and tools and 5-15% more healing on bows; *Leeching* can now roll on bows; *Bloodbound* and *Ash-Strung* cost 20% healing instead of a heart; the Blackguard, Free Lance, Frostwarden and Stonewarden set bonuses give life steal instead of health. Gear you already own follows the new values. Armour, trinkets and shields keep their health.
+- Mods work together (about 160 new recipes and shared materials; scripts in kubejs/server_scripts/integrations):
+  - Metal: the Engineer's Hammer flattens every ingot a Mechanical Press can, brass included, and the Metal Press does the same. Tin now goes through crushing wheels, washing, the SAG Mill and grinding like every other ore. The saw cuts metal rods. Zinc, andesite and industrial iron each have one sheet instead of two.
+  - Salvage: Rust & Rebar's rusted metal crushes back to iron nuggets, washing an iron sheet rusts it, IE concrete fills rebar.
+  - Timber, tar and cloth: all pines give resin, tar soaks planks, bitumen makes asphalt and conduit binder, the two treated planks convert in a stonecutter; hemp, flax, cotton, yak hair and cattail all weave; bark tans hides into more leather.
+  - Animals and the Incursion: fat renders to tallow for candles, lubricant and plant oil; teeth, antlers, shells, starfish, carrion and decorative skeletons all grind into something useful.
+  - Table and cellar: venison, duck and syrup from any mod work in any recipe; fruit from every biome makes wine; plant oil fills cooking oil bottles; compost and lime feed the Garden Cloche.
+  - Aircraft: hulls, sails, engines and boilers can be built from Create, Immersive Engineering and Aeronautics parts. Turpentine and rocket fuel run the Diesel Generator.
 - Buildings: 797 slabs that left chains, lanterns or pots floating half a block away now meet them; loose chains and moss on stairs tidied.
 
 ## 1.0.0 Beta (2026-11-30)
