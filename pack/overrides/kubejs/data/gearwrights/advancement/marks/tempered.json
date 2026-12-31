@@ -5,7 +5,7 @@
    "id": "hallmarked:ashen_altar"
   },
   "title": "Temper a piece at the Ashen Altar",
-  "description": "Piece in the main hand, offering in the off hand",
+  "description": "Put a piece and an offering in the altar and strike it",
   "show_toast": false,
   "announce_to_chat": false,
   "hidden": true

@@ -26,7 +26,7 @@ adv('inlaid', 'Set an inlay', 'Smith\'s Stamp, gear and a material at a smithing
 adv('two_inlays', 'Two inlays on one piece', 'Common gear has two slots', 'minecraft:smithing_table', {'-'.join(p): inl(*p) for p in PAIRS})
 adv('lacquered', 'Armour with a honeycomb inlay', 'Lacquered: +1 Protection', 'minecraft:honeycomb', {**{'protective_lacquer': inl('protective_lacquer')}, **{'-'.join(p): inl(*p) for p in PAIRS if 'protective_lacquer' in p}})
 adv('unappraised', 'Find an Unappraised piece', 'Its affixes are still asleep', 'hallmarked:assay_anvil', {'unappraised': {'hallmarked:unappraised': True}})
-adv('tempered', 'Temper a piece at the Ashen Altar', 'Piece in the main hand, offering in the off hand', 'hallmarked:ashen_altar', {'tempered': {'hallmarked:tempered': True}})
+adv('tempered', 'Temper a piece at the Ashen Altar', 'Put a piece and an offering in the altar and strike it', 'hallmarked:ashen_altar', {'tempered': {'hallmarked:tempered': True}})
 adv('sealed', 'Set an inlay with a Gearwright\'s Seal', 'It ignores slots and never comes off', 'hallmarked:gearwrights_seal', {i: {'hallmarked:sealed_inlay': I + i} for i in ALL})
 
 F = Q + 'chapters/5ab79dc7fad446f7.snbt'; t = open(F).read()
@@ -89,7 +89,7 @@ TEXT = {  # quest: (title, subtitle, paragraphs); None keeps what is there
    "&6What you offer sets the odds&r (better grade / forbidden affix / flaw / nothing):", "&d8 amethyst shards:&r 10 / 5 / 15 / 70%. Cheap, and mostly harmless.", "&64 blaze powder:&r 20 / 15 / 45 / 20%. For gear you wouldn't miss.",
    "&f2 ghast tears:&r 15 / 40 / 30 / 15%. The way to a forbidden affix.", "&31 echo shard:&r 40 / 25 / 20 / 15%. The best there is; keep it for the piece that matters.", "A &cforbidden affix&r is strong and has a price. A flaw is only a flaw."]),
  ASH: ("Into the Ash", "Finish it first. Then let go.", ["&cAfterwards the piece is sealed&r: no more inlays, no Seal, no re-rolled mark. So do things in this order:",
-   "&e1.&r Appraise it, and re-roll the mark until you like it.", "&e2.&r Set the inlays, and the Gearwright's Seal if you have one. They stay on, whatever the ash decides.", "&e3.&r Then the altar: piece in your main hand, offering in your off hand.",
+   "&e1.&r Appraise it, and re-roll the mark until you like it.", "&e2.&r Set the inlays, and the Gearwright's Seal if you have one. They stay on, whatever the ash decides.", "&e3.&r Then the altar: put in the piece and an offering. It shows the odds for that piece before you strike.",
    "&6Workmanship tips the odds.&r With an echo shard, a piece at 1 goes well half the time; at 10, three times in four.",
    "&6Worth knowing:&r a Common piece with two inlays that goes up a grade keeps both, though Journeyman only has one slot. A new grade re-rolls affixes and workmanship, so a piece with a mark you love may be better left alone.",
    "Echo shards lie in the ancient cities and in the Guild's digs in the deep dark. Shadow steel wants them too."]),
