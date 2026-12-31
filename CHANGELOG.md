@@ -6,6 +6,7 @@
 - Seed and Sprocket: quest text matches Cog & Cultivar 0.2.28 (cross conditions, lucky weeds, seeds from hand harvests, hidden values). Kelp's cross takes watery ground or wetter.
 - New quest chapter, The Night Shift (Industry): 15 Blightworks quests from the first bottle of Witherbile to a wither skeleton farm in a Nether foundry. Soil, lens, belt, seasoned loam and grinder kills complete by doing them; the hundred-kill quest counts blighted mobs ground up within 48 blocks of you.
 - Three Skulls now names the foundry; this pack has no Nether fortresses.
+- Hallmarked: held weapons, tools and bows no longer change max health, so swapping away from one never costs hearts. *of Vigor* gives 2-6% life steal on weapons and tools and 5-15% more healing on bows; *Leeching* can now roll on bows; *Bloodbound* and *Ash-Strung* cost 20% healing instead of a heart; the Blackguard, Free Lance, Frostwarden and Stonewarden set bonuses give life steal instead of health. Gear you already own follows the new values. Armour, trinkets and shields keep their health.
 - Buildings: 797 slabs that left chains, lanterns or pots floating half a block away now meet them; loose chains and moss on stairs tidied.
 
 ## 1.0.0 Beta (2026-11-30)
