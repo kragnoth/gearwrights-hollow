@@ -1,0 +1,227 @@
+{
+ "parent": "minecraft:adventure/root",
+ "display": {
+  "icon": {
+   "id": "hallmarked:gearwrights_seal"
+  },
+  "title": "Set an inlay with a Gearwright's Seal",
+  "description": "It ignores slots and never comes off",
+  "show_toast": false,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "copper_wound": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:sealed_inlay": "hallmarked.inlay.copper_wound"
+      }
+     }
+    ]
+   }
+  },
+  "ember_tempered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:sealed_inlay": "hallmarked.inlay.ember_tempered"
+      }
+     }
+    ]
+   }
+  },
+  "far_reaching": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:sealed_inlay": "hallmarked.inlay.far_reaching"
+      }
+     }
+    ]
+   }
+  },
+  "feathered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:sealed_inlay": "hallmarked.inlay.feathered"
+      }
+     }
+    ]
+   }
+  },
+  "flint_edged": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:sealed_inlay": "hallmarked.inlay.flint_edged"
+      }
+     }
+    ]
+   }
+  },
+  "geared": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:sealed_inlay": "hallmarked.inlay.geared"
+      }
+     }
+    ]
+   }
+  },
+  "gilt": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:sealed_inlay": "hallmarked.inlay.gilt"
+      }
+     }
+    ]
+   }
+  },
+  "lapis_inlaid": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:sealed_inlay": "hallmarked.inlay.lapis_inlaid"
+      }
+     }
+    ]
+   }
+  },
+  "padded": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:sealed_inlay": "hallmarked.inlay.padded"
+      }
+     }
+    ]
+   }
+  },
+  "protective_lacquer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:sealed_inlay": "hallmarked.inlay.protective_lacquer"
+      }
+     }
+    ]
+   }
+  },
+  "quartz_honed": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:sealed_inlay": "hallmarked.inlay.quartz_honed"
+      }
+     }
+    ]
+   }
+  },
+  "resonant": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:sealed_inlay": "hallmarked.inlay.resonant"
+      }
+     }
+    ]
+   }
+  },
+  "restrung": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:sealed_inlay": "hallmarked.inlay.restrung"
+      }
+     }
+    ]
+   }
+  },
+  "riveted": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:sealed_inlay": "hallmarked.inlay.riveted"
+      }
+     }
+    ]
+   }
+  },
+  "sprung": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:sealed_inlay": "hallmarked.inlay.sprung"
+      }
+     }
+    ]
+   }
+  },
+  "tide_etched": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:sealed_inlay": "hallmarked.inlay.tide_etched"
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "copper_wound",
+   "ember_tempered",
+   "far_reaching",
+   "feathered",
+   "flint_edged",
+   "geared",
+   "gilt",
+   "lapis_inlaid",
+   "padded",
+   "protective_lacquer",
+   "quartz_honed",
+   "resonant",
+   "restrung",
+   "riveted",
+   "sprung",
+   "tide_etched"
+  ]
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "parent": "minecraft:adventure/root",
+ "display": {
+  "icon": {
+   "id": "hallmarked:ashen_altar"
+  },
+  "title": "Temper a piece at the Ashen Altar",
+  "description": "Piece in the main hand, offering in the off hand",
+  "show_toast": false,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "tempered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:tempered": true
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "tempered"
+  ]
+ ]
+}

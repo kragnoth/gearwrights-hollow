@@ -1,0 +1,32 @@
+{
+ "parent": "minecraft:adventure/root",
+ "display": {
+  "icon": {
+   "id": "hallmarked:assay_anvil"
+  },
+  "title": "Find an Unappraised piece",
+  "description": "Its affixes are still asleep",
+  "show_toast": false,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "unappraised": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:unappraised": true
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "unappraised"
+  ]
+ ]
+}

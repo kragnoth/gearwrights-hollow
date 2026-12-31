@@ -120,6 +120,12 @@
 			id: "6F66978E8F499CC8"
 			rewards: [
 				{
+					count: 2
+					id: "0A11E5AA00000001"
+					item: { count: 1, id: "hallmarked:smiths_stamp" }
+					type: "item"
+				}
+				{
 					count: 8
 					id: "1169A20EEFACF21B"
 					item: {
@@ -139,8 +145,10 @@
 				}
 			]
 			tasks: [{
+				advancement: "gearwrights:marks/inlaid"
+				criterion: ""
 				id: "5C76E3B849A51F73"
-				type: "checkmark"
+				type: "advancement"
 			}]
 			x: 4.0d
 			y: -0.875d
@@ -167,8 +175,10 @@
 				xp: 80
 			}]
 			tasks: [{
+				advancement: "gearwrights:marks/unappraised"
+				criterion: ""
 				id: "1634C5FACBE6184A"
-				type: "checkmark"
+				type: "advancement"
 			}]
 			x: 4.0d
 			y: 0.875d
@@ -327,6 +337,130 @@
 				type: "item"
 			}]
 			x: 6.0d
+			y: 0.875d
+		}
+		{
+			dependencies: ["6F66978E8F499CC8"]
+			icon: {
+				id: "minecraft:smithing_table"
+			}
+			id: "2A11E5C0A1B2C301"
+			rewards: [
+				{
+					count: 4
+					id: "0A11E5B2C3010001"
+					item: { count: 1, id: "minecraft:honeycomb" }
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0A11E5B2C3010002"
+					item: { count: 1, id: "hallmarked:smiths_stamp" }
+					type: "item"
+				}
+				{
+					id: "0A11E5B2C30100FF"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [{
+				advancement: "gearwrights:marks/two_inlays"
+				criterion: ""
+				id: "0A11E5B2C30100AA"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: -2.625d
+		}
+		{
+			dependencies: ["2A11E5C0A1B2C301"]
+			icon: {
+				id: "minecraft:honeycomb"
+			}
+			id: "2A11E5C0A1B2C302"
+			rewards: [
+				{
+					count: 8
+					id: "0A11E5B2C3020001"
+					item: { count: 1, id: "minecraft:amethyst_shard" }
+					type: "item"
+				}
+				{
+					id: "0A11E5B2C30200FF"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [{
+				advancement: "gearwrights:marks/lacquered"
+				criterion: ""
+				id: "0A11E5B2C30200AA"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: -2.625d
+		}
+		{
+			dependencies: ["5D4DCC74CEDAF74B"]
+			icon: {
+				id: "minecraft:echo_shard"
+			}
+			id: "2A11E5C0A1B2C303"
+			rewards: [
+				{
+					count: 2
+					id: "0A11E5B2C3030001"
+					item: { count: 1, id: "minecraft:ghast_tear" }
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0A11E5B2C3030002"
+					item: { count: 1, id: "hallmarked:smiths_scrap" }
+					type: "item"
+				}
+				{
+					id: "0A11E5B2C30300FF"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				advancement: "gearwrights:marks/tempered"
+				criterion: ""
+				id: "0A11E5B2C30300AA"
+				type: "advancement"
+			}]
+			x: 8.0d
+			y: -0.875d
+		}
+		{
+			dependencies: ["5286E4BAFA2210CD"]
+			icon: {
+				id: "minecraft:lapis_lazuli"
+			}
+			id: "2A11E5C0A1B2C304"
+			rewards: [
+				{
+					count: 2
+					id: "0A11E5B2C3040001"
+					item: { count: 1, id: "minecraft:echo_shard" }
+					type: "item"
+				}
+				{
+					id: "0A11E5B2C30400FF"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [{
+				advancement: "gearwrights:marks/sealed"
+				criterion: ""
+				id: "0A11E5B2C30400AA"
+				type: "advancement"
+			}]
+			x: 8.0d
 			y: 0.875d
 		}
 	]

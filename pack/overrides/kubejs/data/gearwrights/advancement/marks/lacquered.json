@@ -1,0 +1,258 @@
+{
+ "parent": "minecraft:adventure/root",
+ "display": {
+  "icon": {
+   "id": "minecraft:honeycomb"
+  },
+  "title": "Armour with a honeycomb inlay",
+  "description": "Lacquered: +1 Protection",
+  "show_toast": false,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "protective_lacquer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.protective_lacquer"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "copper_wound-protective_lacquer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.copper_wound",
+        "hallmarked.inlay.protective_lacquer"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "ember_tempered-protective_lacquer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.ember_tempered",
+        "hallmarked.inlay.protective_lacquer"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "feathered-protective_lacquer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.feathered",
+        "hallmarked.inlay.protective_lacquer"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "padded-protective_lacquer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.padded",
+        "hallmarked.inlay.protective_lacquer"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "protective_lacquer-copper_wound": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.protective_lacquer",
+        "hallmarked.inlay.copper_wound"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "protective_lacquer-ember_tempered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.protective_lacquer",
+        "hallmarked.inlay.ember_tempered"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "protective_lacquer-feathered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.protective_lacquer",
+        "hallmarked.inlay.feathered"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "protective_lacquer-padded": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.protective_lacquer",
+        "hallmarked.inlay.padded"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "protective_lacquer-riveted": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.protective_lacquer",
+        "hallmarked.inlay.riveted"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "protective_lacquer-sprung": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.protective_lacquer",
+        "hallmarked.inlay.sprung"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "protective_lacquer-tide_etched": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.protective_lacquer",
+        "hallmarked.inlay.tide_etched"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "riveted-protective_lacquer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.riveted",
+        "hallmarked.inlay.protective_lacquer"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "sprung-protective_lacquer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.sprung",
+        "hallmarked.inlay.protective_lacquer"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "tide_etched-protective_lacquer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.tide_etched",
+        "hallmarked.inlay.protective_lacquer"
+       ]
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "protective_lacquer",
+   "copper_wound-protective_lacquer",
+   "ember_tempered-protective_lacquer",
+   "feathered-protective_lacquer",
+   "padded-protective_lacquer",
+   "protective_lacquer-copper_wound",
+   "protective_lacquer-ember_tempered",
+   "protective_lacquer-feathered",
+   "protective_lacquer-padded",
+   "protective_lacquer-riveted",
+   "protective_lacquer-sprung",
+   "protective_lacquer-tide_etched",
+   "riveted-protective_lacquer",
+   "sprung-protective_lacquer",
+   "tide_etched-protective_lacquer"
+  ]
+ ]
+}

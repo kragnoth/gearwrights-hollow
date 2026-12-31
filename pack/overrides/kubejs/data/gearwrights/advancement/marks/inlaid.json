@@ -1,0 +1,1699 @@
+{
+ "parent": "minecraft:adventure/root",
+ "display": {
+  "icon": {
+   "id": "hallmarked:smiths_stamp"
+  },
+  "title": "Set an inlay",
+  "description": "Smith's Stamp, gear and a material at a smithing table",
+  "show_toast": false,
+  "announce_to_chat": false,
+  "hidden": true
+ },
+ "criteria": {
+  "copper_wound": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.copper_wound"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "ember_tempered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.ember_tempered"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "far_reaching": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.far_reaching"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "feathered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.feathered"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "flint_edged": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.flint_edged"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "geared": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.geared"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "gilt": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.gilt"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "lapis_inlaid": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.lapis_inlaid"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "padded": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.padded"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "protective_lacquer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.protective_lacquer"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "quartz_honed": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.quartz_honed"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "resonant": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.resonant"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "restrung": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.restrung"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "riveted": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.riveted"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "sprung": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.sprung"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "tide_etched": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.tide_etched"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "copper_wound-ember_tempered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.copper_wound",
+        "hallmarked.inlay.ember_tempered"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "copper_wound-far_reaching": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.copper_wound",
+        "hallmarked.inlay.far_reaching"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "copper_wound-feathered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.copper_wound",
+        "hallmarked.inlay.feathered"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "copper_wound-flint_edged": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.copper_wound",
+        "hallmarked.inlay.flint_edged"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "copper_wound-geared": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.copper_wound",
+        "hallmarked.inlay.geared"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "copper_wound-lapis_inlaid": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.copper_wound",
+        "hallmarked.inlay.lapis_inlaid"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "copper_wound-padded": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.copper_wound",
+        "hallmarked.inlay.padded"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "copper_wound-protective_lacquer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.copper_wound",
+        "hallmarked.inlay.protective_lacquer"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "copper_wound-quartz_honed": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.copper_wound",
+        "hallmarked.inlay.quartz_honed"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "copper_wound-resonant": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.copper_wound",
+        "hallmarked.inlay.resonant"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "copper_wound-restrung": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.copper_wound",
+        "hallmarked.inlay.restrung"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "copper_wound-riveted": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.copper_wound",
+        "hallmarked.inlay.riveted"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "copper_wound-sprung": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.copper_wound",
+        "hallmarked.inlay.sprung"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "copper_wound-tide_etched": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.copper_wound",
+        "hallmarked.inlay.tide_etched"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "ember_tempered-copper_wound": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.ember_tempered",
+        "hallmarked.inlay.copper_wound"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "ember_tempered-feathered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.ember_tempered",
+        "hallmarked.inlay.feathered"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "ember_tempered-padded": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.ember_tempered",
+        "hallmarked.inlay.padded"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "ember_tempered-protective_lacquer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.ember_tempered",
+        "hallmarked.inlay.protective_lacquer"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "ember_tempered-riveted": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.ember_tempered",
+        "hallmarked.inlay.riveted"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "ember_tempered-sprung": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.ember_tempered",
+        "hallmarked.inlay.sprung"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "ember_tempered-tide_etched": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.ember_tempered",
+        "hallmarked.inlay.tide_etched"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "far_reaching-copper_wound": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.far_reaching",
+        "hallmarked.inlay.copper_wound"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "far_reaching-flint_edged": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.far_reaching",
+        "hallmarked.inlay.flint_edged"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "far_reaching-geared": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.far_reaching",
+        "hallmarked.inlay.geared"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "far_reaching-lapis_inlaid": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.far_reaching",
+        "hallmarked.inlay.lapis_inlaid"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "far_reaching-quartz_honed": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.far_reaching",
+        "hallmarked.inlay.quartz_honed"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "feathered-copper_wound": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.feathered",
+        "hallmarked.inlay.copper_wound"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "feathered-ember_tempered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.feathered",
+        "hallmarked.inlay.ember_tempered"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "feathered-padded": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.feathered",
+        "hallmarked.inlay.padded"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "feathered-protective_lacquer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.feathered",
+        "hallmarked.inlay.protective_lacquer"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "feathered-riveted": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.feathered",
+        "hallmarked.inlay.riveted"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "flint_edged-copper_wound": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.flint_edged",
+        "hallmarked.inlay.copper_wound"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "flint_edged-far_reaching": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.flint_edged",
+        "hallmarked.inlay.far_reaching"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "flint_edged-geared": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.flint_edged",
+        "hallmarked.inlay.geared"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "flint_edged-lapis_inlaid": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.flint_edged",
+        "hallmarked.inlay.lapis_inlaid"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "flint_edged-resonant": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.flint_edged",
+        "hallmarked.inlay.resonant"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "geared-copper_wound": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.geared",
+        "hallmarked.inlay.copper_wound"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "geared-far_reaching": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.geared",
+        "hallmarked.inlay.far_reaching"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "geared-flint_edged": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.geared",
+        "hallmarked.inlay.flint_edged"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "geared-lapis_inlaid": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.geared",
+        "hallmarked.inlay.lapis_inlaid"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "geared-quartz_honed": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.geared",
+        "hallmarked.inlay.quartz_honed"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "geared-resonant": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.geared",
+        "hallmarked.inlay.resonant"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "lapis_inlaid-copper_wound": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.lapis_inlaid",
+        "hallmarked.inlay.copper_wound"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "lapis_inlaid-far_reaching": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.lapis_inlaid",
+        "hallmarked.inlay.far_reaching"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "lapis_inlaid-flint_edged": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.lapis_inlaid",
+        "hallmarked.inlay.flint_edged"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "lapis_inlaid-geared": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.lapis_inlaid",
+        "hallmarked.inlay.geared"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "lapis_inlaid-quartz_honed": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.lapis_inlaid",
+        "hallmarked.inlay.quartz_honed"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "lapis_inlaid-resonant": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.lapis_inlaid",
+        "hallmarked.inlay.resonant"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "padded-copper_wound": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.padded",
+        "hallmarked.inlay.copper_wound"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "padded-ember_tempered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.padded",
+        "hallmarked.inlay.ember_tempered"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "padded-feathered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.padded",
+        "hallmarked.inlay.feathered"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "padded-protective_lacquer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.padded",
+        "hallmarked.inlay.protective_lacquer"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "padded-riveted": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.padded",
+        "hallmarked.inlay.riveted"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "padded-sprung": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.padded",
+        "hallmarked.inlay.sprung"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "padded-tide_etched": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.padded",
+        "hallmarked.inlay.tide_etched"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "protective_lacquer-copper_wound": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.protective_lacquer",
+        "hallmarked.inlay.copper_wound"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "protective_lacquer-ember_tempered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.protective_lacquer",
+        "hallmarked.inlay.ember_tempered"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "protective_lacquer-feathered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.protective_lacquer",
+        "hallmarked.inlay.feathered"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "protective_lacquer-padded": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.protective_lacquer",
+        "hallmarked.inlay.padded"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "protective_lacquer-riveted": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.protective_lacquer",
+        "hallmarked.inlay.riveted"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "protective_lacquer-sprung": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.protective_lacquer",
+        "hallmarked.inlay.sprung"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "protective_lacquer-tide_etched": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.protective_lacquer",
+        "hallmarked.inlay.tide_etched"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "quartz_honed-copper_wound": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.quartz_honed",
+        "hallmarked.inlay.copper_wound"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "quartz_honed-far_reaching": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.quartz_honed",
+        "hallmarked.inlay.far_reaching"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "quartz_honed-geared": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.quartz_honed",
+        "hallmarked.inlay.geared"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "quartz_honed-lapis_inlaid": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.quartz_honed",
+        "hallmarked.inlay.lapis_inlaid"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "quartz_honed-resonant": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.quartz_honed",
+        "hallmarked.inlay.resonant"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "resonant-copper_wound": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.resonant",
+        "hallmarked.inlay.copper_wound"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "resonant-flint_edged": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.resonant",
+        "hallmarked.inlay.flint_edged"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "resonant-geared": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.resonant",
+        "hallmarked.inlay.geared"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "resonant-lapis_inlaid": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.resonant",
+        "hallmarked.inlay.lapis_inlaid"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "resonant-quartz_honed": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.resonant",
+        "hallmarked.inlay.quartz_honed"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "restrung-copper_wound": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.restrung",
+        "hallmarked.inlay.copper_wound"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "riveted-copper_wound": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.riveted",
+        "hallmarked.inlay.copper_wound"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "riveted-ember_tempered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.riveted",
+        "hallmarked.inlay.ember_tempered"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "riveted-feathered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.riveted",
+        "hallmarked.inlay.feathered"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "riveted-padded": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.riveted",
+        "hallmarked.inlay.padded"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "riveted-protective_lacquer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.riveted",
+        "hallmarked.inlay.protective_lacquer"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "riveted-sprung": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.riveted",
+        "hallmarked.inlay.sprung"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "riveted-tide_etched": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.riveted",
+        "hallmarked.inlay.tide_etched"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "sprung-copper_wound": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.sprung",
+        "hallmarked.inlay.copper_wound"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "sprung-ember_tempered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.sprung",
+        "hallmarked.inlay.ember_tempered"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "sprung-padded": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.sprung",
+        "hallmarked.inlay.padded"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "sprung-protective_lacquer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.sprung",
+        "hallmarked.inlay.protective_lacquer"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "sprung-riveted": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.sprung",
+        "hallmarked.inlay.riveted"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "tide_etched-copper_wound": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.tide_etched",
+        "hallmarked.inlay.copper_wound"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "tide_etched-ember_tempered": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.tide_etched",
+        "hallmarked.inlay.ember_tempered"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "tide_etched-padded": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.tide_etched",
+        "hallmarked.inlay.padded"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "tide_etched-protective_lacquer": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.tide_etched",
+        "hallmarked.inlay.protective_lacquer"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "tide_etched-riveted": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "components": {
+       "hallmarked:inlays": [
+        "hallmarked.inlay.tide_etched",
+        "hallmarked.inlay.riveted"
+       ]
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "copper_wound",
+   "ember_tempered",
+   "far_reaching",
+   "feathered",
+   "flint_edged",
+   "geared",
+   "gilt",
+   "lapis_inlaid",
+   "padded",
+   "protective_lacquer",
+   "quartz_honed",
+   "resonant",
+   "restrung",
+   "riveted",
+   "sprung",
+   "tide_etched",
+   "copper_wound-ember_tempered",
+   "copper_wound-far_reaching",
+   "copper_wound-feathered",
+   "copper_wound-flint_edged",
+   "copper_wound-geared",
+   "copper_wound-lapis_inlaid",
+   "copper_wound-padded",
+   "copper_wound-protective_lacquer",
+   "copper_wound-quartz_honed",
+   "copper_wound-resonant",
+   "copper_wound-restrung",
+   "copper_wound-riveted",
+   "copper_wound-sprung",
+   "copper_wound-tide_etched",
+   "ember_tempered-copper_wound",
+   "ember_tempered-feathered",
+   "ember_tempered-padded",
+   "ember_tempered-protective_lacquer",
+   "ember_tempered-riveted",
+   "ember_tempered-sprung",
+   "ember_tempered-tide_etched",
+   "far_reaching-copper_wound",
+   "far_reaching-flint_edged",
+   "far_reaching-geared",
+   "far_reaching-lapis_inlaid",
+   "far_reaching-quartz_honed",
+   "feathered-copper_wound",
+   "feathered-ember_tempered",
+   "feathered-padded",
+   "feathered-protective_lacquer",
+   "feathered-riveted",
+   "flint_edged-copper_wound",
+   "flint_edged-far_reaching",
+   "flint_edged-geared",
+   "flint_edged-lapis_inlaid",
+   "flint_edged-resonant",
+   "geared-copper_wound",
+   "geared-far_reaching",
+   "geared-flint_edged",
+   "geared-lapis_inlaid",
+   "geared-quartz_honed",
+   "geared-resonant",
+   "lapis_inlaid-copper_wound",
+   "lapis_inlaid-far_reaching",
+   "lapis_inlaid-flint_edged",
+   "lapis_inlaid-geared",
+   "lapis_inlaid-quartz_honed",
+   "lapis_inlaid-resonant",
+   "padded-copper_wound",
+   "padded-ember_tempered",
+   "padded-feathered",
+   "padded-protective_lacquer",
+   "padded-riveted",
+   "padded-sprung",
+   "padded-tide_etched",
+   "protective_lacquer-copper_wound",
+   "protective_lacquer-ember_tempered",
+   "protective_lacquer-feathered",
+   "protective_lacquer-padded",
+   "protective_lacquer-riveted",
+   "protective_lacquer-sprung",
+   "protective_lacquer-tide_etched",
+   "quartz_honed-copper_wound",
+   "quartz_honed-far_reaching",
+   "quartz_honed-geared",
+   "quartz_honed-lapis_inlaid",
+   "quartz_honed-resonant",
+   "resonant-copper_wound",
+   "resonant-flint_edged",
+   "resonant-geared",
+   "resonant-lapis_inlaid",
+   "resonant-quartz_honed",
+   "restrung-copper_wound",
+   "riveted-copper_wound",
+   "riveted-ember_tempered",
+   "riveted-feathered",
+   "riveted-padded",
+   "riveted-protective_lacquer",
+   "riveted-sprung",
+   "riveted-tide_etched",
+   "sprung-copper_wound",
+   "sprung-ember_tempered",
+   "sprung-padded",
+   "sprung-protective_lacquer",
+   "sprung-riveted",
+   "tide_etched-copper_wound",
+   "tide_etched-ember_tempered",
+   "tide_etched-padded",
+   "tide_etched-protective_lacquer",
+   "tide_etched-riveted"
+  ]
+ ]
+}
