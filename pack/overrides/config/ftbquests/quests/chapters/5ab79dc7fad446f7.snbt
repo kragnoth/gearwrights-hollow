@@ -463,5 +463,65 @@
 			x: 8.0d
 			y: 0.875d
 		}
+		{
+			dependencies: ["6CFFD5378624442A"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "2A11E5C0A1B2C305"
+			rewards: [
+				{
+					count: 2
+					id: "0A11E5B2C3050001"
+					item: { count: 1, id: "hallmarked:smiths_scrap" }
+					type: "item"
+				}
+				{
+					id: "0A11E5B2C30500FF"
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [{
+				id: "0A11E5B2C30500AA"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -2.625d
+		}
+		{
+			dependencies: ["3995CD72FD8FED13"]
+			icon: {
+				id: "hallmarked:assay_anvil"
+			}
+			id: "2A11E5C0A1B2C306"
+			rewards: [
+				{
+					count: 1
+					id: "0A11E5B2C3060001"
+					item: { count: 1, id: "hallmarked:smiths_stamp" }
+					type: "item"
+				}
+				{
+					count: 4
+					id: "0A11E5B2C3060002"
+					item: { count: 1, id: "hallmarked:smiths_scrap" }
+					type: "item"
+				}
+				{
+					id: "0A11E5B2C30600FF"
+					type: "xp"
+					xp: 60
+				}
+			]
+			tasks: [{
+				advancement: "hallmarked:set_right"
+				criterion: ""
+				id: "0A11E5B2C30600AA"
+				type: "advancement"
+			}]
+			x: 4.0d
+			y: -4.375d
+		}
 	]
 }

@@ -30,7 +30,7 @@ adv('tempered', 'Temper a piece at the Ashen Altar', 'Piece in the main hand, of
 adv('sealed', 'Set an inlay with a Gearwright\'s Seal', 'It ignores slots and never comes off', 'hallmarked:gearwrights_seal', {i: {'hallmarked:sealed_inlay': I + i} for i in ALL})
 
 F = Q + 'chapters/5ab79dc7fad446f7.snbt'; t = open(F).read()
-goal = lambda i, a: f'id: "{i}"\n\t\t\t\ttype: "checkmark"', lambda i, a: f'advancement: "gearwrights:marks/{a}"\n\t\t\t\tcriterion: ""\n\t\t\t\tid: "{i}"\n\t\t\t\ttype: "advancement"'
+goal = lambda i, a='': f'id: "{i}"\n\t\t\t\ttype: "checkmark"', lambda i, a: f'advancement: "{a if ":" in a else "gearwrights:marks/" + a}"\n\t\t\t\tcriterion: ""\n\t\t\t\tid: "{i}"\n\t\t\t\ttype: "advancement"'
 for i, a in (('5C76E3B849A51F73', 'inlaid'), ('1634C5FACBE6184A', 'unappraised')):   # same task ids, so finished quests stay finished
     old, new = goal[0](i, a), goal[1](i, a); assert old in t or new in t, i; t = t.replace(old, new)
 item = lambda i, id, n: f'\t\t\t\t{{\n\t\t\t\t\tcount: {n}\n\t\t\t\t\tid: "{i}"\n\t\t\t\t\titem: {{ count: 1, id: "{id}" }}\n\t\t\t\t\ttype: "item"\n\t\t\t\t}}\n'
@@ -41,25 +41,29 @@ def quest(q, dep, icon, a, x, y, rew, xp, shape=''):
     if f'id: "{q}"' in t: return
     r = ''.join(item(f'0A11E5{q[-6:]}{n:04X}', id, c) for n, (id, c) in enumerate(rew, 1)) + f'\t\t\t\t{{\n\t\t\t\t\tid: "0A11E5{q[-6:]}00FF"\n\t\t\t\t\ttype: "xp"\n\t\t\t\t\txp: {xp}\n\t\t\t\t}}\n'
     b = (f'\t\t{{\n\t\t\tdependencies: ["{dep}"]\n\t\t\ticon: {{\n\t\t\t\tid: "{icon}"\n\t\t\t}}\n\t\t\tid: "{q}"\n\t\t\trewards: [\n{r}\t\t\t]\n{shape}'
-         f'\t\t\ttasks: [{{\n\t\t\t\t{goal[1]("0A11E5" + q[-6:] + "00AA", a)}\n\t\t\t}}]\n\t\t\tx: {x}d\n\t\t\ty: {y}d\n\t\t}}\n')
+         f'\t\t\ttasks: [{{\n\t\t\t\t{(goal[1] if a else goal[0])("0A11E5" + q[-6:] + "00AA", a)}\n\t\t\t}}]\n\t\t\tx: {x}d\n\t\t\ty: {y}d\n\t\t}}\n')
     end = t.rindex('\t]\n}'); t = t[:end] + b + t[end:]
 TWO, ARM, ASH, SEAL = '2A11E5C0A1B2C301', '2A11E5C0A1B2C302', '2A11E5C0A1B2C303', '2A11E5C0A1B2C304'
 quest(TWO, '6F66978E8F499CC8', 'minecraft:smithing_table', 'two_inlays', 6.0, -2.625, [('minecraft:honeycomb', 4), ('hallmarked:smiths_stamp', 2)], 60)
 quest(ARM, TWO, 'minecraft:honeycomb', 'lacquered', 8.0, -2.625, [('minecraft:amethyst_shard', 8)], 60)
 quest(ASH, '5D4DCC74CEDAF74B', 'minecraft:echo_shard', 'tempered', 8.0, -0.875, [('minecraft:ghast_tear', 2), ('hallmarked:smiths_scrap', 8)], 150)
 quest(SEAL, '5286E4BAFA2210CD', 'minecraft:lapis_lazuli', 'sealed', 8.0, 0.875, [('minecraft:echo_shard', 2)], 200)
+BOOK, RIGHT = '2A11E5C0A1B2C305', '2A11E5C0A1B2C306'
+quest(BOOK, '6CFFD5378624442A', 'minecraft:writable_book', '', 0.0, -2.625, [('hallmarked:smiths_scrap', 2)], 20)
+quest(RIGHT, '3995CD72FD8FED13', 'hallmarked:assay_anvil', 'hallmarked:set_right', 4.0, -4.375, [('hallmarked:smiths_stamp', 1), ('hallmarked:smiths_scrap', 4)], 60)
 open(F, 'w').write(t)
 
 TEXT = {  # quest: (title, subtitle, paragraphs); None keeps what is there
  # ---- Marks of the Maker
  '6CFFD5378624442A': (None, None, ["&6Every forged thing bears a mark.&r The first time a weapon, tool or piece of armour reaches your hands it may roll a &equality&r (Keen, Rusted, Masterful, Forsaken...) and a &egrade&r: Shoddy, Common, Journeyman, Masterwork or &6Gearwrought&r.",
    "&6Affixes&r come with the grade: none on Common, 1-2 on Journeyman, 3-4 on Masterwork, 5-6 on Gearwrought.",
-   "&6Workmanship&r, 1 to 10, is how well the piece itself was made: its own damage, armour or draw. A fine iron sword can beat a poor diamond one. Hold &eShift&r on gear for the details."]),
+   "&6Workmanship&r, 1 to 10, is how well the piece itself was made: its own damage, armour or draw. A fine iron sword can beat a poor diamond one. Hold &eShift&r on gear for the details.",
+   "Got a &cForsaken&r or Shoddy one? Don't throw it away: a &eSmith's Stamp&r sets it right at the Assay Anvil."]),
  '3995CD72FD8FED13': (None, None, ["An anvil, a crafting table, obsidian and smooth stone. Set gear on top with &e2 Smith's Scrap&r, its repair material or obsidian, and strike the hammer to re-roll its mark.",
-   "Workmanship stays as it was. So look for a well-made piece first, then strike it until the mark suits it."]),
+   "Workmanship stays as it was. So look for a well-made piece first, then strike it until the mark suits it.", "To be rid of a bad mark for certain, use a &eSmith's Stamp&r instead."]),
  '1786F1158583BCD1': (None, None, ["Put a piece of gear with no enchantments and no inlays in a &egrindstone&r and it salvages into scrap: 1 for Common, 2 for Journeyman, 4 for Masterwork, 8 for Gearwrought. Fine work gives a little more, poor work a little less.",
-   "&e2 scrap&r re-roll a mark at the Assay Anvil. &e4 scrap&r press into a Smith's Stamp.", "Keep a well-made Common piece or two. They take the most inlays."]),
- '798301FF34AEBEA8': (None, None, ["Copper and paper make two (or press one from four scrap). Every inlay uses one up.", "They also turn up in village smithies, dungeons, mineshafts and pillager outposts."]),
+   "&e2 scrap&r re-roll a mark at the Assay Anvil. &e4 scrap&r press into a Smith's Stamp, enough to set one ruined piece right.", "Keep a well-made Common piece or two. They take the most inlays."]),
+ '798301FF34AEBEA8': (None, None, ["Copper and paper make two (or press one from four scrap). Every inlay uses one up, and so does setting a ruined piece right at the Assay Anvil.", "They also turn up in village smithies, dungeons, mineshafts and pillager outposts."]),
  '6F66978E8F499CC8': ("Inlay", "Choose it, don't roll for it", ["At a &esmithing table&r: a Smith's Stamp, the gear, then a common material. The same material always gives the same bonus, so an inlay is never a gamble.",
    "&6Slots:&r Common 2, Journeyman 1, Masterwork 1. Shoddy and Gearwrought have none.",
    "&6Good first picks:&r quartz on a weapon (+1 Sharpness), lapis on a pickaxe or sword (+1 Fortune and Looting), honeycomb on armour (+1 Protection).",
@@ -68,6 +72,13 @@ TEXT = {  # quest: (title, subtitle, paragraphs); None keeps what is there
  TWO: ("Two Slots, One Tool", "Why Common gear is worth keeping", ["Put &etwo inlays&r on one Common piece. They have to be different kinds: quartz and flint both make an edge, so only one of them fits.",
    "&6Sword or axe:&r quartz (+1 Sharpness) and lapis (+1 Looting).", "&6Pickaxe:&r lapis (+1 Fortune) and redstone (+8% digging speed).",
    "&6Bow:&r string (+4% arrow damage) and copper (+1 Unbreaking).", "&6Shield:&r iron nugget (+1 armour) and copper.", "JEI lists every inlay: press &eU&r on a Smith's Stamp."]),
+ BOOK: ("The Gear Handbook", "Everything is written down in JEI", ["Point at an &eAssay Anvil&r in JEI and press &eU&r. The tabs along the top are the handbook: how marks, grades and appraisal work, then every mark, grade, affix, charm, gear set and unique with its numbers.",
+   "&eU&r on a &egrindstone&r shows what gear salvages for.", "&eU&r on an &eAshen Altar&r shows each offering's odds.", "&eU&r on a &eMountebank's Coffer&r shows his parcels, their contents and what he pays.",
+   "&eU&r on a &eSmith's Stamp&r lists the inlays.", "Tick this once you've had a look."]),
+ RIGHT: ("Set It Right", "No more Forsaken netherite", ["Did good material come out &cForsaken&r, Rusted or Shoddy? Put it in the &eAssay Anvil&r with &eone Smith's Stamp&r and strike the hammer.",
+   "A bad mark becomes one that isn't bad, and a Shoddy piece becomes Common or better. Both are fixed in one strike.",
+   "&6One stamp for anything:&r a wooden sword, a netherite paxel, armour, bows, shields and trinkets. Enchantments and inlays stay.",
+   "Gear that needs it says so in its tooltip. A stamp does nothing to sound gear, and nothing can change a piece the Ashen Altar has sealed."]),
  ARM: ("Dressed for the Job", "Pick by where you're going", ["Start with &ehoneycomb&r on any piece of armour: +1 Protection. It works on all four.",
    "&6Second slot, by journey:&r", "Into the Nether: blaze powder, 15% less time on fire.", "Against heavy hitters: iron nugget (+1 armour) or leather (4% less knockback).",
    "Climbing and mines: on boots, feather (15% less fall damage) or slime ball (two more blocks of safe fall).", "Under water: prismarine shard, for breath on a helmet or faster swimming on leggings."]),
