@@ -66,7 +66,14 @@
 				id: "immersiveengineering:coal_coke"
 			}
 			id: "12C59ECADC68FE65"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "097ABF6BB0F7D970"
+					item: { count: 1, id: "immersiveengineering:treated_wood_horizontal" }
+					type: "item"
+				}
+				{
 				id: "122E4F0F0180AA50"
 				type: "xp"
 				xp: 40
@@ -86,7 +93,14 @@
 				id: "immersiveengineering:treated_wood_horizontal"
 			}
 			id: "5189E5BA548B4584"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0DF28265E4CC962F"
+					item: { count: 1, id: "immersiveengineering:stick_treated" }
+					type: "item"
+				}
+				{
 				id: "113A1833FFE0089F"
 				type: "xp"
 				xp: 40
@@ -106,7 +120,14 @@
 				id: "immersiveengineering:alloybrick"
 			}
 			id: "141E76CC209AFCBF"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0E42882F25DDE135"
+					item: { count: 1, id: "immersiveengineering:blastbrick" }
+					type: "item"
+				}
+				{
 				id: "116DFF740CED96EF"
 				type: "xp"
 				xp: 40
@@ -126,7 +147,14 @@
 				id: "immersiveengineering:blastbrick"
 			}
 			id: "134A31A62327D252"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0FA4927CC8C3E009"
+					item: { count: 1, id: "immersiveengineering:coal_coke" }
+					type: "item"
+				}
+				{
 				id: "19A45834B2219BC2"
 				type: "xp"
 				xp: 60
@@ -175,7 +203,14 @@
 				id: "immersiveengineering:wirecoil_copper"
 			}
 			id: "1EC077742EA87C36"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0253B91A2DDCA6D7"
+					item: { count: 1, id: "immersiveengineering:wirecoil_copper" }
+					type: "item"
+				}
+				{
 				id: "2CC2B4D6A36EBDDF"
 				type: "xp"
 				xp: 60
@@ -231,7 +266,14 @@
 				id: "immersiveengineering:dynamo"
 			}
 			id: "10A3E568309AE8C3"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "000F14289022D593"
+					item: { count: 1, id: "immersiveengineering:component_iron" }
+					type: "item"
+				}
+				{
 				id: "148EE460A89B1AC2"
 				type: "xp"
 				xp: 80
@@ -254,7 +296,14 @@
 				id: "immersiveengineering:capacitor_lv"
 			}
 			id: "743A71B1064BEBFE"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "02F0ED4AFFD58DEA"
+					item: { count: 1, id: "immersiveengineering:wirecoil_copper" }
+					type: "item"
+				}
+				{
 				id: "57078F9221FA47B7"
 				type: "xp"
 				xp: 60
@@ -277,7 +326,14 @@
 			}
 			id: "6A9A2246C6E8E625"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "0F8763F29BB9FBE1"
+					item: { count: 1, id: "immersiveengineering:treated_wood_horizontal" }
+					type: "item"
+				}
+				{
 				id: "16B5FFA618D0686B"
 				type: "xp"
 				xp: 60
@@ -306,7 +362,14 @@
 				id: "immersiveengineering:craftingtable"
 			}
 			id: "1F376662908AD2CB"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "04C81016D6ADFD13"
+					item: { count: 1, id: "minecraft:paper" }
+					type: "item"
+				}
+				{
 				id: "0038A9BA4F3986B6"
 				type: "xp"
 				xp: 60
@@ -348,7 +411,14 @@
 				id: "immersiveengineering:light_engineering"
 			}
 			id: "6540E65438CC404E"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "0BCE5D41CAE08FCE"
+					item: { count: 1, id: "immersiveengineering:component_steel" }
+					type: "item"
+				}
+				{
 				id: "167BD9AB33EB65F2"
 				type: "xp"
 				xp: 80
@@ -371,7 +441,14 @@
 				id: "immersiveengineering:heavy_engineering"
 			}
 			id: "7CC21D67AA058B66"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0E41215EA5409D3A"
+					item: { count: 1, id: "immersiveengineering:component_steel" }
+					type: "item"
+				}
+				{
 				id: "38C0F4C7DCDD3823"
 				type: "xp"
 				xp: 100
@@ -394,7 +471,14 @@
 				id: "immersiveengineering:component_electronic"
 			}
 			id: "1083FE0E6167893A"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "0499BC127153C2F0"
+					item: { count: 1, id: "immersiveengineering:electron_tube" }
+					type: "item"
+				}
+				{
 				id: "19C72BDB1881F7A4"
 				type: "xp"
 				xp: 120
@@ -417,7 +501,14 @@
 				id: "immersiveengineering:wirecoil_electrum"
 			}
 			id: "5EDE560AA6FB9B18"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0D15365DF9E94B69"
+					item: { count: 1, id: "immersiveengineering:wirecoil_electrum" }
+					type: "item"
+				}
+				{
 				id: "149D48FD35877CF0"
 				type: "xp"
 				xp: 100
@@ -445,7 +536,14 @@
 			}
 			id: "1DB17218C17AF38C"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "0E313A261C8F9BA8"
+					item: { count: 1, id: "immersiveengineering:drillhead_iron" }
+					type: "item"
+				}
+				{
 				id: "5AE07A929E2F0AEA"
 				type: "xp"
 				xp: 100
@@ -474,7 +572,14 @@
 				id: "immersivepetroleum:projector"
 			}
 			id: "1FFCC6EA199D201F"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0812AC0704A32BDB"
+					item: { count: 1, id: "minecraft:bucket" }
+					type: "item"
+				}
+				{
 				id: "09BCF11E9A7B8AFC"
 				type: "xp"
 				xp: 120
@@ -494,7 +599,14 @@
 			}
 			id: "2C724421DD6DBB58"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "03CCD47850DBE7A9"
+					item: { count: 1, id: "immersiveengineering:jerrycan" }
+					type: "item"
+				}
+				{
 				id: "48A66128E160144B"
 				type: "xp"
 				xp: 120
@@ -517,7 +629,14 @@
 			}
 			id: "13316C5626F88BC7"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "05DDBBCA0C64235C"
+					item: { count: 1, id: "immersiveengineering:stick_steel" }
+					type: "item"
+				}
+				{
 				id: "631027D4ADDF5FE6"
 				type: "xp"
 				xp: 200
@@ -540,7 +659,14 @@
 			}
 			id: "63122C347D76CD65"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0B7FB3AAF3A9129B"
+					item: { count: 1, id: "immersiveengineering:wirecoil_steel" }
+					type: "item"
+				}
+				{
 				id: "6BFF5071E374AF62"
 				type: "xp"
 				xp: 200

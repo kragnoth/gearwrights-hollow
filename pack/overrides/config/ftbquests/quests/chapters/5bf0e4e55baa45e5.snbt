@@ -76,7 +76,14 @@
 				id: "create:goggles"
 			}
 			id: "32E0A65FD167F57B"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0B7E8A94F6D87A1B"
+					item: { count: 1, id: "create:andesite_alloy" }
+					type: "item"
+				}
+				{
 				id: "2BA509A32812EB66"
 				type: "xp"
 				xp: 30
@@ -119,7 +126,14 @@
 				id: "create:water_wheel"
 			}
 			id: "5CC63310366E9AD5"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "00D01179D51D5CF0"
+					item: { count: 1, id: "create:shaft" }
+					type: "item"
+				}
+				{
 				id: "38574B16437E24DC"
 				type: "xp"
 				xp: 60
@@ -139,7 +153,14 @@
 			}
 			id: "148745C99315421F"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "03D80D4A847F3F98"
+					item: { count: 1, id: "create:white_sail" }
+					type: "item"
+				}
+				{
 				id: "171D5938C5DF04A0"
 				type: "xp"
 				xp: 60
@@ -169,7 +190,14 @@
 				id: "create:millstone"
 			}
 			id: "12014A0369691327"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "063BACA7D151B4CD"
+					item: { count: 1, id: "create:andesite_casing" }
+					type: "item"
+				}
+				{
 				id: "1AA9D4E95BB56F1A"
 				type: "xp"
 				xp: 50
@@ -191,7 +219,14 @@
 				id: "create:mechanical_press"
 			}
 			id: "0D5D16F0841B07DE"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "0D042720DE2AC683"
+					item: { count: 1, id: "create:depot" }
+					type: "item"
+				}
+				{
 				id: "1811478730FAF488"
 				type: "xp"
 				xp: 60
@@ -210,7 +245,14 @@
 				id: "create:belt_connector"
 			}
 			id: "3424FB5E01665A34"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "05E86C24D08FD15E"
+					item: { count: 1, id: "create:andesite_funnel" }
+					type: "item"
+				}
+				{
 				id: "13F3B6F8C68F0004"
 				type: "xp"
 				xp: 40
@@ -233,7 +275,14 @@
 				id: "create:encased_fan"
 			}
 			id: "02080E25D0CF6943"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0765E56E13207EF0"
+					item: { count: 1, id: "minecraft:soul_sand" }
+					type: "item"
+				}
+				{
 				id: "1B4B79C5D999B12C"
 				type: "xp"
 				xp: 60
@@ -255,7 +304,14 @@
 				id: "create:mechanical_mixer"
 			}
 			id: "280004C378E1D020"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0C6ACC6BE00CB744"
+					item: { count: 1, id: "create:zinc_ingot" }
+					type: "item"
+				}
+				{
 				id: "1F5C0F2572DFE7ED"
 				type: "xp"
 				xp: 60
@@ -284,7 +340,14 @@
 				id: "create:blaze_burner"
 			}
 			id: "7F704BE48487E60B"
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "0337F113EE5DC767"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
 				id: "308990DDD0A4AABD"
 				type: "xp"
 				xp: 80
@@ -332,7 +395,14 @@
 				id: "create:brass_casing"
 			}
 			id: "00E2BA4FA89B0FA6"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "0DCEAD7E8E9EA6DE"
+					item: { count: 1, id: "create:brass_funnel" }
+					type: "item"
+				}
+				{
 				id: "1A28357FFB35052A"
 				type: "xp"
 				xp: 60
@@ -352,7 +422,14 @@
 				id: "create:electron_tube"
 			}
 			id: "2957A8594BBB6732"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "05D8A77BEB19A530"
+					item: { count: 1, id: "create:polished_rose_quartz" }
+					type: "item"
+				}
+				{
 				id: "13602E2EA7E3BD58"
 				type: "xp"
 				xp: 60
@@ -375,7 +452,14 @@
 				id: "create:deployer"
 			}
 			id: "7A4A46A438D5138B"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "08E60F4A7A82FDEA"
+					item: { count: 1, id: "create:golden_sheet" }
+					type: "item"
+				}
+				{
 				id: "1ED323FF700E7AF3"
 				type: "xp"
 				xp: 80
@@ -427,7 +511,14 @@
 				id: "create:mechanical_crafter"
 			}
 			id: "1582F2BAEEC13269"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0913BF9B79C2E19A"
+					item: { count: 1, id: "create:brass_ingot" }
+					type: "item"
+				}
+				{
 				id: "1A594DF560A0B55F"
 				type: "xp"
 				xp: 80
@@ -447,7 +538,14 @@
 				id: "create:crushing_wheel"
 			}
 			id: "1F5719DABDF0AA60"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "00E334D38C307C7A"
+					item: { count: 1, id: "create:chute" }
+					type: "item"
+				}
+				{
 				id: "4581900EADE8A1DA"
 				type: "xp"
 				xp: 120
@@ -471,7 +569,14 @@
 				id: "create:steam_engine"
 			}
 			id: "13FDF3EDE4493C97"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0EC6AA0164A85D3F"
+					item: { count: 1, id: "create:copper_sheet" }
+					type: "item"
+				}
+				{
 				id: "1517CF8020989B5D"
 				type: "xp"
 				xp: 100
@@ -498,7 +603,14 @@
 				id: "create:mechanical_pump"
 			}
 			id: "1F3B0FA167BF8B66"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0FF5E14FF38653AD"
+					item: { count: 1, id: "create:fluid_pipe" }
+					type: "item"
+				}
+				{
 				id: "1B5DBA7D2AAEEF72"
 				type: "xp"
 				xp: 60
@@ -533,7 +645,14 @@
 				id: "create:mechanical_arm"
 			}
 			id: "2D4E65541D71B5C0"
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "0DD67CAD98B3E32F"
+					item: { count: 1, id: "create:brass_hand" }
+					type: "item"
+				}
+				{
 				id: "6E017E5A9725AE9E"
 				type: "xp"
 				xp: 80
@@ -552,7 +671,14 @@
 				id: "create:track"
 			}
 			id: "7CEDCF68120F0C81"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "01A0BDAFC9FCAD16"
+					item: { count: 1, id: "create:railway_casing" }
+					type: "item"
+				}
+				{
 				id: "4025B49522B606FF"
 				type: "xp"
 				xp: 150
@@ -585,7 +711,14 @@
 			}
 			id: "3AB1AE232997455F"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "00E96B3D81A382C6"
+					item: { count: 1, id: "create:copper_diving_helmet" }
+					type: "item"
+				}
+				{
 				id: "64E0D1F9D9927D03"
 				type: "xp"
 				xp: 60
@@ -605,7 +738,14 @@
 			}
 			id: "1B69733D2BDECEE4"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "0708624484F8FD68"
+					item: { count: 1, id: "create:industrial_iron_block" }
+					type: "item"
+				}
+				{
 				id: "17BBED8D9409C95A"
 				type: "xp"
 				xp: 40

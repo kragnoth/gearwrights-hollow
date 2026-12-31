@@ -20,7 +20,14 @@
 				id: "enderio:grains_of_infinity"
 			}
 			id: "6820D6A44DE1E5E0"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "057BB6F77D675A35"
+					item: { count: 1, id: "minecraft:flint" }
+					type: "item"
+				}
+				{
 				id: "1319BA6CCEF4C51A"
 				type: "xp"
 				xp: 80
@@ -45,7 +52,14 @@
 				id: "enderio:void_chassis"
 			}
 			id: "151752E057C6E8BD"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0666D6F7BEFCD12A"
+					item: { count: 1, id: "minecraft:iron_bars" }
+					type: "item"
+				}
+				{
 				id: "1103395C9F9BBABD"
 				type: "xp"
 				xp: 100
@@ -64,7 +78,14 @@
 				id: "enderio:alloy_smelter"
 			}
 			id: "31D1DD15F8E1717E"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "093637078EBB03C1"
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
 				id: "186D367DA0C19E03"
 				type: "xp"
 				xp: 120
@@ -84,7 +105,14 @@
 				id: "enderio:stirling_generator"
 			}
 			id: "0DF300F6E16E2372"
-			rewards: [{
+			rewards: [
+				{
+					count: 32
+					id: "05C6C85E30245DDE"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
 				id: "1736D3D44C9C45E1"
 				type: "xp"
 				xp: 80
@@ -106,7 +134,14 @@
 				id: "enderio:sag_mill"
 			}
 			id: "6A1F0339E7EA6AD7"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "08AC8FD4B5C2D16C"
+					item: { count: 1, id: "minecraft:flint" }
+					type: "item"
+				}
+				{
 				id: "49FC3EBBE2D5CD64"
 				type: "xp"
 				xp: 150
@@ -160,7 +195,14 @@
 				id: "enderio:conduit_binder"
 			}
 			id: "7C4AC0DDE7E1C0A9"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "07580BED76E1D92A"
+					item: { count: 1, id: "enderio:conduit_binder" }
+					type: "item"
+				}
+				{
 				id: "1F85E73161F5A857"
 				type: "xp"
 				xp: 100
@@ -188,7 +230,14 @@
 				id: "enderio:basic_capacitor"
 			}
 			id: "1171D34458A76C8C"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "07013EF4930FA33E"
+					item: { count: 1, id: "enderio:energetic_alloy_ingot" }
+					type: "item"
+				}
+				{
 				id: "1E6930E0489840C8"
 				type: "xp"
 				xp: 100
@@ -257,7 +306,14 @@
 				id: "enderio:octadic_capacitor"
 			}
 			id: "1DA7932FFF339A21"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "06188E91F7D70304"
+					item: { count: 1, id: "enderio:vibrant_alloy_ingot" }
+					type: "item"
+				}
+				{
 				id: "2D3B34963B6C7F52"
 				type: "xp"
 				xp: 200
@@ -279,7 +335,14 @@
 				id: "enderio:soularium_ingot"
 			}
 			id: "1A1F1B5F4FABD86B"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0305A543044F0F60"
+					item: { count: 1, id: "minecraft:soul_sand" }
+					type: "item"
+				}
+				{
 				id: "0F5B16C573E3812B"
 				type: "xp"
 				xp: 150
@@ -309,7 +372,14 @@
 				id: "enderio:soul_binder"
 			}
 			id: "1AA3A8364A645A71"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "0F1EBDB1E3EE5665"
+					item: { count: 1, id: "enderio:soul_vial" }
+					type: "item"
+				}
+				{
 				id: "7FB3542C807FCB41"
 				type: "xp"
 				xp: 250
@@ -330,7 +400,14 @@
 			}
 			id: "6D2A5A9B3FEE36A7"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "063ABA697AA5E4C7"
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
 				id: "38659C5AC33E471B"
 				type: "xp"
 				xp: 200
@@ -349,7 +426,14 @@
 				id: "enderio_evolution:crude_steel_ingot"
 			}
 			id: "5546B2118F187120"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "031DDBD78C14AAD9"
+					item: { count: 1, id: "minecraft:coal_block" }
+					type: "item"
+				}
+				{
 				id: "0E31D9A82D7EABE6"
 				type: "xp"
 				xp: 150
@@ -372,7 +456,14 @@
 				id: "enderio_evolution:crystalline_alloy_ingot"
 			}
 			id: "1834DD7C470E7D35"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "010B578D2051CD0C"
+					item: { count: 1, id: "minecraft:diamond" }
+					type: "item"
+				}
+				{
 				id: "1ADB6490F516DBA8"
 				type: "xp"
 				xp: 250
@@ -395,7 +486,14 @@
 				id: "enderio_evolution:melodic_alloy_ingot"
 			}
 			id: "7FA2D4388268577E"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0A91FEB24CAA04B6"
+					item: { count: 1, id: "minecraft:chorus_fruit" }
+					type: "item"
+				}
+				{
 				id: "5E442D465A2368C1"
 				type: "xp"
 				xp: 350
@@ -449,7 +547,14 @@
 				id: "enderio_evolution:stellar_infinity_generator"
 			}
 			id: "23019BC6BBA03951"
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "0B3652C25695EFF2"
+					item: { count: 1, id: "minecraft:nether_star" }
+					type: "item"
+				}
+				{
 				id: "4D973BDBF6B88E12"
 				type: "xp"
 				xp: 500

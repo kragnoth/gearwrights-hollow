@@ -17,7 +17,14 @@
 				id: "minecraft:nether_star"
 			}
 			id: "19B194ACE385364D"
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "0BB434E0C20067EF"
+					item: { count: 1, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
 				id: "13E6F216B37DFE38"
 				type: "xp"
 				xp: 100
@@ -37,7 +44,14 @@
 				id: "create:precision_mechanism"
 			}
 			id: "153A17B48234DF69"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0600363791C21953"
+					item: { count: 1, id: "create:brass_block" }
+					type: "item"
+				}
+				{
 				id: "15F6D1A53F3B2EA4"
 				type: "xp"
 				xp: 300
@@ -60,7 +74,14 @@
 				id: "immersiveengineering:component_electronic"
 			}
 			id: "1FFEA22C220CA8CD"
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "0FDFAD6373DA96AD"
+					item: { count: 1, id: "immersiveengineering:ingot_steel" }
+					type: "item"
+				}
+				{
 				id: "1ACF87491601E5B8"
 				type: "xp"
 				xp: 300
@@ -83,7 +104,14 @@
 				id: "neovitae:deus_scribe_tool"
 			}
 			id: "298327E3CA3B811D"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "029719BEA7800CDB"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
 				id: "104A3B5C8FBE1F96"
 				type: "xp"
 				xp: 300
@@ -105,7 +133,14 @@
 				id: "hallmarked:gearwrights_seal"
 			}
 			id: "1B48676417F25F95"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "036F140056C9426D"
+					item: { count: 1, id: "hallmarked:smiths_stamp" }
+					type: "item"
+				}
+				{
 				id: "49BE1DEAEFB22D71"
 				type: "xp"
 				xp: 300
@@ -127,7 +162,14 @@
 				id: "enderio_evolution:stellar_alloy_ingot"
 			}
 			id: "24FF8D3D7D8BAFF7"
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "001D271CF3476603"
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
 				id: "1609615E6E17C298"
 				type: "xp"
 				xp: 300

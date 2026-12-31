@@ -42,7 +42,14 @@
 				id: "farmersdelight:cutting_board"
 			}
 			id: "173B132B7DB42AE6"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0CD7CA2E96FDCB43"
+					item: { count: 1, id: "farmersdelight:tomato_seeds" }
+					type: "item"
+				}
+				{
 				id: "1D814994498869EC"
 				type: "xp"
 				xp: 30
@@ -61,7 +68,14 @@
 				id: "farmersdelight:stove"
 			}
 			id: "17625355F3CCB5EE"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0EE7C345CF2612F7"
+					item: { count: 1, id: "minecraft:charcoal" }
+					type: "item"
+				}
+				{
 				id: "0824BF75BF36A801"
 				type: "xp"
 				xp: 40
@@ -81,7 +95,14 @@
 			}
 			id: "0886FE6172DC6BC8"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "06EBB5393614BA93"
+					item: { count: 1, id: "farmersdelight:onion" }
+					type: "item"
+				}
+				{
 				id: "281CE8432E3E2AD8"
 				type: "xp"
 				xp: 30
@@ -124,7 +145,14 @@
 				id: "farmersdelight:rice"
 			}
 			id: "2B2626D1078397C0"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0CA297C49A4991DB"
+					item: { count: 1, id: "farmersdelight:cooked_rice" }
+					type: "item"
+				}
+				{
 				id: "17A2034521D6DF20"
 				type: "xp"
 				xp: 40
@@ -168,7 +196,14 @@
 			}
 			id: "3AA434B3A5757F79"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 32
+					id: "00D49A5A969572D7"
+					item: { count: 1, id: "minecraft:wheat" }
+					type: "item"
+				}
+				{
 				id: "25A3B2C03D91C3B1"
 				type: "xp"
 				xp: 40
@@ -187,7 +222,14 @@
 				id: "minersdelight:copper_pot"
 			}
 			id: "1947632930DD2ED5"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "083402535A320411"
+					item: { count: 1, id: "minersdelight:cave_carrot" }
+					type: "item"
+				}
+				{
 				id: "3243E1F8E8CADDD8"
 				type: "xp"
 				xp: 40
@@ -207,7 +249,14 @@
 			}
 			id: "1B170298E9E96C9D"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "08FF597888C3011E"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
 				id: "09762E7604A15A0D"
 				type: "xp"
 				xp: 30
@@ -230,7 +279,14 @@
 				id: "mynethersdelight:nether_bricks_stove"
 			}
 			id: "1FFFE7E38426A925"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "02F87C5922E3F824"
+					item: { count: 1, id: "mynethersdelight:bullet_pepper" }
+					type: "item"
+				}
+				{
 				id: "1BE7C68811BF7271"
 				type: "xp"
 				xp: 60

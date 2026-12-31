@@ -25,7 +25,18 @@ class T:
 
 def chapel(t):
     """the bell tower of the church was walled up all round: a doorway from the nave to its ladder"""
-    for y in (5, 6): t.put((12, y, 15), AIR)
+    foot = min((y for x, y, z in t.at if (x, z) == (13, 18) and 'ladder' in t.name((x, y, z))), default=None)
+    door = [(12, foot, 15), (12, foot + 1, 15)] if foot is not None else []
+    if not door or not all(re.search('(stone|bricks?|planks|_log|_wood|mud|terracotta|sandstone|tuff|deepslate|ice|andesite)$', t.name(p)) for p in door): return False
+    if any(re.search('_(door|bed)$', t.name((12, p[1], z))) for p in door for z in (14, 16)): return False
+    for p in door: t.put(p, AIR)
+    return True
+def barricade(t):
+    """a barricade stood right before the only door: now it is dragged aside, against the wall"""
+    done = 0
+    for y in (5, 6):
+        if t.name((4, y, 11)).endswith('_fence') and t.name((3, y, 11)) == AIR and t.name((4, y, 10)).endswith('_door'): t.swap((4, y, 11), (3, y, 11)); done += 1
+    return done
 def mill(t):
     """a barrel stood in front of the door to the roof"""
     t.swap((4, 10, 4), (4, 10, 3))
@@ -47,9 +58,11 @@ def headroom(t):
 
 if __name__ == '__main__':
     D = os.path.expanduser(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../pack/overrides/kubejs/data'); n = 0
-    for f in sorted(glob.glob(D + '/dying_world/structure/*/*chapel_*.nbt')):
-        t = T(nbtio.load(f)); ladder = 'ladder' in t.name((13, 5, 18)); shut = all(t.name((12, y, 15)) != AIR and (12, y, 15) in t.at for y in (5, 6))
-        if ladder and shut: chapel(t); nbtio.save(f, t.n); n += 1
+    for f in sorted(glob.glob(D + '/dying_world/structure/**/*.nbt', recursive=True)):
+        k = os.path.basename(f); fix = chapel if 'chapel' in k else barricade if 'smokehouse_ruined_fort' in k else None
+        if not fix: continue
+        t = T(nbtio.load(f))
+        if fix(t): nbtio.save(f, t.n); n += 1
     f = D + '/gearwrights/structure/village/desert/watermill.nbt'
     if os.path.exists(f):
         t = T(nbtio.load(f))

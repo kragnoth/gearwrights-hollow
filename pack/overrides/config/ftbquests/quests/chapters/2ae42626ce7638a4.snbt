@@ -17,7 +17,14 @@
 				id: "sophisticatedstorage:barrel"
 			}
 			id: "16FAC7ED36D37B93"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "09E687F7B555942C"
+					item: { count: 1, id: "sophisticatedstorage:upgrade_base" }
+					type: "item"
+				}
+				{
 				id: "0A5DB56C1CD6DA60"
 				type: "xp"
 				xp: 40
@@ -38,7 +45,14 @@
 				id: "sophisticatedstorage:iron_barrel"
 			}
 			id: "46BD39B12D79FEFF"
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "08F32CF4790FFD26"
+					item: { count: 1, id: "sophisticatedstorage:upgrade_base" }
+					type: "item"
+				}
+				{
 				id: "14A2725DAFE3F50C"
 				type: "xp"
 				xp: 40
@@ -57,7 +71,14 @@
 				id: "sophisticatedstorage:controller"
 			}
 			id: "1779EFF92A4833D6"
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "096895C3A9AD0879"
+					item: { count: 1, id: "sophisticatedstorage:storage_link" }
+					type: "item"
+				}
+				{
 				id: "44D0FE418A186C49"
 				type: "xp"
 				xp: 80
@@ -84,7 +105,14 @@
 				id: "toms_storage:inventory_connector"
 			}
 			id: "4B30B481AFDBE073"
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "04874BF90CAB3543"
+					item: { count: 1, id: "toms_storage:inventory_cable" }
+					type: "item"
+				}
+				{
 				id: "1DD7DE4971780E02"
 				type: "xp"
 				xp: 80
@@ -115,7 +143,14 @@
 			}
 			id: "13C9242AD1C383A9"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0D389FA219AF5F7D"
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
 				id: "1B96424CA9343C3D"
 				type: "xp"
 				xp: 120
@@ -134,7 +169,14 @@
 				id: "moderndynamics:item_pipe"
 			}
 			id: "2BCDDD34148FFD5E"
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "0AB63AC7CE06C995"
+					item: { count: 1, id: "minecraft:hopper" }
+					type: "item"
+				}
+				{
 				id: "118EBF9FD24A0C80"
 				type: "xp"
 				xp: 40
@@ -157,7 +199,14 @@
 				id: "sfm:manager"
 			}
 			id: "7D0A910209341E16"
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "057FBFF4CCEBF6E1"
+					item: { count: 1, id: "sfm:labelgun" }
+					type: "item"
+				}
+				{
 				id: "6A2D448D1EE70A02"
 				type: "xp"
 				xp: 150
@@ -193,7 +242,14 @@
 			}
 			id: "27C8D5C6173BEEE8"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "04DFA32933CEC9DE"
+					item: { count: 1, id: "tarbound:tallow" }
+					type: "item"
+				}
+				{
 				id: "0DB7EA00300A779E"
 				type: "xp"
 				xp: 80
@@ -213,7 +269,14 @@
 			}
 			id: "18043DBA9C6C7564"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "048469773D5A6CFA"
+					item: { count: 1, id: "minecraft:hopper" }
+					type: "item"
+				}
+				{
 				id: "185754BCE023477D"
 				type: "xp"
 				xp: 60

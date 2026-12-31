@@ -40,7 +40,14 @@
 				id: "naturescompass:naturescompass"
 			}
 			id: "1DB9AC93B6A15FCE"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "079A6A93E5B66B9F"
+					item: { count: 1, id: "minecraft:bread" }
+					type: "item"
+				}
+				{
 				id: "1EF6238A9B859DB4"
 				type: "xp"
 				xp: 40
@@ -59,7 +66,14 @@
 				id: "explorerscompass:explorerscompass"
 			}
 			id: "0B385E6864BCD839"
-			rewards: [{
+			rewards: [
+				{
+					count: 32
+					id: "0260F1D8F3E13494"
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+				{
 				id: "4A687BE79934D003"
 				type: "xp"
 				xp: 40
@@ -155,7 +169,14 @@
 			}
 			id: "58CB18617B1DD9BC"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0F6198CAE56D6ED7"
+					item: { count: 1, id: "minecraft:candle" }
+					type: "item"
+				}
+				{
 				id: "17C816C12ED84224"
 				type: "xp"
 				xp: 80
@@ -175,7 +196,14 @@
 			}
 			id: "1FEE284A9EE61BA6"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "0DCF9964BF4D3EAA"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
 				id: "1E481C75F250708B"
 				type: "xp"
 				xp: 80
@@ -195,7 +223,14 @@
 			}
 			id: "60619758FD3C6B9D"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "0630AD5FC566C503"
+					item: { count: 1, id: "minecraft:scaffolding" }
+					type: "item"
+				}
+				{
 				id: "1A2EE2E1626E6143"
 				type: "xp"
 				xp: 80
@@ -214,7 +249,14 @@
 				id: "regions_unexplored:redwood_log"
 			}
 			id: "07268CF115C7FA2E"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0CFE3129745F05B6"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
 				id: "1F3DE4F269547235"
 				type: "xp"
 				xp: 40
@@ -234,7 +276,14 @@
 				id: "atmospheric:rosewood_log"
 			}
 			id: "37D2498EB5D60EE3"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "01FF2C1A1FDF0536"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
 				id: "193A1C1DC0FE7A32"
 				type: "xp"
 				xp: 40
@@ -255,7 +304,14 @@
 			}
 			id: "1633BC0C0E33DDE5"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "030ACED90D65014B"
+					item: { count: 1, id: "minecraft:honey_bottle" }
+					type: "item"
+				}
+				{
 				id: "062678A8CB473927"
 				type: "xp"
 				xp: 40
@@ -276,7 +332,14 @@
 			}
 			id: "578AC9E8AC1A8009"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "05CB96C7EA36FAFB"
+					item: { count: 1, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+				{
 				id: "57DE7B5508A71EA8"
 				type: "xp"
 				xp: 40
@@ -299,7 +362,14 @@
 				id: "caverns_and_chasms:silver_ingot"
 			}
 			id: "186327154F8BCBBD"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0ABE7F8C8C3FED79"
+					item: { count: 1, id: "caverns_and_chasms:silver_ingot" }
+					type: "item"
+				}
+				{
 				id: "102874BFF3A6F0E8"
 				type: "xp"
 				xp: 60
@@ -320,7 +390,14 @@
 			}
 			id: "1A832FD6078FBC3B"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "0840A2A7F6624474"
+					item: { count: 1, id: "caverns_and_chasms:spinel" }
+					type: "item"
+				}
+				{
 				id: "11A6B9F241F5EDFA"
 				type: "xp"
 				xp: 60

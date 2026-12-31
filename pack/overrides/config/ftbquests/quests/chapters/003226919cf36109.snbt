@@ -56,7 +56,14 @@
 				id: "neovitae:ara_vitae"
 			}
 			id: "676BFBF2B0FA5E96"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0336D58DB7F71DF0"
+					item: { count: 1, id: "minecraft:cooked_beef" }
+					type: "item"
+				}
+				{
 				id: "19C5917DB50DC0E3"
 				type: "xp"
 				xp: 60
@@ -96,7 +103,14 @@
 				id: "neovitae:tabula_rasa"
 			}
 			id: "60DBB225B57F41C9"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "07B9A329BE443103"
+					item: { count: 1, id: "neovitae:tabula_rasa" }
+					type: "item"
+				}
+				{
 				id: "19B36ADCE2616743"
 				type: "xp"
 				xp: 40
@@ -119,7 +133,14 @@
 				id: "neovitae:tabula_vitae"
 			}
 			id: "1AA8F55AA07123FE"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0AE1BEAF3CD0FD2F"
+					item: { count: 1, id: "neovitae:tabula_rasa" }
+					type: "item"
+				}
+				{
 				id: "655419B6F041E977"
 				type: "xp"
 				xp: 80
@@ -138,7 +159,14 @@
 				id: "neovitae:sigil_divination"
 			}
 			id: "02125D4D8DD1ED8B"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "04747CACE59CE0D7"
+					item: { count: 1, id: "neovitae:tabula_rasa" }
+					type: "item"
+				}
+				{
 				id: "540A773FA729E561"
 				type: "xp"
 				xp: 60
@@ -157,7 +185,14 @@
 				id: "neovitae:sigil_water"
 			}
 			id: "00A027F0F6E654B9"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0BE79EEB151E9859"
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
 				id: "119FEF80C17C18FD"
 				type: "xp"
 				xp: 80
@@ -183,7 +218,14 @@
 				id: "neovitae:rune_blank"
 			}
 			id: "33E5B1351885CBCE"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "08D1832F2B290EA0"
+					item: { count: 1, id: "neovitae:rune_blank" }
+					type: "item"
+				}
+				{
 				id: "1D5B69D731E149A8"
 				type: "xp"
 				xp: 100
@@ -204,7 +246,14 @@
 				id: "neovitae:blood_orb_apprentice"
 			}
 			id: "10718B2480884D37"
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "0876D447B2AD62A8"
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
 				id: "19019F15D4923401"
 				type: "xp"
 				xp: 100
@@ -223,7 +272,14 @@
 				id: "neovitae:hellfire_forge"
 			}
 			id: "14499DB1DC5AABD0"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "085C958D240F0C23"
+					item: { count: 1, id: "minecraft:coal_block" }
+					type: "item"
+				}
+				{
 				id: "781FED07C71A9FAA"
 				type: "xp"
 				xp: 100
@@ -242,7 +298,14 @@
 				id: "neovitae:spiritus_gem_petty"
 			}
 			id: "1210AF3C76111BF1"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "068500F2CA1F9673"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
 				id: "611F5EBCBD691A75"
 				type: "xp"
 				xp: 60
@@ -261,7 +324,14 @@
 				id: "neovitae:sentient_sword"
 			}
 			id: "1043FBC3EE5F85BB"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0735D2B3BE8DED89"
+					item: { count: 1, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
 				id: "1796FBB31BB6B670"
 				type: "xp"
 				xp: 120
@@ -280,7 +350,14 @@
 				id: "neovitae:master_ritual_stone"
 			}
 			id: "6678398A93730B68"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0E0256C8340CF15C"
+					item: { count: 1, id: "neovitae:ritual_stone" }
+					type: "item"
+				}
+				{
 				id: "2EC60BA7A6DD3B76"
 				type: "xp"
 				xp: 150
@@ -307,7 +384,14 @@
 				id: "neovitae:activation_crystal_weak"
 			}
 			id: "6DE4A25BC52F5DCB"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "00C860F9C319369C"
+					item: { count: 1, id: "neovitae:ritual_stone" }
+					type: "item"
+				}
+				{
 				id: "14479FCA14FB0D99"
 				type: "xp"
 				xp: 60
@@ -327,7 +411,14 @@
 			}
 			id: "10D5F4379889D914"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "02941B49C8C7B5C3"
+					item: { count: 1, id: "minecraft:charcoal" }
+					type: "item"
+				}
+				{
 				id: "1E57152507DF78B7"
 				type: "xp"
 				xp: 80
@@ -346,7 +437,14 @@
 				id: "neovitae:athanor"
 			}
 			id: "26A86968083FBC04"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "08B824100CE361FE"
+					item: { count: 1, id: "neovitae:amethyst_dust" }
+					type: "item"
+				}
+				{
 				id: "007C2FCA2985AB80"
 				type: "xp"
 				xp: 120
@@ -368,7 +466,14 @@
 				id: "neovitae:blood_orb_magician"
 			}
 			id: "57BA6B8AE5057DBC"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "01AA39D6D18BFBB8"
+					item: { count: 1, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+				{
 				id: "196500619B4A00E8"
 				type: "xp"
 				xp: 200
@@ -392,7 +497,14 @@
 			}
 			id: "1ABA65DC155850C5"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0E484C1777F78978"
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
 				id: "2B974BF7075D4291"
 				type: "xp"
 				xp: 150
@@ -474,7 +586,14 @@
 				id: "neovitae:guide_book"
 			}
 			id: "05618F9306EA04D2"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "0FB51DEAE108A1E2"
+					item: { count: 1, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+				{
 				id: "3D96504FEF832853"
 				type: "xp"
 				xp: 20
@@ -493,7 +612,14 @@
 				id: "neovitae:throwing_dagger"
 			}
 			id: "686BBB6FCE3719DC"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0B7D3CBF31BA414B"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
 				id: "31D67E6F53034F9B"
 				type: "xp"
 				xp: 60
@@ -513,7 +639,14 @@
 				id: "neovitae:blood_lantern"
 			}
 			id: "6D9C3E6DBF8F2976"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "00EDCF6FC0E86236"
+					item: { count: 1, id: "minecraft:glowstone_dust" }
+					type: "item"
+				}
+				{
 				id: "4A728A1A3F5EF1E0"
 				type: "xp"
 				xp: 80
@@ -532,7 +665,14 @@
 				id: "neovitae:sigil_holding"
 			}
 			id: "679FB6B2F879995D"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "035A8ACA2BFC2DBB"
+					item: { count: 1, id: "minecraft:leather" }
+					type: "item"
+				}
+				{
 				id: "6967C6D24D88B26D"
 				type: "xp"
 				xp: 100
@@ -551,7 +691,14 @@
 				id: "neovitae:sigil_green_grove"
 			}
 			id: "1350FB05A3F1E8AC"
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "0271F0D8D595C71E"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
 				id: "4DF52EB7AD179B7D"
 				type: "xp"
 				xp: 100
@@ -570,7 +717,14 @@
 				id: "neovitae:master_ritual_stone"
 			}
 			id: "12566167BEFCCF0A"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0BE66124231368B5"
+					item: { count: 1, id: "neovitae:ritual_stone" }
+					type: "item"
+				}
+				{
 				id: "137957E344F86E88"
 				type: "xp"
 				xp: 150
@@ -629,7 +783,14 @@
 				id: "neovitae:raw_demonite"
 			}
 			id: "60DBF1D87DA15350"
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "0BF26C4A603C8506"
+					item: { count: 1, id: "minecraft:quartz" }
+					type: "item"
+				}
+				{
 				id: "3EC52F674B8671D6"
 				type: "xp"
 				xp: 150
@@ -649,7 +810,14 @@
 				id: "neovitae:bloodstone_brick"
 			}
 			id: "494EEC611CFA869C"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0859674E325EB87C"
+					item: { count: 1, id: "neovitae:bloodstone_brick" }
+					type: "item"
+				}
+				{
 				id: "5A5A214558F49AA8"
 				type: "xp"
 				xp: 200
@@ -734,7 +902,14 @@
 				id: "neovitae:crystal_cluster"
 			}
 			id: "273598A81C9EC9AA"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "05A7BFE0428B8B7F"
+					item: { count: 1, id: "minecraft:glowstone" }
+					type: "item"
+				}
+				{
 				id: "0EC497DCC7295F98"
 				type: "xp"
 				xp: 300
@@ -796,7 +971,14 @@
 				id: "neovitae:raw_spiritus_crystal"
 			}
 			id: "36C14B7B7950F73C"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "07DD6381B200645A"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
 				id: "4682DA4C4718D7D8"
 				type: "xp"
 				xp: 150

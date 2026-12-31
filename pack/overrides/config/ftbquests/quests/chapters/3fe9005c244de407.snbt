@@ -118,7 +118,14 @@
 				id: "minecraft:nether_star"
 			}
 			id: "1987E9725CC98C1F"
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "0AA104D368F26DF4"
+					item: { count: 1, id: "comforts:sleeping_bag_white" }
+					type: "item"
+				}
+				{
 				id: "1404825C2163604B"
 				type: "xp"
 				xp: 30
@@ -208,7 +215,14 @@
 			}
 			id: "167DAAEEACAB3C58"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0BE2F71CA99AC0B7"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
 				id: "155C909A56ADCE2A"
 				type: "xp"
 				xp: 40

@@ -20,7 +20,14 @@
 				id: "create:brass_ingot"
 			}
 			id: "144D3DB8A8212C23"
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "051E51143D1762E7"
+					item: { count: 1, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+				{
 				id: "159FD5FB5D363D73"
 				type: "xp"
 				xp: 80
@@ -48,7 +55,14 @@
 				id: "create_new_age:copper_wire"
 			}
 			id: "1C5483584593A5FF"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0834763C25FC2861"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
 				id: "791DD582D27A0CB0"
 				type: "xp"
 				xp: 40
@@ -68,7 +82,14 @@
 				id: "create_new_age:generator_coil"
 			}
 			id: "5321873E518AA3DE"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0E188E6029DFE57E"
+					item: { count: 1, id: "create_new_age:copper_wire" }
+					type: "item"
+				}
+				{
 				id: "18B94D8972A4AA25"
 				type: "xp"
 				xp: 80
@@ -97,7 +118,14 @@
 				id: "create_new_age:basic_energiser"
 			}
 			id: "10BC5205866CCBE0"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0FB892B4F58513D9"
+					item: { count: 1, id: "create:brass_ingot" }
+					type: "item"
+				}
+				{
 				id: "18EDDFD9A02918B6"
 				type: "xp"
 				xp: 80
@@ -116,7 +144,14 @@
 				id: "create_new_age:basic_motor"
 			}
 			id: "1AFD332FD6A46723"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "01C0F59807113FE2"
+					item: { count: 1, id: "create_new_age:copper_wire" }
+					type: "item"
+				}
+				{
 				id: "1E85A7DBA7C9CD48"
 				type: "xp"
 				xp: 80
@@ -140,7 +175,14 @@
 			}
 			id: "5104D335CD2940FB"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "00C8B11D97D85E94"
+					item: { count: 1, id: "create:electron_tube" }
+					type: "item"
+				}
+				{
 				id: "1CCD533CC2D3DEE0"
 				type: "xp"
 				xp: 120
@@ -160,7 +202,14 @@
 			}
 			id: "1E025228F8BD35A9"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0825C5CC028FED9F"
+					item: { count: 1, id: "create:copper_sheet" }
+					type: "item"
+				}
+				{
 				id: "1D265E4014B0C4CD"
 				type: "xp"
 				xp: 80
@@ -184,7 +233,14 @@
 			}
 			id: "1C94616AF7AFA114"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "09261929657BF8B7"
+					item: { count: 1, id: "immersiveengineering:ingot_lead" }
+					type: "item"
+				}
+				{
 				id: "1DC0685AA332A252"
 				type: "xp"
 				xp: 250
@@ -206,7 +262,14 @@
 				id: "create_enchantment_industry:blaze_enchanter"
 			}
 			id: "1AAC296738057B01"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "06493D9A3E193AF7"
+					item: { count: 1, id: "minecraft:experience_bottle" }
+					type: "item"
+				}
+				{
 				id: "470ED40D36E7A08C"
 				type: "xp"
 				xp: 120
@@ -229,7 +292,14 @@
 			}
 			id: "1A814004DE1E5793"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "029ED7ED9A224878"
+					item: { count: 1, id: "minecraft:book" }
+					type: "item"
+				}
+				{
 				id: "1505AF417ED26E67"
 				type: "xp"
 				xp: 80
@@ -252,7 +322,14 @@
 				id: "createpropulsion:thruster"
 			}
 			id: "00E6858C4D66AFEA"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0359CE706DAA9964"
+					item: { count: 1, id: "minecraft:blaze_powder" }
+					type: "item"
+				}
+				{
 				id: "1102FDD0D1A55F01"
 				type: "xp"
 				xp: 120
@@ -272,7 +349,14 @@
 			}
 			id: "024E9E3A769200FB"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "077330C90AAB6BD3"
+					item: { count: 1, id: "immersiveengineering:ingot_steel" }
+					type: "item"
+				}
+				{
 				id: "55723C6F560B9286"
 				type: "xp"
 				xp: 150
@@ -291,7 +375,14 @@
 				id: "immersive_aircraft:biplane"
 			}
 			id: "1D12C7F2B8996F30"
-			rewards: [{
+			rewards: [
+				{
+					count: 32
+					id: "0E53F8A57CFAA3DA"
+					item: { count: 1, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
 				id: "1FF89E29D7756C16"
 				type: "xp"
 				xp: 150
@@ -311,7 +402,14 @@
 			}
 			id: "7E22D5FFB030228D"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "08F9B023C19DF287"
+					item: { count: 1, id: "immersiveengineering:component_iron" }
+					type: "item"
+				}
+				{
 				id: "10076055D1DB0B53"
 				type: "xp"
 				xp: 80

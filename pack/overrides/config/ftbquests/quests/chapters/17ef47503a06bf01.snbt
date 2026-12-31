@@ -54,7 +54,14 @@
 				id: "cultivar:seed"
 			}
 			id: "1FEEEE58F254630A"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "056541B24D489435"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
 				id: "10D3DC854EDB1565"
 				type: "xp"
 				xp: 40
@@ -133,7 +140,14 @@
 				id: "cultivar:botanical_ledger"
 			}
 			id: "15981315D8E15640"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "07B185E878A90DB6"
+					item: { count: 1, id: "minecraft:glass_bottle" }
+					type: "item"
+				}
+				{
 				id: "18CED58D8FA5ECE3"
 				type: "xp"
 				xp: 60
@@ -156,7 +170,14 @@
 				id: "cultivar:assaying_engine"
 			}
 			id: "1D80A2345C445B54"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "059F52690E9D6EC8"
+					item: { count: 1, id: "create:andesite_alloy" }
+					type: "item"
+				}
+				{
 				id: "10CAFA78D5CB9060"
 				type: "xp"
 				xp: 100
@@ -175,7 +196,14 @@
 				id: "cultivar:timber_trellis"
 			}
 			id: "53EF2F5E4594BF06"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0A5BD1B67C469EC6"
+					item: { count: 1, id: "minecraft:paper" }
+					type: "item"
+				}
+				{
 				id: "1E028B8A19232C51"
 				type: "xp"
 				xp: 60
@@ -198,7 +226,14 @@
 				id: "cultivar:iron_trellis"
 			}
 			id: "2344E3F3B68C7982"
-			rewards: [{
+			rewards: [
+				{
+					count: 12
+					id: "087FC0BF96E0433A"
+					item: { count: 1, id: "minecraft:iron_nugget" }
+					type: "item"
+				}
+				{
 				id: "5B335F122436F68D"
 				type: "xp"
 				xp: 60
@@ -222,7 +257,14 @@
 				id: "cultivar:transplanting_spade"
 			}
 			id: "1862865E48071367"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "02D5879090EBBF61"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
 				id: "1F84A2287036AAD0"
 				type: "xp"
 				xp: 60
@@ -249,7 +291,14 @@
 			}
 			id: "176C10B493F6F7F3"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "023613E41863E92B"
+					item: { count: 1, id: "minecraft:shears" }
+					type: "item"
+				}
+				{
 				id: "1E79103BA727A510"
 				type: "xp"
 				xp: 40
@@ -271,7 +320,14 @@
 				id: "cultivar:seed_satchel"
 			}
 			id: "1E13D3A6D92FBD98"
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "0A33BD096505D5B9"
+					item: { count: 1, id: "minecraft:bone_meal" }
+					type: "item"
+				}
+				{
 				id: "4CD201F205DBA855"
 				type: "xp"
 				xp: 80
@@ -300,7 +356,14 @@
 				id: "cultivar:bell_cloche"
 			}
 			id: "3F393C78A0D19093"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0949A9A3FBAE7F82"
+					item: { count: 1, id: "minecraft:glass" }
+					type: "item"
+				}
+				{
 				id: "3A5DF0F7B2598D84"
 				type: "xp"
 				xp: 60
@@ -346,7 +409,14 @@
 				id: "cultivar:sprinkler"
 			}
 			id: "66E1C915542C420B"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "04AF7EF57C391D39"
+					item: { count: 1, id: "create:fluid_pipe" }
+					type: "item"
+				}
+				{
 				id: "15B71DB40798E00E"
 				type: "xp"
 				xp: 80
@@ -369,7 +439,14 @@
 			}
 			id: "119B81FA1AC1F21E"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "07A52140AA312157"
+					item: { count: 1, id: "cultivar:seed_meal" }
+					type: "item"
+				}
+				{
 				id: "135D737A0AD01D3E"
 				type: "xp"
 				xp: 40
@@ -393,7 +470,14 @@
 			}
 			id: "1993FCBABEE79AD3"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "0AD2CBC280804849"
+					item: { count: 1, id: "create:andesite_casing" }
+					type: "item"
+				}
+				{
 				id: "78A372AFF54D1643"
 				type: "xp"
 				xp: 80
@@ -416,7 +500,14 @@
 			}
 			id: "17EEF2E5B661BE32"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "07ED205BE63ADF0A"
+					item: { count: 1, id: "cultivar:seed_meal" }
+					type: "item"
+				}
+				{
 				id: "5B41786C9D822CAE"
 				type: "xp"
 				xp: 100
@@ -502,7 +593,14 @@
 			}
 			id: "30F1EDF233EED7BF"
 			optional: true
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "0F053B0E35A10F44"
+					item: { count: 1, id: "minecraft:redstone" }
+					type: "item"
+				}
+				{
 				id: "1CB399D70ED19B5E"
 				type: "xp"
 				xp: 200

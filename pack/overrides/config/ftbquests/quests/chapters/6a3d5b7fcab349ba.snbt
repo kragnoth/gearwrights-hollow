@@ -17,7 +17,14 @@
 				id: "minecraft:blaze_rod"
 			}
 			id: "070E24F3E92D4B6F"
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "0644CA13E70ABCAB"
+					item: { count: 1, id: "minecraft:golden_boots" }
+					type: "item"
+				}
+				{
 				id: "1CB4715E8CAFB6B5"
 				type: "xp"
 				xp: 100
@@ -38,7 +45,14 @@
 				id: "minecraft:blaze_rod"
 			}
 			id: "35B1CCDBAD614213"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0EC97B405DCD8443"
+					item: { count: 1, id: "minecraft:fire_charge" }
+					type: "item"
+				}
+				{
 				id: "1D6A045F8F53BCED"
 				type: "xp"
 				xp: 100
@@ -113,7 +127,14 @@
 				id: "minecraft:ancient_debris"
 			}
 			id: "5207C9DA4C228358"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "05FBA042509133E9"
+					item: { count: 1, id: "minecraft:gold_ingot" }
+					type: "item"
+				}
+				{
 				id: "16E65B0329B734B0"
 				type: "xp"
 				xp: 120
@@ -152,7 +173,14 @@
 				id: "minecraft:wither_skeleton_skull"
 			}
 			id: "3D4A1BEBF9C314F1"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0C858FF66AAB6B45"
+					item: { count: 1, id: "minecraft:soul_sand" }
+					type: "item"
+				}
+				{
 				id: "1400F27FC3AACEAC"
 				type: "xp"
 				xp: 120
@@ -203,7 +231,14 @@
 				id: "minecraft:ender_eye"
 			}
 			id: "10A4CC779CC59E78"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "0EEEEE4DBF2BD948"
+					item: { count: 1, id: "minecraft:ender_eye" }
+					type: "item"
+				}
+				{
 				id: "6065355FC2CB8B9B"
 				type: "xp"
 				xp: 100
@@ -223,7 +258,14 @@
 				id: "minecraft:blaze_rod"
 			}
 			id: "17C8F9BB8620D884"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "02D8682D81690E03"
+					item: { count: 1, id: "minecraft:ender_eye" }
+					type: "item"
+				}
+				{
 				id: "314409DDCFF02C05"
 				type: "xp"
 				xp: 150
@@ -242,7 +284,14 @@
 				id: "minecraft:blaze_rod"
 			}
 			id: "244DF6AF8B1FC0A4"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0C92AA4146490AE2"
+					item: { count: 1, id: "minecraft:glass_bottle" }
+					type: "item"
+				}
+				{
 				id: "16230D05238F0A0D"
 				type: "xp"
 				xp: 200

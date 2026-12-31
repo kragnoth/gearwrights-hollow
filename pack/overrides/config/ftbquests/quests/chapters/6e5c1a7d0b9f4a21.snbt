@@ -17,7 +17,14 @@
 				id: "minecraft:bell"
 			}
 			id: "1B305531C9754245"
-			rewards: [{
+			rewards: [
+				{
+					count: 16
+					id: "06E9ACEB67C92889"
+					item: { count: 1, id: "minecraft:torch" }
+					type: "item"
+				}
+				{
 				id: "739F82B22438898E"
 				type: "xp"
 				xp: 50
@@ -37,7 +44,14 @@
 				id: "minecraft:lantern"
 			}
 			id: "0367FB39849A0B1B"
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "048B19D8283C2301"
+					item: { count: 1, id: "minecraft:lantern" }
+					type: "item"
+				}
+				{
 				id: "582F2DE5BC09F869"
 				type: "xp"
 				xp: 80
@@ -89,7 +103,14 @@
 				id: "minecraft:golden_apple"
 			}
 			id: "67FF97C261DB7159"
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "001EEC2FE22978FB"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
 				id: "544073C8E1A36014"
 				type: "xp"
 				xp: 80
@@ -338,13 +359,20 @@
 				id: "incision:carrion"
 			}
 			id: "1A3E1F30A5BA9297"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "04141C0FC3A80D4E"
+					item: { count: 1, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
 				id: "4CD18F8B47C5D829"
 				type: "xp"
 				xp: 120
 			}]
 			tasks: [{
-				biome: "incision:eroded_yard"
+				biome: "minecraft:crimson_forest"
 				id: "035D4E3A6853C540"
 				type: "biome"
 			}]
@@ -384,7 +412,14 @@
 				id: "incision:burial_knife"
 			}
 			id: "145E2E5CADBEDC99"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "033B5582F607E99F"
+					item: { count: 1, id: "minecraft:golden_carrot" }
+					type: "item"
+				}
+				{
 				id: "21880F7748531F12"
 				type: "xp"
 				xp: 100
@@ -406,7 +441,14 @@
 				id: "create:chromatic_compound"
 			}
 			id: "422704930DFDEDE0"
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "028E0788A385A658"
+					item: { count: 1, id: "minecraft:echo_shard" }
+					type: "item"
+				}
+				{
 				id: "669D70E9F5BB7BC5"
 				type: "xp"
 				xp: 200
@@ -425,7 +467,14 @@
 				id: "create:shadow_steel"
 			}
 			id: "7C7AF263DF9FAD3D"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "067C0B4E0544E9FE"
+					item: { count: 1, id: "minecraft:glowstone" }
+					type: "item"
+				}
+				{
 				id: "73354C963CE4359E"
 				type: "xp"
 				xp: 200
@@ -444,7 +493,14 @@
 				id: "create:refined_radiance"
 			}
 			id: "0E6E2FD709279ED7"
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "01BBF0E846B6EE79"
+					item: { count: 1, id: "minecraft:echo_shard" }
+					type: "item"
+				}
+				{
 				id: "2677BE9903235A00"
 				type: "xp"
 				xp: 200
@@ -553,7 +609,14 @@
 				id: "gearwrights:foundry_residue"
 			}
 			id: "2818380DD10682E5"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "0EC20D8A70308CC4"
+					item: { count: 1, id: "minecraft:lantern" }
+					type: "item"
+				}
+				{
 				id: "48F5F4374303103A"
 				type: "xp"
 				xp: 60

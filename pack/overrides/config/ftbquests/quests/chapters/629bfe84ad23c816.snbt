@@ -20,7 +20,14 @@
 				id: "tarbound:tar_bucket"
 			}
 			id: "1C4C5E5A4D91FB07"
-			rewards: [{
+			rewards: [
+				{
+					count: 2
+					id: "0326DE6038EE86D8"
+					item: { count: 1, id: "minecraft:amethyst_shard" }
+					type: "item"
+				}
+				{
 				id: "4A08510C8FBD86A7"
 				type: "xp"
 				xp: 50
@@ -41,7 +48,14 @@
 				id: "tarbound:spirit_board"
 			}
 			id: "3CA4380C39607708"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0F05CB54F0BDED86"
+					item: { count: 1, id: "minecraft:candle" }
+					type: "item"
+				}
+				{
 				id: "3FB8237222C4496A"
 				type: "xp"
 				xp: 60
@@ -60,7 +74,14 @@
 				id: "tarbound:scrying_font"
 			}
 			id: "05C1A55100CFBB38"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "01D02EB4E61006CF"
+					item: { count: 1, id: "tarbound:tallow" }
+					type: "item"
+				}
+				{
 				id: "140A281060CB7E8B"
 				type: "xp"
 				xp: 80
@@ -79,7 +100,14 @@
 				id: "tarbound:spirit_board"
 			}
 			id: "3E961021C0E5BA63"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0B75A8C39D612449"
+					item: { count: 1, id: "minecraft:candle" }
+					type: "item"
+				}
+				{
 				id: "18F8509F3C8D158D"
 				type: "xp"
 				xp: 60
@@ -118,7 +146,14 @@
 				id: "tarbound:reliquary"
 			}
 			id: "59CF596AC2C13B60"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0425CD6367E4E480"
+					item: { count: 1, id: "minecraft:candle" }
+					type: "item"
+				}
+				{
 				id: "5AE72238EE97F195"
 				type: "xp"
 				xp: 100
@@ -140,7 +175,14 @@
 				id: "tarbound:steward"
 			}
 			id: "111DF059A82E0716"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0BF77087A8205941"
+					item: { count: 1, id: "tarbound:tallow" }
+					type: "item"
+				}
+				{
 				id: "64D88E7F9AF8068B"
 				type: "xp"
 				xp: 120
@@ -159,7 +201,14 @@
 				id: "tarbound:tar_antenna"
 			}
 			id: "679E22B36236EB13"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0E3BFF2256C3B9AE"
+					item: { count: 1, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+				{
 				id: "7F7524092D06D613"
 				type: "xp"
 				xp: 120
@@ -212,7 +261,14 @@
 				id: "tarbound:weakened_soul"
 			}
 			id: "4DD6EF4C9ACAD67F"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "01E5EEC137BF48F8"
+					item: { count: 1, id: "minecraft:soul_sand" }
+					type: "item"
+				}
+				{
 				id: "7B3D317084CCAC1D"
 				type: "xp"
 				xp: 30
@@ -231,7 +287,14 @@
 				id: "minecraft:spawner"
 			}
 			id: "04678A5E0FD64487"
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "040E9FCACBD8E30C"
+					item: { count: 1, id: "minecraft:flint_and_steel" }
+					type: "item"
+				}
+				{
 				id: "0F885BDF2C11AED8"
 				type: "xp"
 				xp: 80
@@ -251,7 +314,14 @@
 				id: "minecraft:candle"
 			}
 			id: "63443DC43CBDEA67"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "003EAB03C9309F34"
+					item: { count: 1, id: "minecraft:candle" }
+					type: "item"
+				}
+				{
 				id: "43844D79690EE345"
 				type: "xp"
 				xp: 60
@@ -271,7 +341,14 @@
 				id: "tarbound:spirit_contract"
 			}
 			id: "468B1993B7E5B2D2"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "04731045396CDE1D"
+					item: { count: 1, id: "tarbound:plant_wax" }
+					type: "item"
+				}
+				{
 				id: "52605A67CF7AF244"
 				type: "xp"
 				xp: 100
@@ -291,7 +368,14 @@
 				id: "tarbound:shade"
 			}
 			id: "2604B72385407A09"
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "00E50EB17BC5C8C1"
+					item: { count: 1, id: "tarbound:votive_skull" }
+					type: "item"
+				}
+				{
 				id: "6FC9224BD0387645"
 				type: "xp"
 				xp: 120
@@ -311,7 +395,14 @@
 				id: "tarbound:ossuary"
 			}
 			id: "6CE83700F1014A22"
-			rewards: [{
+			rewards: [
+				{
+					count: 1
+					id: "086D24537A78561D"
+					item: { count: 1, id: "tarbound:blank_contract" }
+					type: "item"
+				}
+				{
 				id: "3097B39FFEB9AC22"
 				type: "xp"
 				xp: 120
@@ -331,7 +422,14 @@
 				id: "tarbound:tar_antenna"
 			}
 			id: "05AFF3BA28CE976A"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "02C1625AB66C659D"
+					item: { count: 1, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+				{
 				id: "4F67FA6FB3598F4E"
 				type: "xp"
 				xp: 120
@@ -351,7 +449,14 @@
 				id: "tarbound:transient_antenna"
 			}
 			id: "33C617431F051EB9"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0E37102797A74147"
+					item: { count: 1, id: "minecraft:ender_pearl" }
+					type: "item"
+				}
+				{
 				id: "0CF0A49744D6FEA5"
 				type: "xp"
 				xp: 150
@@ -398,7 +503,14 @@
 				id: "tarbound:essence_of_the_void_bucket"
 			}
 			id: "485C09286B93C404"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0137462CD092328E"
+					item: { count: 1, id: "minecraft:chorus_fruit" }
+					type: "item"
+				}
+				{
 				id: "18D18EA70D7A0145"
 				type: "xp"
 				xp: 150
@@ -418,7 +530,14 @@
 				id: "minecraft:spruce_door"
 			}
 			id: "6DC75C3C4F11BF6F"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "00DDA3C5219F19B8"
+					item: { count: 1, id: "tarbound:tallow" }
+					type: "item"
+				}
+				{
 				id: "113D87153B0535AB"
 				type: "xp"
 				xp: 60
@@ -437,7 +556,14 @@
 				id: "minecraft:candle"
 			}
 			id: "068325E50C620419"
-			rewards: [{
+			rewards: [
+				{
+					count: 4
+					id: "0C866D7F47D4AB70"
+					item: { count: 1, id: "minecraft:candle" }
+					type: "item"
+				}
+				{
 				id: "5F879D1B44EC94B8"
 				type: "xp"
 				xp: 60
@@ -456,7 +582,14 @@
 				id: "minecraft:note_block"
 			}
 			id: "43C410D1E680B619"
-			rewards: [{
+			rewards: [
+				{
+					count: 8
+					id: "0C59C96A11AB6BE4"
+					item: { count: 1, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+				{
 				id: "263DFF0D213110CD"
 				type: "xp"
 				xp: 60
@@ -475,7 +608,14 @@
 				id: "minecraft:skeleton_skull"
 			}
 			id: "23C03FFD02803CD3"
-			rewards: [{
+			rewards: [
+				{
+					count: 12
+					id: "0E073A2D978191EA"
+					item: { count: 1, id: "minecraft:bone" }
+					type: "item"
+				}
+				{
 				id: "2FD3FCC3C4459FD9"
 				type: "xp"
 				xp: 60
