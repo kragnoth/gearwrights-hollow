@@ -2659,7 +2659,7 @@
 				"color": "green"
 			},
 			{
-				"text": "+0.5 Entity Reach",
+				"text": "+5% Attack Speed",
 				"color": "green"
 			}
 		],
@@ -2696,9 +2696,9 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.5,
-					"operation": "add"
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
 				}
 			}
 		],
@@ -3958,21 +3958,21 @@
 	},
 	"w_reach": {
 		"title": {
-			"text": "Long Arm",
+			"text": "Parry Drills",
 			"color": "#e05050",
 			"bold": false
 		},
 		"description": [
 			"",
 			{
-				"text": "+0.25 Entity Reach",
+				"text": "+3% Melee Resistance",
 				"color": "green"
 			}
 		],
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:stick"
+				"item": "minecraft:shield"
 			}
 		},
 		"frame": {
@@ -3987,9 +3987,9 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.25,
-					"operation": "add"
+					"attribute": "puffish_attributes:melee_resistance",
+					"value": 0.03,
+					"operation": "multiply_base"
 				}
 			}
 		],
@@ -4003,21 +4003,21 @@
 	},
 	"w_reach_n": {
 		"title": {
-			"text": "Polearm Drills",
+			"text": "Riposte",
 			"color": "aqua",
 			"bold": false
 		},
 		"description": [
 			"",
 			{
-				"text": "+0.5 Entity Reach",
+				"text": "+15% Damage Reflected\n+4% Melee Resistance",
 				"color": "green"
 			}
 		],
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:trident"
+				"item": "minecraft:iron_sword"
 			}
 		},
 		"frame": {
@@ -4032,16 +4032,24 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.5,
-					"operation": "add"
+					"attribute": "puffish_attributes:damage_reflection",
+					"value": 0.15,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_resistance",
+					"value": 0.04,
+					"operation": "multiply_base"
 				}
 			}
 		],
 		"extra_description": [
 			"",
 			{
-				"text": "Keep them at the end of your weapon.\n",
+				"text": "Every blow they land costs them.\n",
 				"color": "dark_gray",
 				"italic": true
 			},
@@ -5612,7 +5620,7 @@
 				"color": "green"
 			},
 			{
-				"text": "+0.25 Entity Reach",
+				"text": "+5% Arrow Velocity",
 				"color": "green"
 			}
 		],
@@ -5642,8 +5650,8 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.25,
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.05,
 					"operation": "add"
 				}
 			}
@@ -5665,7 +5673,7 @@
 		"description": [
 			"",
 			{
-				"text": "+0.2 Entity Reach\n",
+				"text": "+4% Arrow Velocity\n",
 				"color": "green"
 			},
 			{
@@ -5691,8 +5699,8 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.2,
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.04,
 					"operation": "add"
 				}
 			},
@@ -5722,7 +5730,7 @@
 		"description": [
 			"",
 			{
-				"text": "+0.3 Entity Reach\n",
+				"text": "+6% Arrow Velocity\n",
 				"color": "green"
 			},
 			{
@@ -5748,8 +5756,8 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.3,
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.06,
 					"operation": "add"
 				}
 			},
@@ -6972,21 +6980,21 @@
 	},
 	"p_scale": {
 		"title": {
-			"text": "Proportion",
+			"text": "Metabolism",
 			"color": "#5fb8e8",
 			"bold": false
 		},
 		"description": [
 			"",
 			{
-				"text": "+0.25 Entity Reach",
+				"text": "+8% Natural Regeneration",
 				"color": "green"
 			}
 		],
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:spyglass"
+				"item": "minecraft:honey_bottle"
 			}
 		},
 		"frame": {
@@ -7001,9 +7009,9 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.25,
-					"operation": "add"
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.08,
+					"operation": "multiply_base"
 				}
 			}
 		],
@@ -7024,7 +7032,7 @@
 		"description": [
 			"",
 			{
-				"text": "+0.5 Entity Reach",
+				"text": "+12% Natural Regeneration\n+15% Eating Speed",
 				"color": "green"
 			}
 		],
@@ -7046,9 +7054,17 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.5,
-					"operation": "add"
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.12,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.15,
+					"operation": "multiply_base"
 				}
 			}
 		],
@@ -7127,7 +7143,7 @@
 				"color": "green"
 			},
 			{
-				"text": "+0.5 Entity Reach",
+				"text": "+15% Knockback Resistance",
 				"color": "green"
 			}
 		],
@@ -7165,8 +7181,8 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.5,
+					"attribute": "minecraft:generic.knockback_resistance",
+					"value": 0.15,
 					"operation": "add"
 				}
 			}
@@ -8162,21 +8178,21 @@
 	},
 	"f_reach": {
 		"title": {
-			"text": "Long Reach",
+			"text": "Spadework",
 			"color": "#e0a040",
 			"bold": false
 		},
 		"description": [
 			"",
 			{
-				"text": "+0.5 Block Reach",
+				"text": "+10% Shovel Speed",
 				"color": "green"
 			}
 		],
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:stick"
+				"item": "minecraft:iron_shovel"
 			}
 		},
 		"frame": {
@@ -8191,9 +8207,9 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.block_interaction_range",
-					"value": 0.5,
-					"operation": "add"
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
 				}
 			}
 		],
@@ -8207,21 +8223,21 @@
 	},
 	"f_reach_n": {
 		"title": {
-			"text": "Extendable Arm",
+			"text": "Groundworks",
 			"color": "aqua",
 			"bold": false
 		},
 		"description": [
 			"",
 			{
-				"text": "+0.5 Block Reach",
+				"text": "+15% Shovel Speed\n+10% Axe Speed",
 				"color": "green"
 			}
 		],
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:lightning_rod"
+				"item": "minecraft:golden_shovel"
 			}
 		},
 		"frame": {
@@ -8236,16 +8252,24 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.block_interaction_range",
-					"value": 0.5,
-					"operation": "add"
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.15,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
 				}
 			}
 		],
 		"extra_description": [
 			"",
 			{
-				"text": "Reach the awkward spots.\n",
+				"text": "Clear the site before you raise the wall.\n",
 				"color": "dark_gray",
 				"italic": true
 			},
@@ -8257,14 +8281,14 @@
 	},
 	"f_gantry": {
 		"title": {
-			"text": "Telescoping",
+			"text": "Catwalk Nerves",
 			"color": "#e0a040",
 			"bold": false
 		},
 		"description": [
 			"",
 			{
-				"text": "+0.5 Block Reach",
+				"text": "+10% Sneaking Speed\n+1 Safe Fall Distance",
 				"color": "green"
 			}
 		],
@@ -8286,8 +8310,16 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.block_interaction_range",
-					"value": 0.5,
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 1,
 					"operation": "add"
 				}
 			}
@@ -8302,21 +8334,21 @@
 	},
 	"f_gantry_k": {
 		"title": {
-			"text": "Gantry Arm",
+			"text": "Steeplejack",
 			"color": "gold",
 			"bold": true
 		},
 		"description": [
 			"",
 			{
-				"text": "+2 Block Reach",
+				"text": "+0.5 Step Height\n+30% Sneaking Speed\n+4 Safe Fall Distance",
 				"color": "green"
 			}
 		],
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:piston"
+				"item": "minecraft:scaffolding"
 			}
 		},
 		"frame": {
@@ -8331,8 +8363,24 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.block_interaction_range",
-					"value": 2,
+					"attribute": "minecraft:generic.step_height",
+					"value": 0.5,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.3,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 4,
 					"operation": "add"
 				}
 			}
@@ -8340,7 +8388,7 @@
 		"extra_description": [
 			"",
 			{
-				"text": "Build from across the room.\n",
+				"text": "Walk up a full block, work the edge at a brisk pace, and land on your feet.\n",
 				"color": "dark_gray",
 				"italic": true
 			},
@@ -10201,7 +10249,7 @@
 		"description": [
 			"",
 			{
-				"text": "+0.2 Luck",
+				"text": "+2 Sigil Cost Reduction",
 				"color": "green"
 			}
 		],
@@ -10223,8 +10271,8 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:generic.luck",
-					"value": 0.2,
+					"attribute": "neovitae:sigil_cost_reduction",
+					"value": 2,
 					"operation": "add"
 				}
 			}
@@ -10246,7 +10294,7 @@
 		"description": [
 			"",
 			{
-				"text": "+0.3 Luck",
+				"text": "+3 Sigil Cost Reduction",
 				"color": "green"
 			}
 		],
@@ -10268,8 +10316,8 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:generic.luck",
-					"value": 0.3,
+					"attribute": "neovitae:sigil_cost_reduction",
+					"value": 3,
 					"operation": "add"
 				}
 			}
@@ -10353,7 +10401,7 @@
 		"description": [
 			"",
 			{
-				"text": "+0.1 Luck",
+				"text": "+0.05 Fortune",
 				"color": "green"
 			}
 		],
@@ -10375,8 +10423,8 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:generic.luck",
-					"value": 0.1,
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.05,
 					"operation": "add"
 				}
 			}
@@ -14619,7 +14667,7 @@
 				"color": "green"
 			},
 			{
-				"text": "+0.25 Block Reach",
+				"text": "+5% Pickaxe Speed",
 				"color": "green"
 			}
 		],
@@ -14649,9 +14697,9 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.block_interaction_range",
-					"value": 0.25,
-					"operation": "add"
+					"attribute": "puffish_attributes:pickaxe_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
 				}
 			}
 		],
@@ -15795,7 +15843,7 @@
 		"description": [
 			"",
 			{
-				"text": "+0.4 Entity Reach\n",
+				"text": "+8% Arrow Velocity\n",
 				"color": "green"
 			},
 			{
@@ -15825,8 +15873,8 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.4,
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.08,
 					"operation": "add"
 				}
 			},
@@ -16074,21 +16122,21 @@
 	},
 	"f_ring_c": {
 		"title": {
-			"text": "Long Grip",
+			"text": "Timber Crew",
 			"color": "#e0a040",
 			"bold": false
 		},
 		"description": [
 			"",
 			{
-				"text": "+0.25 Block Reach",
+				"text": "+5% Axe Speed",
 				"color": "green"
 			}
 		],
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:stick"
+				"item": "minecraft:iron_axe"
 			}
 		},
 		"frame": {
@@ -16103,16 +16151,16 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.block_interaction_range",
-					"value": 0.25,
-					"operation": "add"
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
 				}
 			}
 		],
 		"extra_description": [
 			"",
 			{
-				"text": "A little further each swing.\n",
+				"text": "The next beam is always the lighter one.\n",
 				"color": "dark_gray",
 				"italic": true
 			},
@@ -17221,7 +17269,7 @@
 				"color": "green"
 			},
 			{
-				"text": "+0.2 Entity Reach\n",
+				"text": "+4% Ranged Resistance\n",
 				"color": "green"
 			},
 			{
@@ -17255,9 +17303,9 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.2,
-					"operation": "add"
+					"attribute": "puffish_attributes:ranged_resistance",
+					"value": 0.04,
+					"operation": "multiply_base"
 				}
 			},
 			{
@@ -17352,7 +17400,7 @@
 				"color": "green"
 			},
 			{
-				"text": "+0.3 Entity Reach\n",
+				"text": "+6% Ranged Resistance\n",
 				"color": "green"
 			},
 			{
@@ -17363,7 +17411,7 @@
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:spyglass"
+				"item": "minecraft:crossbow"
 			}
 		},
 		"frame": {
@@ -17386,9 +17434,9 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.3,
-					"operation": "add"
+					"attribute": "puffish_attributes:ranged_resistance",
+					"value": 0.06,
+					"operation": "multiply_base"
 				}
 			},
 			{
@@ -17570,7 +17618,7 @@
 		"description": [
 			"",
 			{
-				"text": "+0.2 Entity Reach\n",
+				"text": "+2 Safe Fall Distance\n",
 				"color": "green"
 			},
 			{
@@ -17600,8 +17648,8 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.2,
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 2,
 					"operation": "add"
 				}
 			},
@@ -17701,7 +17749,7 @@
 		"description": [
 			"",
 			{
-				"text": "+0.3 Entity Reach\n",
+				"text": "+4% Projectile Damage\n",
 				"color": "green"
 			},
 			{
@@ -17731,8 +17779,8 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.3,
+					"attribute": "apothic_attributes:projectile_damage",
+					"value": 0.04,
 					"operation": "add"
 				}
 			},
@@ -17939,7 +17987,7 @@
 				"color": "green"
 			},
 			{
-				"text": "+0.2 Entity Reach\n",
+				"text": "+8% Mount Speed\n",
 				"color": "green"
 			},
 			{
@@ -17950,7 +17998,7 @@
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:oak_sign"
+				"item": "minecraft:saddle"
 			}
 		},
 		"frame": {
@@ -17973,9 +18021,9 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.2,
-					"operation": "add"
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.08,
+					"operation": "multiply_base"
 				}
 			},
 			{
@@ -18070,7 +18118,7 @@
 				"color": "green"
 			},
 			{
-				"text": "+0.3 Entity Reach\n",
+				"text": "+12% Mount Speed\n",
 				"color": "green"
 			},
 			{
@@ -18104,9 +18152,9 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.3,
-					"operation": "add"
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.12,
+					"operation": "multiply_base"
 				}
 			},
 			{
@@ -18548,14 +18596,14 @@
 	},
 	"h23_k2": {
 		"title": {
-			"text": "Surveyor's Reach",
+			"text": "Surveyor's Stride",
 			"color": "gold",
 			"bold": true
 		},
 		"description": [
 			"",
 			{
-				"text": "+3 Block Reach\n",
+				"text": "+8% Movement Speed\n+30% Movement Efficiency\n",
 				"color": "green"
 			},
 			{
@@ -18570,7 +18618,7 @@
 		"icon": {
 			"type": "item",
 			"data": {
-				"item": "minecraft:spyglass"
+				"item": "minecraft:filled_map"
 			}
 		},
 		"frame": {
@@ -18585,8 +18633,16 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.block_interaction_range",
-					"value": 3,
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.08,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_efficiency",
+					"value": 0.3,
 					"operation": "add"
 				}
 			},
@@ -18610,7 +18666,7 @@
 		"extra_description": [
 			"",
 			{
-				"text": "See it from here, dig it from there.\n",
+				"text": "Pace it out first. Dig it later.\n",
 				"color": "dark_gray",
 				"italic": true
 			},
@@ -20055,7 +20111,7 @@
 	},
 	"xo_w_heat_w_reach": {
 		"title": {
-			"text": "Heated Blade × Long Arm",
+			"text": "Heated Blade × Parry Drills",
 			"color": "#e05050",
 			"bold": false
 		},
@@ -20066,7 +20122,7 @@
 				"color": "green"
 			},
 			{
-				"text": "+0.125 Entity Reach",
+				"text": "+1.5% Melee Resistance",
 				"color": "green"
 			}
 		],
@@ -20096,9 +20152,9 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.125,
-					"operation": "add"
+					"attribute": "puffish_attributes:melee_resistance",
+					"value": 0.015,
+					"operation": "multiply_base"
 				}
 			}
 		],
@@ -20117,14 +20173,14 @@
 	},
 	"xo_w_reach_h11_a": {
 		"title": {
-			"text": "Long Arm × Hunter's Stride",
+			"text": "Parry Drills × Hunter's Stride",
 			"color": "#e05050",
 			"bold": false
 		},
 		"description": [
 			"",
 			{
-				"text": "+0.125 Entity Reach\n",
+				"text": "+1.5% Melee Resistance\n",
 				"color": "green"
 			},
 			{
@@ -20154,9 +20210,9 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.125,
-					"operation": "add"
+					"attribute": "puffish_attributes:melee_resistance",
+					"value": 0.015,
+					"operation": "multiply_base"
 				}
 			},
 			{
@@ -20847,7 +20903,7 @@
 	},
 	"xo_p_glide_p_scale": {
 		"title": {
-			"text": "Updraft × Proportion",
+			"text": "Updraft × Metabolism",
 			"color": "#5fb8e8",
 			"bold": false
 		},
@@ -20858,7 +20914,7 @@
 				"color": "green"
 			},
 			{
-				"text": "+0.125 Entity Reach",
+				"text": "+4% Natural Regeneration",
 				"color": "green"
 			}
 		],
@@ -20888,9 +20944,9 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.125,
-					"operation": "add"
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.04,
+					"operation": "multiply_base"
 				}
 			}
 		],
@@ -20909,14 +20965,14 @@
 	},
 	"xo_p_scale_h23_a": {
 		"title": {
-			"text": "Proportion × Prospector's Road",
+			"text": "Metabolism × Prospector's Road",
 			"color": "#5fb8e8",
 			"bold": false
 		},
 		"description": [
 			"",
 			{
-				"text": "+0.125 Entity Reach\n",
+				"text": "+4% Natural Regeneration\n",
 				"color": "green"
 			},
 			{
@@ -20946,9 +21002,9 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.125,
-					"operation": "add"
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.04,
+					"operation": "multiply_base"
 				}
 			},
 			{
@@ -21119,7 +21175,7 @@
 	},
 	"xo_f_vein_f_reach": {
 		"title": {
-			"text": "Seam Sense × Long Reach",
+			"text": "Seam Sense × Spadework",
 			"color": "#e0a040",
 			"bold": false
 		},
@@ -21130,7 +21186,7 @@
 				"color": "green"
 			},
 			{
-				"text": "+0.25 Block Reach",
+				"text": "+5% Shovel Speed",
 				"color": "green"
 			}
 		],
@@ -21160,9 +21216,9 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.block_interaction_range",
-					"value": 0.25,
-					"operation": "add"
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
 				}
 			}
 		],
@@ -21181,14 +21237,14 @@
 	},
 	"xo_f_reach_f_luck": {
 		"title": {
-			"text": "Long Reach × Prospector's Luck",
+			"text": "Spadework × Prospector's Luck",
 			"color": "#e0a040",
 			"bold": false
 		},
 		"description": [
 			"",
 			{
-				"text": "+0.25 Block Reach\n",
+				"text": "+5% Shovel Speed\n",
 				"color": "green"
 			},
 			{
@@ -21214,9 +21270,9 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.block_interaction_range",
-					"value": 0.25,
-					"operation": "add"
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
 				}
 			},
 			{
@@ -21766,7 +21822,7 @@
 				"color": "green"
 			},
 			{
-				"text": "+0.05 Luck",
+				"text": "+0.03 Fortune",
 				"color": "green"
 			}
 		],
@@ -21804,8 +21860,8 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:generic.luck",
-					"value": 0.05,
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.03,
 					"operation": "add"
 				}
 			}
@@ -21832,7 +21888,7 @@
 		"description": [
 			"",
 			{
-				"text": "+0.05 Luck\n",
+				"text": "+0.03 Fortune\n",
 				"color": "green"
 			},
 			{
@@ -21858,8 +21914,8 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:generic.luck",
-					"value": 0.05,
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.03,
 					"operation": "add"
 				}
 			},
@@ -22514,7 +22570,7 @@
 		"description": [
 			"",
 			{
-				"text": "+0.4 Entity Reach\n",
+				"text": "+6% Draw Speed\n",
 				"color": "green"
 			},
 			{
@@ -22544,8 +22600,8 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.4,
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.06,
 					"operation": "add"
 				}
 			},
@@ -22588,7 +22644,7 @@
 		"description": [
 			"",
 			{
-				"text": "+0.4 Entity Reach\n",
+				"text": "+6% Stealth\n",
 				"color": "green"
 			},
 			{
@@ -22618,8 +22674,8 @@
 			{
 				"type": "puffish_skills:attribute",
 				"data": {
-					"attribute": "minecraft:player.entity_interaction_range",
-					"value": 0.4,
+					"attribute": "caverns_and_chasms:stealth",
+					"value": 0.06,
 					"operation": "add"
 				}
 			},

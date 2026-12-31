@@ -1,19 +1,23 @@
-"""Furnishes the lived-in houses with things from the pack's mods. Run by build_additions.py."""
-import random, re, zlib
+#!/usr/bin/env python3
+"""Furnishes the lived-in village houses with Supplementaries and Amendments, each house for what goes on in it. From the Creative Intrusions villages,
+with this pack's blocks. usage: furnish.py [data folder]     a furnished file is marked and skipped"""
+import glob, os, random, re, sys, zlib
+sys.dont_write_bytecode = True
+import nbtio
 from nbtio import Byte, Int, List
 from plan import DIRS, OPP, Plan
 
 STYLE = {  # wood of the shelves, rug colours, candles, flowers in the window boxes, what stands on the shelves, buntings
-    'plains': dict(wood='hazel', rug=('red', 'yellow'), candle='yellow', flowers=('cornflower', 'poppy', 'oxeye_daisy'),
+    'plains': dict(wood='oak', rug=('red', 'yellow'), candle='yellow', flowers=('cornflower', 'poppy', 'oxeye_daisy'),
                    food=('minecraft:bread', 'minecraft:apple', 'create:wheat_flour', 'minecraft:egg', 'minecraft:honey_bottle'), bunting=('red', 'yellow', 'white')),
-    'desert': dict(wood='olive', rug=('orange', 'cyan'), candle='orange', flowers=('orange_tulip', 'dandelion', 'orange_tulip'),
-                   food=('treemendous:olives', 'minecraft:melon_slice', 'minecraft:glass_bottle', 'minecraft:clay_ball', 'minecraft:bread'), bunting=('orange', 'cyan', 'yellow')),
-    'savanna': dict(wood='banyan', rug=('brown', 'orange'), candle='red', flowers=('red_tulip', 'allium', 'orange_tulip'),
+    'desert': dict(wood='acacia', rug=('orange', 'cyan'), candle='orange', flowers=('orange_tulip', 'dandelion', 'orange_tulip'),
+                   food=('minecraft:beetroot', 'minecraft:melon_slice', 'minecraft:glass_bottle', 'minecraft:clay_ball', 'minecraft:bread'), bunting=('orange', 'cyan', 'yellow')),
+    'savanna': dict(wood='acacia', rug=('brown', 'orange'), candle='red', flowers=('red_tulip', 'allium', 'orange_tulip'),
                     food=('minecraft:baked_potato', 'minecraft:bowl', 'minecraft:leather', 'minecraft:melon_slice', 'minecraft:bone'), bunting=('orange', 'lime', 'red')),
-    'snowy': dict(wood='silverbell', rug=('light_blue', 'white'), candle='white', flowers=('azure_bluet', 'lily_of_the_valley', 'azure_bluet'),
+    'snowy': dict(wood='spruce', rug=('light_blue', 'white'), candle='white', flowers=('azure_bluet', 'lily_of_the_valley', 'azure_bluet'),
                   food=('minecraft:cooked_cod', 'minecraft:rabbit_hide', 'minecraft:sweet_berries', 'minecraft:candle', 'minecraft:bread'), bunting=('light_blue', 'white', 'blue')),
-    'taiga': dict(wood='hemlock', rug=('green', 'brown'), candle='green', flowers=('lily_of_the_valley', 'poppy', 'lily_of_the_valley'),
-                  food=('treemendous:elderberries', 'treemendous:rowan_berries', 'minecraft:brown_mushroom', 'minecraft:sweet_berries', 'minecraft:spruce_sapling'), bunting=('green', 'brown', 'yellow')),
+    'taiga': dict(wood='spruce', rug=('green', 'brown'), candle='green', flowers=('lily_of_the_valley', 'poppy', 'lily_of_the_valley'),
+                  food=('minecraft:glow_berries', 'minecraft:red_mushroom', 'minecraft:brown_mushroom', 'minecraft:sweet_berries', 'minecraft:spruce_sapling'), bunting=('green', 'brown', 'yellow')),
 }
 S = 'supplementaries:'
 FURNITURE = re.compile(r'(barrel|_table|furnace|smoker|loom|hay_block|bookshelf|composter|cutter)$')
@@ -51,7 +55,7 @@ class Room:
         """would something become unreachable?"""
         now = self.p.walk()
         lost = {q for q in old - now if q not in cells and (self.isfloor(q) or not FURNITURE.search(self.p.n((q[0], q[1] - 1, q[2])) or 'x'))
-                and not self.p.n((q[0], q[1] - 1, q[2])).endswith(('_stairs', '_slab', '_bed', '_trapdoor', 'table_wood'))}
+                and not self.p.n((q[0], q[1] - 1, q[2])).endswith(('_stairs', '_slab', '_bed', '_trapdoor', '_slab'))}
         return bool(lost) or not self.need <= self.p.targets(now)
     def stand(self, stack, where, cost=1):
         """puts one block, or several on top of each other, on the first cell of `where` that doesn't get in the way"""
@@ -110,29 +114,27 @@ class Room:
         if kind == 'books': return books(r.randint(1, 4), r)
         if kind == 'jar': return S + 'jar', {'facing': f}, None
         if kind == 'basket': return S + 'lunch_basket', {'facing': f}, None
-        if kind == 'plant': return f"treemendous:potted_{self.s['wood']}_sapling", None, None
+        if kind == 'plant': return f"minecraft:potted_{self.s['wood']}_sapling", None, None
         if kind == 'globe': return S + 'globe', {'facing': f}, None
         if kind == 'hourglass': return S + 'hourglass', {'facing': 'up'}, None
         if kind == 'pancakes': return S + 'pancake', {'pancakes': r.randint(2, 5), 'topping': 'honey'}, None
-        if kind == 'wax': return 'thaumaturge:candle_white', None, None
+        if kind == 'wax': return 'minecraft:white_candle', {'candles': r.randint(2, 4), 'lit': 'true', 'waterlogged': 'false'}, None
         raise KeyError(kind)
     def table(self, on, chair=True):
-        q = self.stand([('thaumaturge:table_wood', None, None), self.small(on)], self.edges())
+        q = self.stand([(f"minecraft:{self.s['wood']}_slab", {'type': 'top', 'waterlogged': 'false'}, None), self.small(on)], self.edges())
         if q and chair:
             for d, (dx, dz) in DIRS.items():  # the back of the chair away from the table
                 c = (q[0] + dx, q[1], q[2] + dz)
-                if c in self.room and self.isfloor(c) and self.stand([(f"treemendous:{self.s['wood']}_stairs", {'facing': d, 'half': 'bottom', 'shape': 'straight', 'waterlogged': 'false'}, None)], [c]): break
+                if c in self.room and self.isfloor(c) and self.stand([(f"minecraft:{self.s['wood']}_stairs", {'facing': d, 'half': 'bottom', 'shape': 'straight', 'waterlogged': 'false'}, None)], [c]): break
         return q
     def floor(self, *ids):
         for i in ids:
             b = {'sack': (S + 'sack', None), 'urn': (S + 'urn', None), 'crate': ('rustandrebar:weathered_wooden_crate', None), 'drum': ('rustandrebar:rusted_drum', {'axis': 'y'}),
-                 'cage': (S + 'cage', {'facing': 'south'}), 'flax': (S + 'flax_block', {'axis': 'y'})}[i]
+                 'cage': (S + 'cage', {'facing': 'south'}), 'flax': (S + 'flax_block', {'facing': 'up'})}[i]
             self.stand([(*b, None)], self.edges())
     def shelf(self, count):
-        def make(d):
-            what = self.r.sample(self.s['food'], 3); gap = self.r.randrange(4)
-            return f"treemendous:{self.s['wood']}_shelf", {'facing': d, 'powered': 'false', 'side_chain': 'unconnected', 'waterlogged': 'false'}, \
-                {'id': 'minecraft:shelf', 'align_items_to_bottom': Byte(1), 'Items': items([(i, x) for i, x in enumerate(what) if i != gap])}
+        def make(d):  # this pack's shelf holds one thing
+            return S + 'item_shelf', {'facing': d, 'waterlogged': 'false'}, {'id': S + 'item_shelf', 'Items': items([(0, self.r.choice(self.s['food']))])}
         self.hang(make, True, count)
     def candles(self, count):
         self.hang(lambda d: (S + 'candle_holder_' + self.s['candle'], {'face': 'wall', 'facing': d, 'candles': self.r.randint(1, 3), 'lit': 'true'}, None), False, count, 4)
@@ -263,3 +265,13 @@ def furnish(nbt, biome, name):
     o = Room(nbt, biome, f'{biome}/{name}')
     KINDS[kind(name)](o)
     return o
+
+if __name__ == '__main__':
+    import collections
+    D = os.path.expanduser(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), '../../pack/overrides/kubejs/data'); used = collections.defaultdict(collections.Counter); done = 0
+    for f in sorted(glob.glob(D + '/dying_world/structure/*/*_lived.nbt')):
+        biome, name = f.split('/')[-2], os.path.basename(f)[:-4]; n = nbtio.load(f)
+        if biome not in STYLE or not kind(name) or n.get('gh_furnished'): continue
+        o = furnish(n, biome, name); m = o.p.save(); m['gh_furnished'] = Byte(1); nbtio.save(f, m); done += 1; used[kind(name)].update(o.log)
+    for k, c in used.items(): print(k, dict(c.most_common()))
+    print(done, 'houses furnished')
