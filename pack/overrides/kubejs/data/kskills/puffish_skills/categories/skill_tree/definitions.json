@@ -23266,5 +23266,175 @@
 				"color": "dark_aqua"
 			}
 		]
+	},
+	"p_thief_1": {
+		"title": {
+			"text": "Light Fingers",
+			"color": "aqua"
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Thief: sneak and right-click a mob with an empty hand for a 20% chance to steal one thing it wears or holds",
+				"color": "light_purple"
+			},
+			{
+				"text": "\nIf you fail, it attacks you and you must wait 10 seconds",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lead"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "thief",
+					"level": 1
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Mind if I borrow that?\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks"
+		]
+	},
+	"p_thief_2": {
+		"title": {
+			"text": "Pickpocket",
+			"color": "aqua"
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Thief: 60% chance to steal instead of 20%",
+				"color": "light_purple"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tripwire_hook"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "thief",
+					"level": 2
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "They were not using it properly anyway.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Notable • Cost 3\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks"
+		]
+	},
+	"p_thief_3": {
+		"title": {
+			"text": "Master Thief",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Thief: 90% chance to steal instead of 60%",
+				"color": "light_purple"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_helmet"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "thief",
+					"level": 3
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "The hat was warm. Now it is yours.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Keystone • Cost 5\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks"
+		]
 	}
 }
