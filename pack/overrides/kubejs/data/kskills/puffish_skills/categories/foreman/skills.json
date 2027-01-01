@@ -1,0 +1,368 @@
+{
+	"f_travel_23": {
+		"x": -26,
+		"y": 218,
+		"definition": "f_travel"
+	},
+	"f_travel_24": {
+		"x": -26,
+		"y": 178,
+		"definition": "f_ring_b"
+	},
+	"f_travel_25": {
+		"x": -26,
+		"y": 139,
+		"definition": "f_ring_c"
+	},
+	"f_travel_26": {
+		"x": -26,
+		"y": 99,
+		"definition": "f_gate"
+	},
+	"f_travel_27": {
+		"x": -26,
+		"y": 59,
+		"definition": "f_ring_c"
+	},
+	"f_travel_28": {
+		"x": -26,
+		"y": 19,
+		"definition": "f_ring_b"
+	},
+	"f_spoke_56": {
+		"x": -22,
+		"y": 297,
+		"definition": "f_spoke"
+	},
+	"f_spoke_57": {
+		"x": -26,
+		"y": 258,
+		"definition": "f_spoke"
+	},
+	"f_root_58": {
+		"x": 0,
+		"y": 330,
+		"definition": "f_root",
+		"root": true
+	},
+	"f_break_307": {
+		"x": -46,
+		"y": -170,
+		"definition": "f_break"
+	},
+	"f_break_308": {
+		"x": -72,
+		"y": -190,
+		"definition": "f_break"
+	},
+	"f_break_309": {
+		"x": -108,
+		"y": -190,
+		"definition": "f_break_m"
+	},
+	"f_break_310": {
+		"x": -144,
+		"y": -190,
+		"definition": "f_break"
+	},
+	"f_break_n_311": {
+		"x": -180,
+		"y": -190,
+		"definition": "f_break_n"
+	},
+	"f_mspeed_312": {
+		"x": -241,
+		"y": -207,
+		"definition": "f_mspeed"
+	},
+	"f_mspeed_313": {
+		"x": -303,
+		"y": -176,
+		"definition": "f_mspeed_m"
+	},
+	"f_mspeed_314": {
+		"x": -352,
+		"y": -130,
+		"definition": "f_mspeed"
+	},
+	"f_mspeed_k_315": {
+		"x": -395,
+		"y": -75,
+		"definition": "f_mspeed_k"
+	},
+	"f_sub_316": {
+		"x": -226,
+		"y": -159,
+		"definition": "f_sub"
+	},
+	"f_sub_317": {
+		"x": -273,
+		"y": -129,
+		"definition": "f_sub"
+	},
+	"f_sub_318": {
+		"x": -313,
+		"y": -93,
+		"definition": "f_sub"
+	},
+	"f_sub_k_319": {
+		"x": -345,
+		"y": -48,
+		"definition": "f_sub_k"
+	},
+	"f_vein_320": {
+		"x": 46,
+		"y": -170,
+		"definition": "f_vein"
+	},
+	"f_vein_321": {
+		"x": 72,
+		"y": -190,
+		"definition": "f_vein"
+	},
+	"f_vein_322": {
+		"x": 108,
+		"y": -190,
+		"definition": "f_vein_m"
+	},
+	"f_vein_323": {
+		"x": 144,
+		"y": -190,
+		"definition": "f_vein"
+	},
+	"f_vein_n_324": {
+		"x": 180,
+		"y": -190,
+		"definition": "f_vein_n"
+	},
+	"f_strip_325": {
+		"x": 241,
+		"y": -207,
+		"definition": "f_strip"
+	},
+	"f_strip_326": {
+		"x": 303,
+		"y": -176,
+		"definition": "f_strip"
+	},
+	"f_strip_327": {
+		"x": 352,
+		"y": -130,
+		"definition": "f_strip"
+	},
+	"f_strip_k_328": {
+		"x": 395,
+		"y": -75,
+		"definition": "f_strip_k"
+	},
+	"f_tire_329": {
+		"x": 226,
+		"y": -159,
+		"definition": "f_tire"
+	},
+	"f_tire_330": {
+		"x": 273,
+		"y": -129,
+		"definition": "f_tire_m"
+	},
+	"f_tire_331": {
+		"x": 313,
+		"y": -93,
+		"definition": "f_tire"
+	},
+	"f_tire_k_332": {
+		"x": 345,
+		"y": -48,
+		"definition": "f_tire_k"
+	},
+	"f_reach_333": {
+		"x": -72,
+		"y": 59,
+		"definition": "f_reach"
+	},
+	"f_reach_334": {
+		"x": -119,
+		"y": 59,
+		"definition": "f_reach"
+	},
+	"f_reach_335": {
+		"x": -165,
+		"y": 59,
+		"definition": "f_reach"
+	},
+	"f_reach_n_336": {
+		"x": -198,
+		"y": 98,
+		"definition": "f_reach_n"
+	},
+	"f_gantry_337": {
+		"x": -185,
+		"y": 138,
+		"definition": "f_gantry"
+	},
+	"f_gantry_338": {
+		"x": -154,
+		"y": 149,
+		"definition": "f_gantry"
+	},
+	"f_gantry_k_339": {
+		"x": -122,
+		"y": 109,
+		"definition": "f_gantry_k"
+	},
+	"f_luck_340": {
+		"x": -9,
+		"y": -175,
+		"definition": "f_luck"
+	},
+	"f_luck_341": {
+		"x": 0,
+		"y": -212,
+		"definition": "f_luck"
+	},
+	"f_luck_342": {
+		"x": 0,
+		"y": -251,
+		"definition": "f_luck"
+	},
+	"f_luck_n_343": {
+		"x": 0,
+		"y": -290,
+		"definition": "f_luck_n"
+	},
+	"f_axp_344": {
+		"x": -45,
+		"y": -284,
+		"definition": "f_axp"
+	},
+	"f_axp_345": {
+		"x": -88,
+		"y": -274,
+		"definition": "f_axp_m"
+	},
+	"f_axp_346": {
+		"x": -132,
+		"y": -262,
+		"definition": "f_axp"
+	},
+	"f_axp_k_347": {
+		"x": -175,
+		"y": -250,
+		"definition": "f_axp_k"
+	},
+	"f_cxp_348": {
+		"x": 45,
+		"y": -284,
+		"definition": "f_cxp"
+	},
+	"f_cxp_349": {
+		"x": 88,
+		"y": -274,
+		"definition": "f_cxp"
+	},
+	"f_cxp_350": {
+		"x": 132,
+		"y": -262,
+		"definition": "f_cxp"
+	},
+	"f_cxp_k_351": {
+		"x": 175,
+		"y": -250,
+		"definition": "f_cxp_k"
+	},
+	"f_frag_352": {
+		"x": 64,
+		"y": 175,
+		"definition": "f_frag"
+	},
+	"f_frag_353": {
+		"x": 110,
+		"y": 199,
+		"definition": "f_frag"
+	},
+	"f_frag_n_354": {
+		"x": 160,
+		"y": 215,
+		"definition": "f_frag_n"
+	},
+	"xo_h23_a_f_break_566": {
+		"x": 26,
+		"y": 59,
+		"definition": "xo_h23_a_f_break"
+	},
+	"xo_f_break_f_vein_567": {
+		"x": 26,
+		"y": 19,
+		"definition": "xo_f_break_f_vein"
+	},
+	"xo_f_vein_f_reach_568": {
+		"x": 26,
+		"y": -21,
+		"definition": "xo_f_vein_f_reach"
+	},
+	"xo_f_reach_f_luck_569": {
+		"x": 26,
+		"y": -60,
+		"definition": "xo_f_reach_f_luck"
+	},
+	"xo_f_luck_f_frag_570": {
+		"x": 26,
+		"y": -100,
+		"definition": "xo_f_luck_f_frag"
+	},
+	"xo_f_frag_h29_a_571": {
+		"x": 26,
+		"y": -140,
+		"definition": "xo_f_frag_h29_a"
+	},
+	"f_ring_c_619": {
+		"x": -26,
+		"y": -21,
+		"definition": "f_ring_c"
+	},
+	"f_ring_d_620": {
+		"x": -26,
+		"y": -60,
+		"definition": "f_ring_d"
+	},
+	"arc_pf_b_624": {
+		"x": 26,
+		"y": 139,
+		"definition": "arc_pf_b"
+	},
+	"f_ring_b_625": {
+		"x": -26,
+		"y": -100,
+		"definition": "f_ring_b"
+	},
+	"f_ring_e_626": {
+		"x": -26,
+		"y": -140,
+		"definition": "f_ring_e"
+	},
+	"f_ring_d_627": {
+		"x": 22,
+		"y": 297,
+		"definition": "f_ring_d"
+	},
+	"f_ring_c_628": {
+		"x": 26,
+		"y": 258,
+		"definition": "f_ring_c"
+	},
+	"f_ring_e_631": {
+		"x": 26,
+		"y": 218,
+		"definition": "f_ring_e"
+	},
+	"f_ring_b_632": {
+		"x": 26,
+		"y": 178,
+		"definition": "f_ring_b"
+	},
+	"arc_fo_a_633": {
+		"x": 26,
+		"y": 99,
+		"definition": "arc_fo_a"
+	}
+}

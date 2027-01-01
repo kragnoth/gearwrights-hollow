@@ -1,0 +1,53 @@
+{
+	"title": {
+		"text": "Bulwark",
+		"color": "#c8c8c8",
+		"bold": true
+	},
+	"description": {
+		"text": "Armour, health and standing your ground. Levels when you take hits and heal.",
+		"color": "gray"
+	},
+	"icon": {
+		"type": "item",
+		"data": {
+			"item": "minecraft:shield"
+		}
+	},
+	"background": {
+		"texture": "gearwrights:textures/gui/skills/bulwark.png",
+		"width": 1918,
+		"height": 799,
+		"position": "fill_height"
+	},
+	"colors": {
+		"connections": {
+			"locked": {
+				"fill": "#4a4a4a",
+				"stroke": "#000000"
+			},
+			"available": {
+				"fill": "#a8a8a8",
+				"stroke": "#000000"
+			},
+			"affordable": {
+				"fill": "#ffffff",
+				"stroke": "#000000"
+			},
+			"unlocked": {
+				"fill": "#c8c8c8",
+				"stroke": "#000000"
+			},
+			"excluded": {
+				"fill": "#6b1010",
+				"stroke": "#000000"
+			}
+		},
+		"points": {
+			"fill": "#c8c8c8",
+			"stroke": "#000000"
+		}
+	},
+	"unlocked_by_default": true,
+	"starting_points": 1
+}

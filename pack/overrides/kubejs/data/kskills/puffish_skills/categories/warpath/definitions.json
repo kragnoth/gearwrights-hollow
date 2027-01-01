@@ -1,0 +1,3507 @@
+{
+	"w_root": {
+		"title": {
+			"text": "Brawler",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.5 Attack Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_sword"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.25,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Fists first, questions never.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Origin • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_might": {
+		"title": {
+			"text": "Might",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.5 Attack Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_axe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_might_n": {
+		"title": {
+			"text": "Heavy Hand",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Attack Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.25 Attack Knockback",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:mace"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_knockback",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Every blow lands like a piston.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_exec": {
+		"title": {
+			"text": "Finisher",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2% Current-HP Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_axe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:current_hp_damage",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"w_exec_k": {
+		"title": {
+			"text": "Executioner",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Executioner: double damage below 20% HP; non-bosses below 10% die\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+5% Current-HP Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+10% Attack Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wither_skeleton_skull"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "executioner",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:current_hp_damage",
+					"value": 0.05,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Big things fall hardest.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes, kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes",
+			"kskills_perks"
+		]
+	},
+	"w_brute": {
+		"title": {
+			"text": "Brute",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.3 Attack Knockback",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:piston"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_knockback",
+					"value": 0.3,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_brute_k": {
+		"title": {
+			"text": "Bonebreaker",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Attack Knockback\n",
+				"color": "green"
+			},
+			{
+				"text": "+2 Attack Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "-10% Attack Speed",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_block"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_knockback",
+					"value": 1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": -0.1,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Slow. Devastating.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_tempo": {
+		"title": {
+			"text": "Tempo",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4% Attack Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:clock"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_tempo_n": {
+		"title": {
+			"text": "Flurry",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+6% Attack Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:sugar"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.06,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "The rhythm of the line, applied to skulls.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_sweep": {
+		"title": {
+			"text": "Wide Arc",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Sweeping Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_sword"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sweeping_damage_ratio",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_sweep_k": {
+		"title": {
+			"text": "Whirlwind",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Cleave: melee hits splash 30% damage around the target, any weapon\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+30% Sweeping Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Attack Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:breeze_rod"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "cleave",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sweeping_damage_ratio",
+					"value": 0.3,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Surround yourself with a ring of steel.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks"
+		]
+	},
+	"w_sprint": {
+		"title": {
+			"text": "Footwork",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2% Movement Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_boots"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_sprint_k": {
+		"title": {
+			"text": "Charge",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Movement Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+1.5 Attack Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.5 Attack Knockback",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "minecraft:speed"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 1.5,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_knockback",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Hit them at full tilt.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_crit": {
+		"title": {
+			"text": "Keen Edge",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+3% Crit Chance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:flint"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.03,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"w_crit_n": {
+		"title": {
+			"text": "Weak Points",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+3% Crit Chance\n",
+				"color": "green"
+			},
+			{
+				"text": "+10% Crit Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:spyglass"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.03,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Joints, seams, eyes.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"w_critdmg": {
+		"title": {
+			"text": "Brutal Crits",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Crit Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:redstone"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"w_critdmg_k": {
+		"title": {
+			"text": "Deadly Precision",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+35% Crit Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Crit Chance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_sword"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.35,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "When you find the gap, it ends.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"w_pierce": {
+		"title": {
+			"text": "Can Opener",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Armor Pierce",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_pickaxe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_pierce",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"w_pierce_k": {
+		"title": {
+			"text": "Armor Breaker",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+15% Armor Shred\n",
+				"color": "green"
+			},
+			{
+				"text": "+2 Protection Pierce\n",
+				"color": "green"
+			},
+			{
+				"text": "+2 Armor Pierce",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_pickaxe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_shred",
+					"value": 0.15,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:prot_pierce",
+					"value": 2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_pierce",
+					"value": 2,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Plate is just a suggestion.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"w_leech": {
+		"title": {
+			"text": "Thirst",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1% Life Steal",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fermented_spider_eye"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:life_steal",
+					"value": 0.01,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"w_leech_n": {
+		"title": {
+			"text": "Bloodlust",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2% Life Steal\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.5 Attack Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:redstone_block"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:life_steal",
+					"value": 0.02,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "It tastes like copper and victory.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"w_cc_leech": {
+		"title": {
+			"text": "Leech",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2% Lifesteal",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rotten_flesh"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:lifesteal",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: caverns_and_chasms",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"caverns_and_chasms"
+		]
+	},
+	"w_vamp": {
+		"title": {
+			"text": "Vampiric",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Bloodrush: kills stack +5% attack speed and damage for 8s (max 5)\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+6% Lifesteal\n",
+				"color": "green"
+			},
+			{
+				"text": "+3% Life Steal",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wither_rose"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "bloodrush",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:lifesteal",
+					"value": 0.06,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:life_steal",
+					"value": 0.03,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Every wound you open closes one of yours.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes, caverns_and_chasms, kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes",
+			"caverns_and_chasms",
+			"kskills_perks"
+		]
+	},
+	"w_siphon": {
+		"title": {
+			"text": "Siphon",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Blood Siphon (LP per hit cap)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:red_dye"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:blood_siphon",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: neovitae",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"neovitae"
+		]
+	},
+	"w_siphon_k": {
+		"title": {
+			"text": "Sanguine Tithe",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+4 Blood Siphon (LP per hit cap)\n",
+				"color": "green"
+			},
+			{
+				"text": "+20% Sacrifice Yield",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crimson_fungus"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:blood_siphon",
+					"value": 4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:bonus_sacrifice",
+					"value": 20,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Damage dealt feeds your soul network.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: neovitae",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"neovitae"
+		]
+	},
+	"w_heat": {
+		"title": {
+			"text": "Heated Blade",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.5 Fire Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:blaze_powder"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:fire_damage",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"w_heat_n": {
+		"title": {
+			"text": "Elemental Edge",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.5 Fire Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.5 Cold Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:blaze_rod"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:fire_damage",
+					"value": 0.5,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:cold_damage",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Choose your temperature.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"w_fire": {
+		"title": {
+			"text": "Searing",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Fire Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fire_charge"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:fire_damage",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"w_fire_k": {
+		"title": {
+			"text": "Pyre Brand",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+3 Fire Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "-25% Burning Duration",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:magma_block"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:fire_damage",
+					"value": 3,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.burning_time",
+					"value": -0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Your weapons run white-hot.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"w_cold": {
+		"title": {
+			"text": "Rime",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Cold Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:snowball"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:cold_damage",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"w_cold_k": {
+		"title": {
+			"text": "Rime Edge",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+3 Cold Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+3 Slowness Infliction",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:blue_ice"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:cold_damage",
+					"value": 3,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:slowness_infliction",
+					"value": 3,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Frost bites and slows.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes, caverns_and_chasms",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes",
+			"caverns_and_chasms"
+		]
+	},
+	"w_reach": {
+		"title": {
+			"text": "Parry Drills",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+3% Melee Resistance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:shield"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_resistance",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_reach_n": {
+		"title": {
+			"text": "Riposte",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+15% Damage Reflected\n+4% Melee Resistance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_sword"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:damage_reflection",
+					"value": 0.15,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_resistance",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Every blow they land costs them.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_shred": {
+		"title": {
+			"text": "Sunder",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+3% Protection Shred",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:shears"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:prot_shred",
+					"value": 0.03,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"w_shred_k": {
+		"title": {
+			"text": "Sundering",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Protection Shred\n",
+				"color": "green"
+			},
+			{
+				"text": "+10% Armor Shred",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_sword"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:prot_shred",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_shred",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Enchanted protection unravels under your blade.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"w_travel": {
+		"title": {
+			"text": "Scrapper",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.5 Attack Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wooden_sword"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_spoke": {
+		"title": {
+			"text": "Scrapper Road",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.75 Attack Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wooden_sword"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.75,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_might_m": {
+		"title": {
+			"text": "Hard Hitter",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Attack Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.1 Attack Knockback",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_axe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 1.0,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_knockback",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Subtlety was never the plan.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_tempo_m": {
+		"title": {
+			"text": "Battle Rhythm",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+8% Attack Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+1% Movement Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:note_block"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.08,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Left, right, left, dead.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_crit_m": {
+		"title": {
+			"text": "Killing Edge",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+6% Crit Chance\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Crit Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.06,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Find the gap and widen it.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_brute_m": {
+		"title": {
+			"text": "Shoulder Charge",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.6 Attack Knockback\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.5 Attack Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:anvil"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_knockback",
+					"value": 0.6,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Doors and skulls both give way.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_sweep_m": {
+		"title": {
+			"text": "Reaping Sweep",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+20% Sweeping Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+2% Attack Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_hoe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sweeping_damage_ratio",
+					"value": 0.2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A harvest of one.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_pierce_m": {
+		"title": {
+			"text": "Hardened Tip",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2 Armor Pierce\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.5 Attack Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_pickaxe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_pierce",
+					"value": 2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Armour is a suggestion.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_cc_leech_m": {
+		"title": {
+			"text": "Open Veins",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4% Lifesteal\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.25 Attack Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:spider_eye"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:lifesteal",
+					"value": 0.04,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Their loss, your gain.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_cold_m": {
+		"title": {
+			"text": "Frostbite",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2 Cold Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+1 Slowness Infliction",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:packed_ice"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:cold_damage",
+					"value": 2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:slowness_infliction",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "It starts in the fingers.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_shred_m": {
+		"title": {
+			"text": "Splintering Strikes",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+6% Protection Shred\n",
+				"color": "green"
+			},
+			{
+				"text": "+3% Armor Shred",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cracked_stone_bricks"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:prot_shred",
+					"value": 0.06,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_shred",
+					"value": 0.03,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Plate cracks before it breaks.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_ring_b": {
+		"title": {
+			"text": "Sharpened",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2% Crit Chance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:flint"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A little more edge.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_ring_c": {
+		"title": {
+			"text": "Cadence",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+3% Attack Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bell"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Fight to the beat.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_gate": {
+		"title": {
+			"text": "Warpath Gate",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Attack Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+2% Crit Chance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:red_banner"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 1.0,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "The road to the front begins here.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_ring_d": {
+		"title": {
+			"text": "Red Edge",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1% Life Steal",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fermented_spider_eye"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:life_steal",
+					"value": 0.01,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Never quite sated.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"w_ring_e": {
+		"title": {
+			"text": "Heavy Swing",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.15 Attack Knockback",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:piston"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_knockback",
+					"value": 0.15,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Follow through.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_w_might_w_tempo": {
+		"title": {
+			"text": "Might × Tempo",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.25 Attack Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+2% Attack Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.25,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_w_tempo_w_crit": {
+		"title": {
+			"text": "Tempo × Keen Edge",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2% Attack Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+1.5% Crit Chance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.015,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_w_crit_w_leech": {
+		"title": {
+			"text": "Keen Edge × Thirst",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1.5% Crit Chance\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.5% Life Steal",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.015,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:life_steal",
+					"value": 0.005,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_w_leech_w_heat": {
+		"title": {
+			"text": "Thirst × Heated Blade",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.5% Life Steal\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.25 Fire Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:life_steal",
+					"value": 0.005,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:fire_damage",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_w_heat_w_reach": {
+		"title": {
+			"text": "Heated Blade × Parry Drills",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.25 Fire Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+1.5% Melee Resistance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:fire_damage",
+					"value": 0.25,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_resistance",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_w_reach_h11_a": {
+		"title": {
+			"text": "Parry Drills × Hunter's Stride",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1.5% Melee Resistance\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.5% Crit Chance\n",
+				"color": "green"
+			},
+			{
+				"text": "+1% Arrow Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:melee_resistance",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.005,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.01,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"arc_bw_b": {
+		"title": {
+			"text": "Battle-Hardened",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Attack Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.5 Armor",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_sword"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 1.0,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Scars are credentials.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Bulwark × Warpath • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"arc_wd_a": {
+		"title": {
+			"text": "Duelist's Poise",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Attack Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+4% Arrow Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_sword"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 1.0,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.04,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "One blade, one breath.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath × Deadeye • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	}
+}

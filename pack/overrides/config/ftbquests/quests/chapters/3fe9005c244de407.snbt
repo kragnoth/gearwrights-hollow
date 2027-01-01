@@ -7,7 +7,16 @@
 		id: "minecraft:nether_star"
 	}
 	id: "3FE9005C244DE407"
-	images: [ ]
+	images: [{
+		height: 12.8333d
+		image: "gearwrights:textures/gui/quests/awakening.png"
+		order: -10
+		position_locked: true
+		rotation: 0.0d
+		width: 23.3333d
+		x: 0.0d
+		y: 0.0d
+	}]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -40,17 +49,17 @@
 				id: "6DED4F9A1608F0C8"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: 0.0d
+			x: -7.625d
+			y: 1.75d
 		}
 		{
 			dependencies: ["09B0A9A33A74B374"]
 			icon: {
-				id: "minecraft:nether_star"
+				id: "minecraft:experience_bottle"
 			}
 			id: "6CBDDBA7400112B7"
 			rewards: [{
-				command: "/puffish_skills points add {p} kskills:skill_tree 1"
+				command: "/puffish_skills points add {p} kskills:foreman 1"
 				id: "1C4069D7D47C3226"
 				permission_level: 2
 				silent: true
@@ -60,7 +69,7 @@
 				id: "1471A14FB870BF22"
 				type: "checkmark"
 			}]
-			x: 2.0d
+			x: -5.625d
 			y: -0.875d
 		}
 		{
@@ -83,8 +92,8 @@
 				item: { count: 1, id: "minecraft:crafting_table" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 0.875d
+			x: -4.625d
+			y: 2.75d
 		}
 		{
 			dependencies: ["51A51D42AFB7F6CC"]
@@ -109,13 +118,13 @@
 				item: { count: 1, id: "minecraft:stone_pickaxe" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -1.75d
+			x: -2.25d
+			y: 1.5d
 		}
 		{
 			dependencies: ["51A51D42AFB7F6CC"]
 			icon: {
-				id: "minecraft:nether_star"
+				id: "minecraft:red_bed"
 			}
 			id: "1987E9725CC98C1F"
 			rewards: [
@@ -136,8 +145,8 @@
 				id: "17206AC4DF5947D8"
 				type: "advancement"
 			}]
-			x: 4.0d
-			y: 0.0d
+			x: -2.375d
+			y: 3.875d
 		}
 		{
 			dependencies: ["6E60DC2F0FE6F3A4"]
@@ -163,8 +172,8 @@
 				item: { count: 1, id: "minecraft:iron_ingot" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.0d
+			x: 0.375d
+			y: 1.5d
 		}
 		{
 			dependencies: ["51A51D42AFB7F6CC"]
@@ -186,8 +195,8 @@
 				item: { count: 1, id: "sophisticatedbackpacks:backpack" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 1.75d
+			x: -2.75d
+			y: -0.5d
 		}
 		{
 			dependencies: ["2341219980923606"]
@@ -205,8 +214,8 @@
 				item: { count: 1, id: "farmersdelight:cooking_pot" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: -2.625d
+			x: 2.75d
+			y: 3.75d
 		}
 		{
 			dependencies: ["2341219980923606"]
@@ -232,8 +241,8 @@
 				item: { count: 1, id: "paxels:iron_paxel" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: -0.875d
+			x: 3.25d
+			y: -0.5d
 		}
 		{
 			dependencies: ["2341219980923606"]
@@ -255,8 +264,8 @@
 				item: { count: 1, id: "waystones:waystone" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 0.875d
+			x: 1.625d
+			y: -2.125d
 		}
 		{
 			dependencies: ["2341219980923606"]
@@ -271,7 +280,7 @@
 					xp: 50
 				}
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:industry 1"
 					id: "2E9440A5F4A904AD"
 					permission_level: 2
 					silent: true
@@ -285,8 +294,8 @@
 				item: { count: 1, id: "create:andesite_alloy" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 2.625d
+			x: 6.375d
+			y: 3.5d
 		}
 	]
 }

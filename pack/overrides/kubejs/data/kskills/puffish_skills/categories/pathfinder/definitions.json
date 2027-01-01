@@ -1,0 +1,2964 @@
+{
+	"p_root": {
+		"title": {
+			"text": "Light Step",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2% Movement Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_boots"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.25,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Keep moving.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Origin • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_speed": {
+		"title": {
+			"text": "Swift",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2% Movement Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:sugar"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_speed_n": {
+		"title": {
+			"text": "Fleet",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+3% Movement Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+10% Terrain Efficiency",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "effect",
+			"data": {
+				"effect": "minecraft:speed"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_efficiency",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Wind in the gas-mask filters.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_terrain": {
+		"title": {
+			"text": "Sure Footing",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Terrain Efficiency",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:mud"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_efficiency",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_terrain_k": {
+		"title": {
+			"text": "Unstoppable",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Dash: press the Dash key to burst forward with brief invulnerability\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+40% Terrain Efficiency\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.25 Step Height\n",
+				"color": "green"
+			},
+			{
+				"text": "+3% Movement Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_boots"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "dash",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_efficiency",
+					"value": 0.4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.step_height",
+					"value": 0.25,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Mud, snow, soul sand — all the same to you.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks"
+		]
+	},
+	"p_sneak": {
+		"title": {
+			"text": "Soft Soles",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Sneaking Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:white_wool"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_sneak_k": {
+		"title": {
+			"text": "Shadow Walk",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+30% Sneaking Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+15% Stealth",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:sculk_sensor"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.3,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:stealth",
+					"value": 0.15,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Crouched and quick as a rat.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: caverns_and_chasms",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"caverns_and_chasms"
+		]
+	},
+	"p_jump": {
+		"title": {
+			"text": "Spring",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.03 Jump Strength",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_foot"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.03,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_jump_n": {
+		"title": {
+			"text": "Clamber",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.5 Step Height",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:scaffolding"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.step_height",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Walk straight up a full block.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_fall": {
+		"title": {
+			"text": "Tuck and Roll",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Safe Fall Distance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_fall_k": {
+		"title": {
+			"text": "Cat's Grace",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Wall Cling: hold sneak against a wall to slide slowly; jump to kick off\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "-50% Fall Damage Taken\n",
+				"color": "green"
+			},
+			{
+				"text": "+3 Safe Fall Distance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:string"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "wall_cling",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.5,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 3,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Always land on your feet.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks"
+		]
+	},
+	"p_grav": {
+		"title": {
+			"text": "Lightweight",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "-0.005 Gravity",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.gravity",
+					"value": -0.005,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_grav_k": {
+		"title": {
+			"text": "Featherweight",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Double Jump: jump once more in mid-air\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "-0.01 Gravity\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.1 Jump Strength\n",
+				"color": "green"
+			},
+			{
+				"text": "-20% Fall Damage Taken",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:phantom_membrane"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "double_jump",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.gravity",
+					"value": -0.01,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.2,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Hang in the air a little too long.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks"
+		]
+	},
+	"p_swim": {
+		"title": {
+			"text": "Strong Stroke",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Swim Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cod"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neoforge:swim_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_swim_n": {
+		"title": {
+			"text": "Diver",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2 Oxygen Bonus\n",
+				"color": "green"
+			},
+			{
+				"text": "+10% Swim Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:turtle_helmet"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.oxygen_bonus",
+					"value": 2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neoforge:swim_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "The flooded tunnels hold no fear.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_water": {
+		"title": {
+			"text": "Current Rider",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Water Movement Efficiency",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:kelp"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.water_movement_efficiency",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_water_k": {
+		"title": {
+			"text": "Riptide Born",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+35% Water Movement Efficiency\n",
+				"color": "green"
+			},
+			{
+				"text": "+25% Swim Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:heart_of_the_sea"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.water_movement_efficiency",
+					"value": 0.35,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neoforge:swim_speed",
+					"value": 0.25,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Water does not slow you.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_glide": {
+		"title": {
+			"text": "Updraft",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "-5% Fall Damage Taken",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:phantom_membrane"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_glide_n": {
+		"title": {
+			"text": "Windrider",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "-10% Fall Damage Taken\n",
+				"color": "green"
+			},
+			{
+				"text": "+2 Safe Fall Distance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:elytra"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 2,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Thermals over the slag heaps.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_wings_a": {
+		"title": {
+			"text": "Brass Wings",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "Grants Elytra Flight (no elytra needed)",
+				"color": "gold"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:elytra"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:elytra_flight",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Glide without an elytra.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Keystone • Cost 6\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"p_wings_c": {
+		"title": {
+			"text": "Clockwork Wings",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "Grants Elytra Flight (Caelus)",
+				"color": "gold"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:elytra"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 6,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caelus:fall_flying",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Glide without an elytra (Caelus).\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Keystone • Cost 6\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: caelus",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"caelus"
+		]
+	},
+	"p_scale": {
+		"title": {
+			"text": "Metabolism",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+8% Natural Regeneration",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:honey_bottle"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.08,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_scale_n": {
+		"title": {
+			"text": "Body Alchemy",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+12% Natural Regeneration\n+15% Eating Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:brewing_stand"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.12,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.15,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Grow, or shrink. Not both.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_big": {
+		"title": {
+			"text": "Growth",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Size",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_meal"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.scale",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_big_k": {
+		"title": {
+			"text": "Titan",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+15% Size\n",
+				"color": "green"
+			},
+			{
+				"text": "+4 Max Health\n",
+				"color": "green"
+			},
+			{
+				"text": "+15% Knockback Resistance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_golem_spawn_egg"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.scale",
+					"value": 0.15,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.knockback_resistance",
+					"value": 0.15,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Towering over the ruins.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_small": {
+		"title": {
+			"text": "Shrink",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "-5% Size",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:pufferfish"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.scale",
+					"value": -0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_small_k": {
+		"title": {
+			"text": "Pipsqueak",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "-15% Size\n",
+				"color": "red"
+			},
+			{
+				"text": "+5% Movement Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+10% Stealth",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:silverfish_spawn_egg"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.scale",
+					"value": -0.15,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:stealth",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Fit through ducts, under doors.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: caverns_and_chasms",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"caverns_and_chasms"
+		]
+	},
+	"p_travel": {
+		"title": {
+			"text": "Wayfarer",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2% Movement Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_boots"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_spoke": {
+		"title": {
+			"text": "Wayfarer Road",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+3% Movement Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_boots"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_speed_m": {
+		"title": {
+			"text": "Brisk Pace",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4% Movement Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Terrain Efficiency",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_boots"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_efficiency",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Miles melt under steady feet.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_jump_m": {
+		"title": {
+			"text": "Springheel",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.06 Jump Strength\n",
+				"color": "green"
+			},
+			{
+				"text": "+1 Safe Fall Distance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:slime_ball"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.06,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Up is just another direction.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_sneak_m": {
+		"title": {
+			"text": "Quiet Steps",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+20% Sneaking Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Stealth",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:gray_carpet"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:stealth",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Even the gravel keeps your secret.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_fall_m": {
+		"title": {
+			"text": "Landing Gear",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2 Safe Fall Distance\n",
+				"color": "green"
+			},
+			{
+				"text": "-5% Fall Damage Taken",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:slime_block"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Bend the knees, bend the rules.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_water_m": {
+		"title": {
+			"text": "Tidal Stride",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+20% Water Movement Efficiency\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Swim Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:prismarine_crystals"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.water_movement_efficiency",
+					"value": 0.2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neoforge:swim_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "The current is on your side.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_small_m": {
+		"title": {
+			"text": "Slip Through",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "-10% Size\n",
+				"color": "green"
+			},
+			{
+				"text": "+2% Movement Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:pufferfish_bucket"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.scale",
+					"value": -0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Gaps appear where you look.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_ring_b": {
+		"title": {
+			"text": "Spring in Step",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.02 Jump Strength",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_foot"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Light on the way down.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_ring_c": {
+		"title": {
+			"text": "Sure Foot",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Terrain Efficiency",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:mud"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_efficiency",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Any ground is good ground.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_gate": {
+		"title": {
+			"text": "Pathfinder Gate",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4% Movement Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.02 Jump Strength",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:compass"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Every road starts somewhere.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_ring_d": {
+		"title": {
+			"text": "Soft Landing",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "-3% Fall Damage Taken",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.03,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Roll with it.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_ring_e": {
+		"title": {
+			"text": "Strong Kick",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Swim Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cod"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neoforge:swim_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Frog-legged and proud.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_h17_a_p_speed": {
+		"title": {
+			"text": "Wayfinder's Patience × Swift",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.005 Jump Strength\n",
+				"color": "green"
+			},
+			{
+				"text": "+1% Arrow Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+1% Movement Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.005,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.01,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_p_speed_p_jump": {
+		"title": {
+			"text": "Swift × Spring",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1% Movement Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.015 Jump Strength",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.015,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_p_jump_p_swim": {
+		"title": {
+			"text": "Spring × Strong Stroke",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.015 Jump Strength\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Swim Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.015,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neoforge:swim_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_p_swim_p_glide": {
+		"title": {
+			"text": "Strong Stroke × Updraft",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Swim Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "-2.5% Fall Damage Taken",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neoforge:swim_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.025,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_p_glide_p_scale": {
+		"title": {
+			"text": "Updraft × Metabolism",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "-2.5% Fall Damage Taken\n",
+				"color": "green"
+			},
+			{
+				"text": "+4% Natural Regeneration",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.025,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_p_scale_h23_a": {
+		"title": {
+			"text": "Metabolism × Prospector's Road",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4% Natural Regeneration\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.005 Jump Strength\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.75% Mining Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.005,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.0075,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"arc_dp_b": {
+		"title": {
+			"text": "Fleet Fletcher",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4% Movement Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+4% Arrow Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.04,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Run, nock, loose.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye × Pathfinder • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"arc_pf_a": {
+		"title": {
+			"text": "Pack Mule",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4% Movement Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+3% Mining Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lead"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.03,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Carry it all, complain later.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder × Foreman • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_thief_1": {
+		"title": {
+			"text": "Light Fingers",
+			"color": "aqua"
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Thief: sneak and right-click a mob with an empty hand for a 20% chance to steal one thing it wears or holds",
+				"color": "light_purple"
+			},
+			{
+				"text": "\nIf you fail, it attacks you and you must wait 10 seconds",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lead"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "thief",
+					"level": 1
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Mind if I borrow that?\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks"
+		]
+	},
+	"p_thief_2": {
+		"title": {
+			"text": "Pickpocket",
+			"color": "aqua"
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Thief: 60% chance to steal instead of 20%",
+				"color": "light_purple"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tripwire_hook"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 3,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "thief",
+					"level": 2
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "They were not using it properly anyway.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Notable • Cost 3\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks"
+		]
+	},
+	"p_thief_3": {
+		"title": {
+			"text": "Master Thief",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Thief: 90% chance to steal instead of 60%",
+				"color": "light_purple"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_helmet"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 5,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "thief",
+					"level": 3
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "The hat was warm. Now it is yours.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Keystone • Cost 5\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks"
+		]
+	}
+}

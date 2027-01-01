@@ -7,14 +7,23 @@
 		id: "hallmarked:assay_anvil"
 	}
 	id: "5AB79DC7FAD446F7"
-	images: [ ]
+	images: [{
+		height: 14.0000d
+		image: "gearwrights:textures/gui/quests/marks.png"
+		order: -10
+		position_locked: true
+		rotation: 0.0d
+		width: 28.0000d
+		x: 0.0d
+		y: 0.0d
+	}]
 	order_index: 4
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["2341219980923606"]
 			icon: {
-				id: "hallmarked:assay_anvil"
+				id: "minecraft:iron_sword"
 			}
 			id: "6CFFD5378624442A"
 			rewards: [
@@ -35,8 +44,8 @@
 				id: "19987F1675DD0895"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: 0.0d
+			x: -8.5d
+			y: -1.375d
 		}
 		{
 			dependencies: ["6CFFD5378624442A"]
@@ -58,8 +67,8 @@
 				item: { count: 1, id: "hallmarked:assay_anvil" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -2.625d
+			x: -0.25d
+			y: 0.75d
 		}
 		{
 			dependencies: ["3995CD72FD8FED13"]
@@ -85,8 +94,8 @@
 				item: { count: 1, id: "hallmarked:smiths_scrap" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -2.625d
+			x: -2.0d
+			y: -1.375d
 		}
 		{
 			dependencies: ["6CFFD5378624442A"]
@@ -109,13 +118,13 @@
 				item: { count: 1, id: "hallmarked:smiths_stamp" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -0.875d
+			x: -4.75d
+			y: 1.75d
 		}
 		{
 			dependencies: ["798301FF34AEBEA8"]
 			icon: {
-				id: "hallmarked:assay_anvil"
+				id: "minecraft:amethyst_shard"
 			}
 			id: "6F66978E8F499CC8"
 			rewards: [
@@ -150,8 +159,8 @@
 				id: "5C76E3B849A51F73"
 				type: "advancement"
 			}]
-			x: 4.0d
-			y: -0.875d
+			x: -2.375d
+			y: 3.0d
 		}
 		{
 			dependencies: [
@@ -159,7 +168,7 @@
 				"6A9C713BA1D81A63"
 			]
 			icon: {
-				id: "hallmarked:assay_anvil"
+				id: "minecraft:suspicious_sand"
 			}
 			id: "67F3C299352EBFF5"
 			rewards: [
@@ -180,8 +189,8 @@
 				id: "1634C5FACBE6184A"
 				type: "advancement"
 			}]
-			x: 4.0d
-			y: 0.875d
+			x: 3.625d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6CFFD5378624442A"]
@@ -214,8 +223,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 0.875d
+			x: -5.75d
+			y: -3.25d
 		}
 		{
 			dependencies: ["6CFFD5378624442A"]
@@ -244,8 +253,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 2.625d
+			x: -8.375d
+			y: 4.875d
 		}
 		{
 			dependencies: ["15F28AA23EE0F6AC"]
@@ -272,8 +281,8 @@
 				item: { count: 1, id: "hallmarked:mountebank_token" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 2.625d
+			x: -5.625d
+			y: 5.0d
 		}
 		{
 			dependencies: [
@@ -301,8 +310,8 @@
 				item: { count: 1, id: "hallmarked:ashen_altar" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: -0.875d
+			x: 8.875d
+			y: 1.125d
 		}
 		{
 			dependencies: [
@@ -315,7 +324,7 @@
 			id: "5286E4BAFA2210CD"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 2"
+					command: "/puffish_skills points add {p} kskills:warpath 2"
 					id: "6320602ED4FDC1F0"
 					permission_level: 2
 					silent: true
@@ -336,8 +345,8 @@
 				item: { count: 1, id: "hallmarked:gearwrights_seal" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.875d
+			x: 4.625d
+			y: 2.875d
 		}
 		{
 			dependencies: ["6F66978E8F499CC8"]
@@ -370,8 +379,8 @@
 				id: "0A11E5B2C30100AA"
 				type: "advancement"
 			}]
-			x: 6.0d
-			y: -2.625d
+			x: -0.25d
+			y: 4.875d
 		}
 		{
 			dependencies: ["2A11E5C0A1B2C301"]
@@ -398,8 +407,8 @@
 				id: "0A11E5B2C30200AA"
 				type: "advancement"
 			}]
-			x: 8.0d
-			y: -2.625d
+			x: 2.625d
+			y: 5.0d
 		}
 		{
 			dependencies: ["5D4DCC74CEDAF74B"]
@@ -432,8 +441,8 @@
 				id: "0A11E5B2C30300AA"
 				type: "advancement"
 			}]
-			x: 8.0d
-			y: -0.875d
+			x: 9.75d
+			y: -1.625d
 		}
 		{
 			dependencies: ["5286E4BAFA2210CD"]
@@ -460,8 +469,8 @@
 				id: "0A11E5B2C30400AA"
 				type: "advancement"
 			}]
-			x: 8.0d
-			y: 0.875d
+			x: 6.0d
+			y: 5.0d
 		}
 		{
 			dependencies: ["6CFFD5378624442A"]
@@ -486,13 +495,13 @@
 				id: "0A11E5B2C30500AA"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: -2.625d
+			x: -10.5d
+			y: -3.375d
 		}
 		{
 			dependencies: ["3995CD72FD8FED13"]
 			icon: {
-				id: "hallmarked:assay_anvil"
+				id: "minecraft:netherite_chestplate"
 			}
 			id: "2A11E5C0A1B2C306"
 			rewards: [
@@ -520,8 +529,8 @@
 				id: "0A11E5B2C30600AA"
 				type: "advancement"
 			}]
-			x: 4.0d
-			y: -4.375d
+			x: 0.75d
+			y: -1.75d
 		}
 	]
 }

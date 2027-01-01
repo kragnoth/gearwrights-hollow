@@ -1,0 +1,2641 @@
+{
+	"d_draw": {
+		"title": {
+			"text": "Quick Nock",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Draw Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:string"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Deadeye • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"d_draw_n": {
+		"title": {
+			"text": "Quickdraw",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Draw Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crossbow"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "String to cheek in a heartbeat.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"d_rapid": {
+		"title": {
+			"text": "Rapid Fire",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Draw Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:arrow"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Deadeye • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"d_rapid_k": {
+		"title": {
+			"text": "Gatling Nerves",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Ricochet: arrows bounce once to another enemy within 6 blocks\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+30% Draw Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "-10% Arrow Damage",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:dispenser"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "ricochet",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.3,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": -0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Volume over precision.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes, kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes",
+			"kskills_perks"
+		]
+	},
+	"d_vel": {
+		"title": {
+			"text": "Taut String",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Arrow Velocity",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tripwire_hook"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Deadeye • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"d_vel_k": {
+		"title": {
+			"text": "Rail Shot",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+35% Arrow Velocity\n",
+				"color": "green"
+			},
+			{
+				"text": "+10% Arrow Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:powered_rail"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.35,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Flat trajectory, no lead needed.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"d_dmg": {
+		"title": {
+			"text": "Broadheads",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Arrow Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:flint"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Deadeye • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"d_dmg_n": {
+		"title": {
+			"text": "Barbed Shafts",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Arrow Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:spectral_arrow"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "They don't come out clean.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"d_proj": {
+		"title": {
+			"text": "Ballistics",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Projectile Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fire_charge"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:projectile_damage",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Deadeye • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"d_proj_k": {
+		"title": {
+			"text": "Artillerist",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+20% Projectile Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Arrow Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tnt_minecart"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:projectile_damage",
+					"value": 0.2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Any projectile, thrown, fired or launched.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"d_qe": {
+		"title": {
+			"text": "Machined Ammo",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+3% Projectile Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_nugget"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "hallmarked:projectile_damage",
+					"value": 0.03,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Deadeye • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: hallmarked",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"hallmarked"
+		]
+	},
+	"d_qe_k": {
+		"title": {
+			"text": "Masterwork Ammunition",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Projectile Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tipped_arrow"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "hallmarked:projectile_damage",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Lathe-true shafts, perfectly balanced.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: hallmarked",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"hallmarked"
+		]
+	},
+	"d_stalk": {
+		"title": {
+			"text": "Stalker",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Sneaking Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_helmet"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Deadeye • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"d_stalk_n": {
+		"title": {
+			"text": "Hunter's Patience",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Sneaking Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+3% Crit Chance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:spyglass"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.03,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Wait for the shot.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"d_hide": {
+		"title": {
+			"text": "Ghillie",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+6% Stealth",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fern"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:stealth",
+					"value": 0.06,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Deadeye • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: caverns_and_chasms",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"caverns_and_chasms"
+		]
+	},
+	"d_hide_k": {
+		"title": {
+			"text": "Sniper's Nest",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Hunter's Mark: your first hit makes a target glow and take +20% damage for 10s\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+20% Stealth\n",
+				"color": "green"
+			},
+			{
+				"text": "+20% Sneaking Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+15% Crit Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:target"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "hunters_mark",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:stealth",
+					"value": 0.2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.15,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "They never see where it came from.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes, caverns_and_chasms, kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes",
+			"caverns_and_chasms",
+			"kskills_perks"
+		]
+	},
+	"d_bodkin": {
+		"title": {
+			"text": "Bodkin Point",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Protection Pierce",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_ingot"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:prot_pierce",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Deadeye • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"d_bodkin_k": {
+		"title": {
+			"text": "Plate Piercer",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+4 Armor Pierce\n",
+				"color": "green"
+			},
+			{
+				"text": "+3 Protection Pierce",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_ingot"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:armor_pierce",
+					"value": 4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:prot_pierce",
+					"value": 3,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Narrow tips for armored targets.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"d_crit": {
+		"title": {
+			"text": "Eagle Eye",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2% Crit Chance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ender_eye"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Deadeye • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"d_crit_n": {
+		"title": {
+			"text": "Called Shot",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+3% Crit Chance\n",
+				"color": "green"
+			},
+			{
+				"text": "+10% Crit Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:target"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.03,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pick the eye. Hit the eye.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"d_head": {
+		"title": {
+			"text": "Headhunter",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Crit Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:skeleton_skull"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Deadeye • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"d_head_k": {
+		"title": {
+			"text": "Headshot",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Long Shot: projectile damage grows with distance, up to +50% at 40 blocks\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+40% Crit Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+10% Arrow Velocity",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:creeper_head"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "long_shot",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "One arrow. One corpse.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes, kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes",
+			"kskills_perks"
+		]
+	},
+	"d_root": {
+		"title": {
+			"text": "Steady Hands",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Sneaking Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Arrow Velocity",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bow"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.25,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Deadeye • Origin • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"d_travel": {
+		"title": {
+			"text": "Keen Sight",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4% Arrow Velocity\n",
+				"color": "green"
+			},
+			{
+				"text": "+6% Sneaking Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:arrow"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.04,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.06,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Deadeye • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"d_spoke": {
+		"title": {
+			"text": "Keen Sight Road",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+6% Arrow Velocity\n",
+				"color": "green"
+			},
+			{
+				"text": "+9% Sneaking Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:arrow"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.06,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.09,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Deadeye • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"d_draw_m": {
+		"title": {
+			"text": "Practiced Draw",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Draw Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+2% Arrow Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bow"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Ten thousand arrows, one motion.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"d_dmg_m": {
+		"title": {
+			"text": "Honed Broadheads",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Arrow Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+2% Crit Chance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Edge it until it sings.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"d_rapid_m": {
+		"title": {
+			"text": "Volley Drill",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Draw Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Arrow Velocity",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crossbow"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Nock, loose, nock, loose.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"d_qe_m": {
+		"title": {
+			"text": "Hardened Rounds",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Projectile Damage (Hallmarked)\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Projectile Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:copper_ingot"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "hallmarked:projectile_damage",
+					"value": 0.05,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:projectile_damage",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Cast, not carved.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		],
+		"required_mods": [
+			"hallmarked"
+		]
+	},
+	"d_hide_m": {
+		"title": {
+			"text": "Leaf Cloak",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+12% Stealth\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Sneaking Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_leaves"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:stealth",
+					"value": 0.12,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Just another bush.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"d_head_m": {
+		"title": {
+			"text": "Marksman's Eye",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+20% Crit Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+2% Crit Chance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:zombie_head"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "You pick the spot.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"d_ring_b": {
+		"title": {
+			"text": "Fletcher's Eye",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4% Arrow Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.04,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Straight shafts, straight shots.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"d_ring_c": {
+		"title": {
+			"text": "Steady Draw",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4% Draw Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:string"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.04,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Breathe out, loose.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"d_gate": {
+		"title": {
+			"text": "Deadeye Gate",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+8% Arrow Velocity\n",
+				"color": "green"
+			},
+			{
+				"text": "+12% Sneaking Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+4% Arrow Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:target"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.08,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.12,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.04,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Aim true.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"d_ring_d": {
+		"title": {
+			"text": "Steady Aim",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+6% Crit Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:target"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.06,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Hold. Breathe. Loose.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"d_ring_e": {
+		"title": {
+			"text": "Flat Flight",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+6% Arrow Velocity",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tripwire_hook"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.06,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Humming with potential.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_h11_a_d_draw": {
+		"title": {
+			"text": "Hunter's Stride × Quick Nock",
+			"color": "white",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.5% Crit Chance\n",
+				"color": "green"
+			},
+			{
+				"text": "+1% Arrow Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+2.5% Draw Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.005,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.01,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.025,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath × Deadeye • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_d_draw_d_dmg": {
+		"title": {
+			"text": "Quick Nock × Broadheads",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2.5% Draw Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+2.5% Arrow Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.025,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.025,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_d_dmg_d_stalk": {
+		"title": {
+			"text": "Broadheads × Stalker",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2.5% Arrow Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Sneaking Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.025,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_d_stalk_d_crit": {
+		"title": {
+			"text": "Stalker × Eagle Eye",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Sneaking Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+1% Crit Chance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.05,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.01,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_d_crit_h16_a": {
+		"title": {
+			"text": "Eagle Eye × Lookout's Poise",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1% Crit Chance\n",
+				"color": "green"
+			},
+			{
+				"text": "+1% Arrow Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.005 Jump Strength",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.01,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.01,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.005,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"arc_wd_b": {
+		"title": {
+			"text": "Ranger's Reflex",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+6% Draw Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+12% Sneaking Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+2% Crit Chance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bow"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.06,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.12,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Draw before you think.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath × Deadeye • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"arc_dp_a": {
+		"title": {
+			"text": "Quiet Quiver",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+6% Stealth\n",
+				"color": "green"
+			},
+			{
+				"text": "+12% Sneaking Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.02 Jump Strength",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:arrow"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:stealth",
+					"value": 0.06,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.12,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Nothing rattles.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye × Pathfinder • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	}
+}

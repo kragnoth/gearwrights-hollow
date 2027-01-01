@@ -1,0 +1,2610 @@
+{
+	"f_root": {
+		"title": {
+			"text": "Calloused Hands",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Block Break Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_pickaxe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.25,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Work never ends.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Origin • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_break": {
+		"title": {
+			"text": "Hard Graft",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Block Break Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:stone_pickaxe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Foreman • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_break_n": {
+		"title": {
+			"text": "Pneumatic Grip",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2 Mining Efficiency\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Block Break Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_pickaxe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Like a built-in Efficiency enchant.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_mspeed": {
+		"title": {
+			"text": "Drill Bit",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Mining Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_pickaxe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Foreman • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"f_mspeed_k": {
+		"title": {
+			"text": "Steam Drill",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Auto-Smelt: 50% chance mined ores drop their smelted result\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+20% Mining Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+2 Mining Efficiency",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_pickaxe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "auto_smelt",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 2,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Stone parts like butter.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes, kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes",
+			"kskills_perks"
+		]
+	},
+	"f_sub": {
+		"title": {
+			"text": "Wet Work",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+20% Submerged Mining Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:prismarine_shard"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.submerged_mining_speed",
+					"value": 0.2,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Foreman • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_sub_k": {
+		"title": {
+			"text": "Aqua Miner",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+60% Submerged Mining Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+2 Oxygen Bonus",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:conduit"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.submerged_mining_speed",
+					"value": 0.6,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.oxygen_bonus",
+					"value": 2,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Full speed underwater.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_vein": {
+		"title": {
+			"text": "Seam Sense",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4 Ultimine Max Blocks",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:raw_iron"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ftbultimine:max_blocks_modifier",
+					"value": 4,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Foreman • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: ftbultimine",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"ftbultimine"
+		]
+	},
+	"f_vein_n": {
+		"title": {
+			"text": "Chain Reaction",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+8 Ultimine Max Blocks\n",
+				"color": "green"
+			},
+			{
+				"text": "-2 Ultimine Hunger per Block",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:raw_gold"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ftbultimine:max_blocks_modifier",
+					"value": 8,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ftbultimine:exhaustion_modifier",
+					"value": -2,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Follow the ore.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: ftbultimine",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"ftbultimine"
+		]
+	},
+	"f_strip": {
+		"title": {
+			"text": "Overburden",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+8 Ultimine Max Blocks",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:gravel"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ftbultimine:max_blocks_modifier",
+					"value": 8,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Foreman • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: ftbultimine",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"ftbultimine"
+		]
+	},
+	"f_strip_k": {
+		"title": {
+			"text": "Strip Miner",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Prospector's Sense: press its key to outline ores within 12 blocks through walls\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+32 Ultimine Max Blocks",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:raw_iron_block"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "prospector",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ftbultimine:max_blocks_modifier",
+					"value": 32,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Take the whole seam.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: ftbultimine, kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"ftbultimine",
+			"kskills_perks"
+		]
+	},
+	"f_tire": {
+		"title": {
+			"text": "Second Shift",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "-2 Ultimine Hunger per Block",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bread"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ftbultimine:exhaustion_modifier",
+					"value": -2,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Foreman • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: ftbultimine",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"ftbultimine"
+		]
+	},
+	"f_tire_k": {
+		"title": {
+			"text": "Tireless",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "-8 Ultimine Hunger per Block\n",
+				"color": "green"
+			},
+			{
+				"text": "-20 Ultimine Cooldown (ticks)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cooked_beef"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ftbultimine:exhaustion_modifier",
+					"value": -8,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ftbultimine:cooldown_modifier",
+					"value": -20,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Vein mining barely dents your hunger.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: ftbultimine",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"ftbultimine"
+		]
+	},
+	"f_reach": {
+		"title": {
+			"text": "Spadework",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Shovel Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_shovel"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Foreman • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_reach_n": {
+		"title": {
+			"text": "Groundworks",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+15% Shovel Speed\n+10% Axe Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:golden_shovel"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.15,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Clear the site before you raise the wall.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_gantry": {
+		"title": {
+			"text": "Catwalk Nerves",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Sneaking Speed\n+1 Safe Fall Distance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Foreman • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_gantry_k": {
+		"title": {
+			"text": "Steeplejack",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.5 Step Height\n+30% Sneaking Speed\n+4 Safe Fall Distance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:scaffolding"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.step_height",
+					"value": 0.5,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.3,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 4,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Walk up a full block, work the edge at a brisk pace, and land on your feet.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_luck": {
+		"title": {
+			"text": "Prospector's Luck",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.25 Luck",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_foot"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Foreman • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_luck_n": {
+		"title": {
+			"text": "Lucky Strike",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.5 Luck",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:emerald"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Better loot rolls.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_axp": {
+		"title": {
+			"text": "Studious",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Experience Gained",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:book"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Foreman • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"f_axp_k": {
+		"title": {
+			"text": "Scholar's Greed",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Treasure Hunter: 1% chance of bonus loot when mining stone\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+25% Experience Gained\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.5 Luck",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:experience_bottle"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "treasure_hunter",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.25,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Every lesson pays.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes, kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes",
+			"kskills_perks"
+		]
+	},
+	"f_cxp": {
+		"title": {
+			"text": "Insight",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Experience Boost",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lapis_lazuli"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:experience_boost",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Foreman • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: caverns_and_chasms",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"caverns_and_chasms"
+		]
+	},
+	"f_cxp_k": {
+		"title": {
+			"text": "Enlightened",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+25% Experience Boost\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.5 Luck",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:enchanting_table"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:experience_boost",
+					"value": 0.25,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Experience flows to you.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: caverns_and_chasms",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"caverns_and_chasms"
+		]
+	},
+	"f_frag": {
+		"title": {
+			"text": "Scavenger",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.05 Fortune",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bundle"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Foreman • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_frag_n": {
+		"title": {
+			"text": "Salvager",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.1 Fortune\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Block Break Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chest"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "The ruins always have one more good thing in them.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_travel": {
+		"title": {
+			"text": "Grafter",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+6% Block Break Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wooden_pickaxe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.06,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Foreman • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_spoke": {
+		"title": {
+			"text": "Grafter Road",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+9% Block Break Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wooden_pickaxe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.09,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Foreman • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_break_m": {
+		"title": {
+			"text": "Callused Grip",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Block Break Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+1 Mining Efficiency",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_shovel"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Blisters long since turned to leather.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_vein_m": {
+		"title": {
+			"text": "Wide Veins",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+8 Ultimine Max Blocks\n",
+				"color": "green"
+			},
+			{
+				"text": "-1 Ultimine Hunger per Block",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:raw_copper"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ftbultimine:max_blocks_modifier",
+					"value": 8,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ftbultimine:exhaustion_modifier",
+					"value": -1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Follow the seam wherever it runs.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_mspeed_m": {
+		"title": {
+			"text": "Carbide Bit",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Mining Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Pickaxe Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:diamond_shovel"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:pickaxe_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Stone gives up sooner.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_tire_m": {
+		"title": {
+			"text": "Steady Breaths",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "-4 Ultimine Hunger per Block\n",
+				"color": "green"
+			},
+			{
+				"text": "-5 Ultimine Cooldown (ticks)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cooked_chicken"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ftbultimine:exhaustion_modifier",
+					"value": -4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ftbultimine:cooldown_modifier",
+					"value": -5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pace yourself, then don't.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_axp_m": {
+		"title": {
+			"text": "Diligent Scholar",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Experience Gained\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.25 Luck",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:writable_book"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Footnotes are underrated.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_ring_b": {
+		"title": {
+			"text": "Drillwork",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+3% Mining Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_pickaxe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.03,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Steady, patient, loud.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_ring_c": {
+		"title": {
+			"text": "Timber Crew",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Axe Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_axe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "The next beam is always the lighter one.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_gate": {
+		"title": {
+			"text": "Foreman Gate",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+12% Block Break Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+3% Mining Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:minecart"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.12,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.03,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Clock in.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_ring_d": {
+		"title": {
+			"text": "Lucky Find",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.03 Fortune",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_foot"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.03,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Right place, right swing.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_ring_e": {
+		"title": {
+			"text": "Quick Study",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+3% Experience Gained",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:book"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.03,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Learn it once.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_h23_a_f_break": {
+		"title": {
+			"text": "Prospector's Road × Hard Graft",
+			"color": "white",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.005 Jump Strength\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.75% Mining Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+2.5% Block Break Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.005,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.0075,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.025,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder × Foreman • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_f_break_f_vein": {
+		"title": {
+			"text": "Hard Graft × Seam Sense",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2.5% Block Break Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+2 Ultimine Max Blocks",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.025,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ftbultimine:max_blocks_modifier",
+					"value": 2.0,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_f_vein_f_reach": {
+		"title": {
+			"text": "Seam Sense × Spadework",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2 Ultimine Max Blocks\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Shovel Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "ftbultimine:max_blocks_modifier",
+					"value": 2.0,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_f_reach_f_luck": {
+		"title": {
+			"text": "Spadework × Prospector's Luck",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Shovel Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.125 Luck",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.125,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_f_luck_f_frag": {
+		"title": {
+			"text": "Prospector's Luck × Scavenger",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.25 Luck",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_f_frag_h29_a": {
+		"title": {
+			"text": "Scavenger × Delver's Lantern",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.125 Luck\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.75% Mining Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.0625 Magic Damage (Lodestone)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.125,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.0075,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 0.0625,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"arc_pf_b": {
+		"title": {
+			"text": "Roadbuilder",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+12% Block Break Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.02 Jump Strength",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rail"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.12,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Make the path you walk.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder × Foreman • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"arc_fo_a": {
+		"title": {
+			"text": "Seeker's Lamp",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+12% Block Break Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.25 Magic Damage (Lodestone)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lantern"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.12,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Light for the lower dark.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman × Occult • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	}
+}

@@ -7,7 +7,16 @@
 		id: "enderio:vibrant_alloy_ingot"
 	}
 	id: "1596DA5CED2F4715"
-	images: [ ]
+	images: [{
+		height: 14.0000d
+		image: "gearwrights:textures/gui/quests/ender.png"
+		order: -10
+		position_locked: true
+		rotation: 0.0d
+		width: 30.3333d
+		x: 0.0d
+		y: 0.0d
+	}]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -40,8 +49,8 @@
 				item: { count: 1, id: "enderio:grains_of_infinity" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 0.0d
+			x: -10.375d
+			y: 0.625d
 		}
 		{
 			dependencies: [
@@ -69,8 +78,8 @@
 				item: { count: 1, id: "enderio:void_chassis" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 0.0d
+			x: -8.125d
+			y: -0.375d
 		}
 		{
 			dependencies: ["151752E057C6E8BD"]
@@ -96,8 +105,8 @@
 				item: { count: 1, id: "enderio:alloy_smelter" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -1.75d
+			x: -4.25d
+			y: 1.125d
 		}
 		{
 			dependencies: ["151752E057C6E8BD"]
@@ -122,8 +131,8 @@
 				item: { count: 1, id: "enderio:stirling_generator" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 0.0d
+			x: -5.625d
+			y: -1.375d
 		}
 		{
 			dependencies: [
@@ -152,8 +161,8 @@
 				item: { count: 1, id: "enderio:sag_mill" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 1.75d
+			x: -7.125d
+			y: -3.0d
 		}
 		{
 			dependencies: ["31D1DD15F8E1717E"]
@@ -186,8 +195,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.0d
+			x: -2.25d
+			y: -0.625d
 		}
 		{
 			dependencies: ["3482EC3D6857F4C0"]
@@ -221,8 +230,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -0.875d
+			x: -0.125d
+			y: -2.875d
 		}
 		{
 			dependencies: ["3482EC3D6857F4C0"]
@@ -255,8 +264,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 0.875d
+			x: -0.125d
+			y: 1.0d
 		}
 		{
 			dependencies: ["1171D34458A76C8C"]
@@ -297,8 +306,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 0.0d
+			x: 2.0d
+			y: -0.375d
 		}
 		{
 			dependencies: ["03604322E3B8EAA1"]
@@ -323,8 +332,8 @@
 				item: { count: 1, id: "enderio:octadic_capacitor" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: -1.75d
+			x: 4.375d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -360,8 +369,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 0.0d
+			x: 4.625d
+			y: -0.25d
 		}
 		{
 			dependencies: [
@@ -390,8 +399,8 @@
 				item: { count: 1, id: "enderio:soul_binder" }
 				type: "item"
 			}]
-			x: 14.0d
-			y: 0.0d
+			x: 6.75d
+			y: -1.375d
 		}
 		{
 			dependencies: ["1AA3A8364A645A71"]
@@ -417,8 +426,8 @@
 				item: { count: 1, id: "enderio:staff_of_travelling" }
 				type: "item"
 			}]
-			x: 16.0d
-			y: -0.875d
+			x: 8.375d
+			y: -3.25d
 		}
 		{
 			dependencies: ["03604322E3B8EAA1"]
@@ -444,8 +453,8 @@
 				item: { count: 1, id: "enderio_evolution:crude_steel_ingot" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 1.75d
+			x: 3.25d
+			y: 1.625d
 		}
 		{
 			dependencies: [
@@ -474,8 +483,8 @@
 				item: { count: 1, id: "enderio_evolution:crystalline_alloy_ingot" }
 				type: "item"
 			}]
-			x: 16.0d
-			y: 0.875d
+			x: 6.75d
+			y: 1.625d
 		}
 		{
 			dependencies: [
@@ -504,7 +513,7 @@
 				item: { count: 1, id: "enderio_evolution:melodic_alloy_ingot" }
 				type: "item"
 			}]
-			x: 18.0d
+			x: 8.625d
 			y: 0.0d
 		}
 		{
@@ -518,7 +527,7 @@
 			id: "1473FE71148C64CD"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 2"
+					command: "/puffish_skills points add {p} kskills:wheel 2"
 					id: "45010FC4000A422F"
 					permission_level: 2
 					silent: true
@@ -538,8 +547,8 @@
 				item: { count: 1, id: "enderio_evolution:stellar_alloy_ingot" }
 				type: "item"
 			}]
-			x: 20.0d
-			y: 0.0d
+			x: 10.5d
+			y: 1.375d
 		}
 		{
 			dependencies: ["1473FE71148C64CD"]
@@ -566,8 +575,8 @@
 				item: { count: 1, id: "enderio_evolution:stellar_infinity_generator" }
 				type: "item"
 			}]
-			x: 22.0d
-			y: 0.0d
+			x: 11.25d
+			y: -1.75d
 		}
 	]
 }

@@ -1,6 +1,13 @@
 {
 	"version": 3,
 	"categories": [
-		"skill_tree"
+		"bulwark",
+		"warpath",
+		"deadeye",
+		"pathfinder",
+		"foreman",
+		"occult",
+		"industry",
+		"wheel"
 	]
 }

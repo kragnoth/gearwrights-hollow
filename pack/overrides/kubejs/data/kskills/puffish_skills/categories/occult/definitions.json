@@ -1,0 +1,2406 @@
+{
+	"o_spell": {
+		"title": {
+			"text": "Hex",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.5 Magic Damage (Lodestone)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:amethyst_shard"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Occult • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: lodestone",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"lodestone"
+		]
+	},
+	"o_spell_n": {
+		"title": {
+			"text": "Spellblade",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Magic Damage (Lodestone)\n",
+				"color": "green"
+			},
+			{
+				"text": "+1 Magic Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:echo_shard"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:magic_damage",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Your strikes carry a charge.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: caverns_and_chasms, lodestone",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"caverns_and_chasms",
+			"lodestone"
+		]
+	},
+	"o_ccmag": {
+		"title": {
+			"text": "Eldritch Spark",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Magic Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:glow_ink_sac"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:magic_damage",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Occult • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: caverns_and_chasms",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"caverns_and_chasms"
+		]
+	},
+	"o_overload": {
+		"title": {
+			"text": "Arcane Overload",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Hex: hits have a 25% chance to stack Weakness and Wither\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+3 Magic Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+2 Magic Damage (Lodestone)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:end_crystal"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "hex",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:magic_damage",
+					"value": 3,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 2,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Raw power, poorly contained.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: caverns_and_chasms, kskills_perks, lodestone",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"caverns_and_chasms",
+			"kskills_perks",
+			"lodestone"
+		]
+	},
+	"o_prof": {
+		"title": {
+			"text": "Attunement",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Magic Proficiency",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lapis_lazuli"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_proficiency",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Occult • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: lodestone",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"lodestone"
+		]
+	},
+	"o_adept": {
+		"title": {
+			"text": "Adept",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+4 Magic Proficiency\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Cooldown Reduction",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:nether_star"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_proficiency",
+					"value": 4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:cooldown_reduction",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Your foci answer faster and harder.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes, lodestone",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes",
+			"lodestone"
+		]
+	},
+	"o_ward": {
+		"title": {
+			"text": "Ward",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.5 Magic Resistance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:shield"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_resistance",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Occult • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: lodestone",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"lodestone"
+		]
+	},
+	"o_ward_n": {
+		"title": {
+			"text": "Spellward",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Magic Resistance\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Magic Protection",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:totem_of_undying"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_resistance",
+					"value": 1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:magic_protection",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Curses lose their grip.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: caverns_and_chasms, lodestone",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"caverns_and_chasms",
+			"lodestone"
+		]
+	},
+	"o_ward2": {
+		"title": {
+			"text": "Null Field",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Magic Protection",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:obsidian"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:magic_protection",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Occult • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: caverns_and_chasms",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"caverns_and_chasms"
+		]
+	},
+	"o_ward_k": {
+		"title": {
+			"text": "Anathema",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Arcane Ward: a 4-12 point absorption shield that refills out of combat\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+20% Magic Protection\n",
+				"color": "green"
+			},
+			{
+				"text": "+3 Magic Resistance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:respawn_anchor"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "arcane_ward",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:magic_protection",
+					"value": 0.2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_resistance",
+					"value": 3,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Magic breaks against you.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: caverns_and_chasms, kskills_perks, lodestone",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"caverns_and_chasms",
+			"kskills_perks",
+			"lodestone"
+		]
+	},
+	"o_cd": {
+		"title": {
+			"text": "Clockwork Focus",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2% Cooldown Reduction",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:clock"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:cooldown_reduction",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Occult • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"o_cd_n": {
+		"title": {
+			"text": "Escapement",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4% Cooldown Reduction",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:repeater"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:cooldown_reduction",
+					"value": 0.04,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Tick, tock, cast.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"o_cd2": {
+		"title": {
+			"text": "Gear Train",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2% Cooldown Reduction",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:comparator"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:cooldown_reduction",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Occult • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"o_cd_k": {
+		"title": {
+			"text": "Clockwork Mind",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Cooldown Reduction\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Attack Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:recovery_compass"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:cooldown_reduction",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Item cooldowns barely register.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: apothic_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"apothic_attributes"
+		]
+	},
+	"o_blood": {
+		"title": {
+			"text": "Bloodletter",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Sacrifice Yield",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:redstone"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:bonus_sacrifice",
+					"value": 10,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Occult • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: neovitae",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"neovitae"
+		]
+	},
+	"o_blood_n": {
+		"title": {
+			"text": "Soul Snare",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+25% Spiritus Drops\n",
+				"color": "green"
+			},
+			{
+				"text": "+10% Sacrifice Yield",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:soul_lantern"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:bonus_spiritus",
+					"value": 25,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:bonus_sacrifice",
+					"value": 10,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "More soul in every kill.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: neovitae",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"neovitae"
+		]
+	},
+	"o_self": {
+		"title": {
+			"text": "Self-Tithe",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Self-Sacrifice Yield",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_sword"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:bonus_self_sacrifice",
+					"value": 10,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Occult • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: neovitae",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"neovitae"
+		]
+	},
+	"o_martyr": {
+		"title": {
+			"text": "Martyr",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Soul Siphon: kills heal you (and feed your NeoVitae soul network)\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+25% Self-Sacrifice Yield\n",
+				"color": "green"
+			},
+			{
+				"text": "+25% Self-Sacrifice Multiplier",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:red_candle"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "soul_siphon",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:bonus_self_sacrifice",
+					"value": 25,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:player.self_sacrifice_multiplier",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Your own blood is worth more to the altar.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks, neovitae",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks",
+			"neovitae"
+		]
+	},
+	"o_sigil": {
+		"title": {
+			"text": "Sigilwright",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "-5% Sigil LP Cost",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:paper"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:sigil_cost_reduction",
+					"value": 5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Occult • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: neovitae",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"neovitae"
+		]
+	},
+	"o_sigil_k": {
+		"title": {
+			"text": "Thrifty Sigils",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "-15% Sigil LP Cost\n",
+				"color": "green"
+			},
+			{
+				"text": "+15% Spiritus Drops",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:written_book"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:sigil_cost_reduction",
+					"value": 15,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:bonus_spiritus",
+					"value": 15,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Sigils sip rather than gulp.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: neovitae",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"neovitae"
+		]
+	},
+	"o_root": {
+		"title": {
+			"text": "Initiate",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2 Sigil Cost Reduction\n",
+				"color": "green"
+			},
+			{
+				"text": "+1 Max Health",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:enchanted_book"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.25,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:sigil_cost_reduction",
+					"value": 2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Occult • Origin • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"o_travel": {
+		"title": {
+			"text": "Whispers",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2 Sigil Cost Reduction",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:paper"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:sigil_cost_reduction",
+					"value": 2,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Occult • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"o_spoke": {
+		"title": {
+			"text": "Whispers Road",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+3 Sigil Cost Reduction",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:paper"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:sigil_cost_reduction",
+					"value": 3,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Occult • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"o_spell_m": {
+		"title": {
+			"text": "Hexcraft",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Magic Damage (Lodestone)\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.5 Magic Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:amethyst_cluster"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 1.0,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:magic_damage",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Small words, large consequences.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"o_prof_m": {
+		"title": {
+			"text": "Deeper Attunement",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2 Magic Proficiency\n",
+				"color": "green"
+			},
+			{
+				"text": "+2% Cooldown Reduction",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lapis_block"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_proficiency",
+					"value": 2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:cooldown_reduction",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "The hum gets louder.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"o_ward2_m": {
+		"title": {
+			"text": "Bound Ward",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Magic Protection\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.5 Magic Resistance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crying_obsidian"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:magic_protection",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_resistance",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Chalk, salt and stubbornness.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"o_cd2_m": {
+		"title": {
+			"text": "Tuned Mechanism",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4% Cooldown Reduction\n",
+				"color": "green"
+			},
+			{
+				"text": "+1 Magic Proficiency",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:observer"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:cooldown_reduction",
+					"value": 0.04,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_proficiency",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Wound just so.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"o_self_m": {
+		"title": {
+			"text": "Blood Pact",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+20% Self-Sacrifice Yield\n",
+				"color": "green"
+			},
+			{
+				"text": "+10% Sacrifice Yield",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:poppy"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:bonus_self_sacrifice",
+					"value": 20,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:bonus_sacrifice",
+					"value": 10,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Terms are non-negotiable.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"o_ring_b": {
+		"title": {
+			"text": "Stray Spark",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.25 Magic Damage (Lodestone)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:amethyst_shard"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "It jumps when you aren't looking.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"o_ring_c": {
+		"title": {
+			"text": "Quiet Mind",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1% Cooldown Reduction",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ender_pearl"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:cooldown_reduction",
+					"value": 0.01,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Still water, quick hands.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"o_gate": {
+		"title": {
+			"text": "Occult Gate",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4 Sigil Cost Reduction\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.25 Magic Damage (Lodestone)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:soul_torch"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:sigil_cost_reduction",
+					"value": 4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Step lightly. Something is listening.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"o_ring_d": {
+		"title": {
+			"text": "Warded Mind",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.25 Magic Resistance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:shield"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_resistance",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Closed doors stay closed.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"o_ring_e": {
+		"title": {
+			"text": "Offering",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Sacrifice Yield",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:redstone"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:bonus_sacrifice",
+					"value": 5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A little for the dark.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_h29_a_o_spell": {
+		"title": {
+			"text": "Delver's Lantern × Hex",
+			"color": "white",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.75% Mining Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.3125 Magic Damage (Lodestone)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.0075,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 0.3125,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman × Occult • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_o_spell_o_ward": {
+		"title": {
+			"text": "Hex × Ward",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.25 Magic Damage (Lodestone)\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.25 Magic Resistance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 0.25,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_resistance",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_o_ward_o_cd": {
+		"title": {
+			"text": "Ward × Clockwork Focus",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.25 Magic Resistance\n",
+				"color": "green"
+			},
+			{
+				"text": "+1% Cooldown Reduction",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_resistance",
+					"value": 0.25,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:cooldown_reduction",
+					"value": 0.01,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_o_cd_o_blood": {
+		"title": {
+			"text": "Clockwork Focus × Bloodletter",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1% Cooldown Reduction\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Sacrifice Yield",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:cooldown_reduction",
+					"value": 0.01,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:bonus_sacrifice",
+					"value": 5.0,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_o_blood_h34_a": {
+		"title": {
+			"text": "Bloodletter × Gearwright's Rite",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Sacrifice Yield\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.0625 Magic Damage (Lodestone)\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.75% XP from Orbs",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:bonus_sacrifice",
+					"value": 5.0,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 0.0625,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:experience",
+					"value": 0.0075,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"arc_fo_b": {
+		"title": {
+			"text": "Gemcutter's Insight",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.4 Luck\n",
+				"color": "green"
+			},
+			{
+				"text": "+3% Mining Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:amethyst_shard"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.03,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Every fracture tells you something.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman × Occult • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"arc_oi_a": {
+		"title": {
+			"text": "Ritual Foundry",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4 Sigil Cost Reduction\n",
+				"color": "green"
+			},
+			{
+				"text": "+3% XP from Orbs",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:blast_furnace"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:sigil_cost_reduction",
+					"value": 4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:experience",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Burn the right things.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult × Industry • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	}
+}

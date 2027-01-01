@@ -1,0 +1,418 @@
+{
+	"i_travel_35": {
+		"x": 62,
+		"y": -36,
+		"definition": "i_travel"
+	},
+	"i_travel_36": {
+		"x": 72,
+		"y": 0,
+		"definition": "i_ring_b"
+	},
+	"i_travel_37": {
+		"x": 62,
+		"y": 36,
+		"definition": "i_ring_c"
+	},
+	"i_travel_38": {
+		"x": 36,
+		"y": 62,
+		"definition": "i_gate"
+	},
+	"i_travel_39": {
+		"x": 0,
+		"y": 72,
+		"definition": "i_ring_c"
+	},
+	"i_travel_40": {
+		"x": -36,
+		"y": 62,
+		"definition": "i_ring_b"
+	},
+	"i_spoke_62": {
+		"x": 0,
+		"y": -72,
+		"definition": "i_spoke"
+	},
+	"i_spoke_63": {
+		"x": 36,
+		"y": -62,
+		"definition": "i_spoke"
+	},
+	"i_root_64": {
+		"x": 0,
+		"y": 0,
+		"definition": "i_root",
+		"root": true
+	},
+	"i_till_396": {
+		"x": 38,
+		"y": -209,
+		"definition": "i_till"
+	},
+	"i_till_397": {
+		"x": 75,
+		"y": -282,
+		"definition": "i_till"
+	},
+	"i_till_398": {
+		"x": 147,
+		"y": -252,
+		"definition": "i_till"
+	},
+	"i_agri1_399": {
+		"x": 121,
+		"y": -174,
+		"definition": "i_agri1"
+	},
+	"i_soil_400": {
+		"x": 174,
+		"y": -121,
+		"definition": "i_soil"
+	},
+	"i_soil_401": {
+		"x": 252,
+		"y": -147,
+		"definition": "i_soil"
+	},
+	"i_agri2_402": {
+		"x": 270,
+		"y": -112,
+		"definition": "i_agri2"
+	},
+	"i_soil_403": {
+		"x": 282,
+		"y": -75,
+		"definition": "i_soil"
+	},
+	"i_agri3_404": {
+		"x": 209,
+		"y": -38,
+		"definition": "i_agri3"
+	},
+	"i_herd_405": {
+		"x": 103,
+		"y": -144,
+		"definition": "i_herd"
+	},
+	"i_herd_406": {
+		"x": 98,
+		"y": -111,
+		"definition": "i_herd_m"
+	},
+	"i_herd_407": {
+		"x": 99,
+		"y": -76,
+		"definition": "i_herd"
+	},
+	"i_rancher_408": {
+		"x": 104,
+		"y": -42,
+		"definition": "i_rancher"
+	},
+	"i_tinker_409": {
+		"x": 209,
+		"y": 38,
+		"definition": "i_tinker"
+	},
+	"i_tinker_410": {
+		"x": 282,
+		"y": 75,
+		"definition": "i_tinker"
+	},
+	"i_tinker_411": {
+		"x": 252,
+		"y": 147,
+		"definition": "i_tinker"
+	},
+	"i_mech1_412": {
+		"x": 174,
+		"y": 121,
+		"definition": "i_mech1"
+	},
+	"i_calib_413": {
+		"x": 121,
+		"y": 174,
+		"definition": "i_calib"
+	},
+	"i_calib_414": {
+		"x": 147,
+		"y": 252,
+		"definition": "i_calib"
+	},
+	"i_mech2_415": {
+		"x": 112,
+		"y": 270,
+		"definition": "i_mech2"
+	},
+	"i_calib_416": {
+		"x": 75,
+		"y": 282,
+		"definition": "i_calib"
+	},
+	"i_mech3_417": {
+		"x": 38,
+		"y": 209,
+		"definition": "i_mech3"
+	},
+	"i_wrench_418": {
+		"x": 144,
+		"y": 103,
+		"definition": "i_wrench"
+	},
+	"i_wrench_419": {
+		"x": 111,
+		"y": 98,
+		"definition": "i_wrench_m"
+	},
+	"i_wrench_420": {
+		"x": 76,
+		"y": 99,
+		"definition": "i_wrench"
+	},
+	"i_mastermech_421": {
+		"x": 42,
+		"y": 104,
+		"definition": "i_mastermech"
+	},
+	"i_scaffold_422": {
+		"x": -38,
+		"y": 209,
+		"definition": "i_scaffold"
+	},
+	"i_scaffold_423": {
+		"x": -75,
+		"y": 282,
+		"definition": "i_scaffold"
+	},
+	"i_scaffold_424": {
+		"x": -147,
+		"y": 252,
+		"definition": "i_scaffold"
+	},
+	"i_builder_425": {
+		"x": -121,
+		"y": 174,
+		"definition": "i_builder"
+	},
+	"i_demo_426": {
+		"x": -174,
+		"y": 121,
+		"definition": "i_demo"
+	},
+	"i_demo_427": {
+		"x": -252,
+		"y": 147,
+		"definition": "i_demo"
+	},
+	"i_demo_428": {
+		"x": -282,
+		"y": 75,
+		"definition": "i_demo"
+	},
+	"i_demo_k_429": {
+		"x": -209,
+		"y": 38,
+		"definition": "i_demo_k"
+	},
+	"i_roof_430": {
+		"x": -103,
+		"y": 144,
+		"definition": "i_roof"
+	},
+	"i_roof_431": {
+		"x": -98,
+		"y": 111,
+		"definition": "i_roof_m"
+	},
+	"i_roof_432": {
+		"x": -99,
+		"y": 76,
+		"definition": "i_roof"
+	},
+	"i_roof_k_433": {
+		"x": -104,
+		"y": 42,
+		"definition": "i_roof_k"
+	},
+	"i_haul_434": {
+		"x": 326,
+		"y": 79,
+		"definition": "i_haul"
+	},
+	"i_haul_435": {
+		"x": 329,
+		"y": 34,
+		"definition": "i_haul"
+	},
+	"i_haul_436": {
+		"x": 363,
+		"y": 2,
+		"definition": "i_haul"
+	},
+	"i_magnet1_437": {
+		"x": 409,
+		"y": 3,
+		"definition": "i_magnet1"
+	},
+	"i_pack_438": {
+		"x": 441,
+		"y": 35,
+		"definition": "i_pack"
+	},
+	"i_pack_439": {
+		"x": 443,
+		"y": 81,
+		"definition": "i_pack_m"
+	},
+	"i_pack_440": {
+		"x": 413,
+		"y": 115,
+		"definition": "i_pack"
+	},
+	"i_magnet2_441": {
+		"x": 367,
+		"y": 119,
+		"definition": "i_magnet2"
+	},
+	"i_cook_442": {
+		"x": -209,
+		"y": -38,
+		"definition": "i_cook"
+	},
+	"i_cook_443": {
+		"x": -282,
+		"y": -75,
+		"definition": "i_cook"
+	},
+	"i_cook_444": {
+		"x": -252,
+		"y": -147,
+		"definition": "i_cook"
+	},
+	"i_hearth_445": {
+		"x": -174,
+		"y": -121,
+		"definition": "i_hearth"
+	},
+	"i_rest_446": {
+		"x": -121,
+		"y": -174,
+		"definition": "i_rest"
+	},
+	"i_rest_447": {
+		"x": -147,
+		"y": -252,
+		"definition": "i_rest_m"
+	},
+	"i_rest_448": {
+		"x": -75,
+		"y": -282,
+		"definition": "i_rest"
+	},
+	"i_homestead_449": {
+		"x": -38,
+		"y": -209,
+		"definition": "i_homestead"
+	},
+	"i_shift_450": {
+		"x": -144,
+		"y": -103,
+		"definition": "i_shift"
+	},
+	"i_shift_451": {
+		"x": -111,
+		"y": -98,
+		"definition": "i_shift"
+	},
+	"i_shift_452": {
+		"x": -76,
+		"y": -99,
+		"definition": "i_shift"
+	},
+	"i_workaholic_453": {
+		"x": -42,
+		"y": -104,
+		"definition": "i_workaholic"
+	},
+	"xo_h35_a_i_till_578": {
+		"x": 0,
+		"y": 107,
+		"definition": "xo_h35_a_i_till"
+	},
+	"xo_i_till_i_tinker_579": {
+		"x": 0,
+		"y": 143,
+		"definition": "xo_i_till_i_tinker"
+	},
+	"xo_i_tinker_i_scaffold_580": {
+		"x": 0,
+		"y": 178,
+		"definition": "xo_i_tinker_i_scaffold"
+	},
+	"xo_i_scaffold_i_haul_581": {
+		"x": -107,
+		"y": 0,
+		"definition": "xo_i_scaffold_i_haul"
+	},
+	"xo_i_haul_i_cook_582": {
+		"x": -143,
+		"y": 0,
+		"definition": "xo_i_haul_i_cook"
+	},
+	"xo_i_cook_b_vigor_583": {
+		"x": -178,
+		"y": 0,
+		"definition": "xo_i_cook_b_vigor"
+	},
+	"i_ring_c_639": {
+		"x": -62,
+		"y": 36,
+		"definition": "i_ring_c"
+	},
+	"i_ring_d_640": {
+		"x": -72,
+		"y": 0,
+		"definition": "i_ring_d"
+	},
+	"arc_oi_b_644": {
+		"x": 143,
+		"y": 0,
+		"definition": "arc_oi_b"
+	},
+	"i_ring_b_645": {
+		"x": -62,
+		"y": -36,
+		"definition": "i_ring_b"
+	},
+	"i_ring_e_646": {
+		"x": -36,
+		"y": -62,
+		"definition": "i_ring_e"
+	},
+	"i_ring_d_647": {
+		"x": 0,
+		"y": -107,
+		"definition": "i_ring_d"
+	},
+	"i_ring_c_648": {
+		"x": 0,
+		"y": -143,
+		"definition": "i_ring_c"
+	},
+	"i_ring_e_651": {
+		"x": 0,
+		"y": -178,
+		"definition": "i_ring_e"
+	},
+	"i_ring_b_652": {
+		"x": 107,
+		"y": 0,
+		"definition": "i_ring_b"
+	},
+	"arc_ib_a_653": {
+		"x": 178,
+		"y": 0,
+		"definition": "arc_ib_a"
+	}
+}

@@ -7,7 +7,16 @@
 		id: "tarbound:spirit_board"
 	}
 	id: "629BFE84AD23C816"
-	images: [ ]
+	images: [{
+		height: 15.1667d
+		image: "gearwrights:textures/gui/quests/tar.png"
+		order: -10
+		position_locked: true
+		rotation: 0.0d
+		width: 32.6667d
+		x: 0.0d
+		y: 0.0d
+	}]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -39,8 +48,8 @@
 				item: { count: 1, id: "tarbound:tar_bucket" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 0.0d
+			x: -8.375d
+			y: 2.75d
 		}
 		{
 			dependencies: ["1C4C5E5A4D91FB07"]
@@ -65,8 +74,8 @@
 				item: { count: 1, id: "tarbound:spirit_board" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 0.0d
+			x: -5.75d
+			y: 1.25d
 		}
 		{
 			dependencies: ["3CA4380C39607708"]
@@ -91,13 +100,13 @@
 				item: { count: 1, id: "tarbound:scrying_font" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -0.875d
+			x: -4.25d
+			y: -0.5d
 		}
 		{
 			dependencies: ["3CA4380C39607708"]
 			icon: {
-				id: "tarbound:spirit_board"
+				id: "minecraft:blaze_powder"
 			}
 			id: "3E961021C0E5BA63"
 			rewards: [
@@ -118,8 +127,8 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 4.0d
-			y: 0.875d
+			x: -3.5d
+			y: 2.25d
 		}
 		{
 			dependencies: ["05C1A55100CFBB38"]
@@ -137,8 +146,8 @@
 				item: { count: 1, id: "tarbound:blank_contract" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.0d
+			x: -1.75d
+			y: -0.875d
 		}
 		{
 			dependencies: ["0D546E2ACE78BCE6"]
@@ -163,8 +172,8 @@
 				item: { count: 1, id: "tarbound:reliquary" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 0.0d
+			x: -0.375d
+			y: 0.875d
 		}
 		{
 			dependencies: [
@@ -192,8 +201,8 @@
 				item: { count: 1, id: "tarbound:steward" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: -0.875d
+			x: 3.0d
+			y: 0.5d
 		}
 		{
 			dependencies: ["111DF059A82E0716"]
@@ -218,8 +227,8 @@
 				item: { count: 1, id: "tarbound:tar_antenna" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 0.0d
+			x: 5.625d
+			y: -0.75d
 		}
 		{
 			dependencies: [
@@ -233,7 +242,7 @@
 			id: "1EB49F9792831E37"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:occult 1"
 					id: "16D66105CDD3FFB9"
 					permission_level: 2
 					silent: true
@@ -252,8 +261,8 @@
 				item: { count: 1, id: "tarbound:votive_skull" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 0.875d
+			x: 2.875d
+			y: 3.125d
 		}
 		{
 			dependencies: ["0BCCE13FE16F5EFD"]
@@ -278,8 +287,8 @@
 				item: { count: 1, id: "tarbound:weakened_soul" }
 				type: "item"
 			}]
-			x: -2.0d
-			y: 0.0d
+			x: -10.125d
+			y: 0.75d
 		}
 		{
 			dependencies: ["3E961021C0E5BA63"]
@@ -305,8 +314,8 @@
 				id: "65E934759B8714C0"
 				type: "advancement"
 			}]
-			x: 6.0d
-			y: 1.75d
+			x: -1.0d
+			y: 3.125d
 		}
 		{
 			dependencies: ["05C1A55100CFBB38"]
@@ -332,8 +341,8 @@
 				id: "3F23EC7A1A4950A4"
 				type: "advancement"
 			}]
-			x: 6.0d
-			y: -1.75d
+			x: -4.25d
+			y: -2.875d
 		}
 		{
 			dependencies: ["59CF596AC2C13B60"]
@@ -359,8 +368,8 @@
 				id: "774D89E8CBB73C86"
 				type: "advancement"
 			}]
-			x: 10.0d
-			y: -2.625d
+			x: 2.375d
+			y: -1.75d
 		}
 		{
 			dependencies: ["468B1993B7E5B2D2"]
@@ -386,8 +395,8 @@
 				id: "67A9783B28A62201"
 				type: "advancement"
 			}]
-			x: 12.0d
-			y: -2.625d
+			x: 5.5d
+			y: -3.875d
 		}
 		{
 			dependencies: ["111DF059A82E0716"]
@@ -413,8 +422,8 @@
 				id: "47E8F800D6882E5D"
 				type: "advancement"
 			}]
-			x: 14.0d
-			y: -0.875d
+			x: 6.25d
+			y: 2.125d
 		}
 		{
 			dependencies: ["679E22B36236EB13"]
@@ -440,8 +449,8 @@
 				id: "399D8B1FDE6ED9D5"
 				type: "advancement"
 			}]
-			x: 14.0d
-			y: 0.875d
+			x: 8.5d
+			y: 0.125d
 		}
 		{
 			dependencies: ["05AFF3BA28CE976A"]
@@ -467,8 +476,8 @@
 				id: "58C31962A8999B28"
 				type: "advancement"
 			}]
-			x: 16.0d
-			y: 0.875d
+			x: 11.375d
+			y: -0.875d
 		}
 		{
 			dependencies: ["59CF596AC2C13B60"]
@@ -494,8 +503,8 @@
 				id: "54544E9FBF700C5C"
 				type: "advancement"
 			}]
-			x: 10.0d
-			y: 2.625d
+			x: 1.0d
+			y: 4.375d
 		}
 		{
 			dependencies: ["1C4C5E5A4D91FB07"]
@@ -521,8 +530,8 @@
 				id: "14C4C93322073459"
 				type: "advancement"
 			}]
-			x: 2.0d
-			y: -1.75d
+			x: -7.625d
+			y: -0.5d
 		}
 		{
 			dependencies: ["1C4C5E5A4D91FB07"]
@@ -547,8 +556,8 @@
 				structure: "dying_world:researcher_cabin"
 				type: "structure"
 			}]
-			x: -1.0d
-			y: 3.5d
+			x: -10.75d
+			y: 4.125d
 		}
 		{
 			dependencies: ["1C4C5E5A4D91FB07"]
@@ -573,8 +582,8 @@
 				structure: "dying_world:wayside_shrine"
 				type: "structure"
 			}]
-			x: 1.0d
-			y: 3.5d
+			x: -6.625d
+			y: 4.75d
 		}
 		{
 			dependencies: ["1C4C5E5A4D91FB07"]
@@ -599,8 +608,8 @@
 				structure: "dying_world:drowned_radio"
 				type: "structure"
 			}]
-			x: 3.0d
-			y: 3.5d
+			x: -4.375d
+			y: 3.75d
 		}
 		{
 			dependencies: ["1C4C5E5A4D91FB07"]
@@ -625,8 +634,8 @@
 				structure: "dying_world:charnel_crypt"
 				type: "structure"
 			}]
-			x: 5.0d
-			y: 3.5d
+			x: -3.0d
+			y: 5.25d
 		}
 	]
 }

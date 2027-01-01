@@ -1,0 +1,53 @@
+{
+	"title": {
+		"text": "Industry",
+		"color": "#e0d060",
+		"bold": true
+	},
+	"description": {
+		"text": "Farms, kitchens, belts and machines. Levels as you craft, smelt and harvest.",
+		"color": "gray"
+	},
+	"icon": {
+		"type": "item",
+		"data": {
+			"item": "create:cogwheel"
+		}
+	},
+	"background": {
+		"texture": "gearwrights:textures/gui/skills/industry.png",
+		"width": 1507,
+		"height": 628,
+		"position": "fill_height"
+	},
+	"colors": {
+		"connections": {
+			"locked": {
+				"fill": "#4a4a4a",
+				"stroke": "#000000"
+			},
+			"available": {
+				"fill": "#a8a8a8",
+				"stroke": "#000000"
+			},
+			"affordable": {
+				"fill": "#ffffff",
+				"stroke": "#000000"
+			},
+			"unlocked": {
+				"fill": "#e0d060",
+				"stroke": "#000000"
+			},
+			"excluded": {
+				"fill": "#6b1010",
+				"stroke": "#000000"
+			}
+		},
+		"points": {
+			"fill": "#e0d060",
+			"stroke": "#000000"
+		}
+	},
+	"unlocked_by_default": true,
+	"starting_points": 1
+}

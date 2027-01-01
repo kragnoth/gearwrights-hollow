@@ -7,14 +7,23 @@
 		id: "neovitae:blood_orb_weak"
 	}
 	id: "003226919CF36109"
-	images: [ ]
+	images: [{
+		height: 15.1667d
+		image: "gearwrights:textures/gui/quests/blood.png"
+		order: -10
+		position_locked: true
+		rotation: 0.0d
+		width: 37.3333d
+		x: 0.0d
+		y: 0.0d
+	}]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["18D84EB3B7A2DBD3"]
 			icon: {
-				id: "neovitae:blood_orb_weak"
+				id: "minecraft:crying_obsidian"
 			}
 			id: "0BCCE13FE16F5EFD"
 			rewards: [
@@ -44,8 +53,8 @@
 				id: "1462D7B5AC910DA8"
 				type: "checkmark"
 			}]
-			x: 0.0d
-			y: 0.0d
+			x: -14.125d
+			y: -0.875d
 		}
 		{
 			dependencies: [
@@ -75,8 +84,8 @@
 				item: { count: 1, id: "neovitae:ara_vitae" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 0.0d
+			x: -12.5d
+			y: 1.75d
 		}
 		{
 			dependencies: ["676BFBF2B0FA5E96"]
@@ -94,8 +103,8 @@
 				item: { count: 1, id: "neovitae:blood_orb_weak" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -0.875d
+			x: -10.0d
+			y: 0.25d
 		}
 		{
 			dependencies: ["676BFBF2B0FA5E96"]
@@ -121,8 +130,8 @@
 				item: { count: 1, id: "neovitae:tabula_rasa" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 0.875d
+			x: -9.625d
+			y: 2.375d
 		}
 		{
 			dependencies: [
@@ -150,8 +159,8 @@
 				item: { count: 1, id: "neovitae:tabula_vitae" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: -1.75d
+			x: -7.625d
+			y: -1.25d
 		}
 		{
 			dependencies: ["1AA8F55AA07123FE"]
@@ -176,8 +185,8 @@
 				item: { count: 1, id: "neovitae:sigil_divination" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: -2.625d
+			x: -5.625d
+			y: -2.875d
 		}
 		{
 			dependencies: ["02125D4D8DD1ED8B"]
@@ -209,8 +218,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: -1.75d
+			x: -3.0d
+			y: -3.25d
 		}
 		{
 			dependencies: ["60DBB225B57F41C9"]
@@ -237,8 +246,8 @@
 				item: { count: 1, id: "neovitae:rune_blank" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.0d
+			x: -7.0d
+			y: 1.625d
 		}
 		{
 			dependencies: ["33E5B1351885CBCE"]
@@ -263,8 +272,8 @@
 				item: { count: 1, id: "neovitae:blood_orb_apprentice" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: -0.875d
+			x: -3.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["60DBB225B57F41C9"]
@@ -289,8 +298,8 @@
 				item: { count: 1, id: "neovitae:hellfire_forge" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 1.75d
+			x: -7.375d
+			y: 4.125d
 		}
 		{
 			dependencies: ["14499DB1DC5AABD0"]
@@ -315,8 +324,8 @@
 				item: { count: 1, id: "neovitae:spiritus_gem_petty" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 0.875d
+			x: -4.625d
+			y: 3.75d
 		}
 		{
 			dependencies: ["1210AF3C76111BF1"]
@@ -341,8 +350,8 @@
 				item: { count: 1, id: "neovitae:sentient_sword" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 0.0d
+			x: -1.375d
+			y: 3.5d
 		}
 		{
 			dependencies: ["10718B2480884D37"]
@@ -375,8 +384,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 1.75d
+			x: -1.125d
+			y: 0.125d
 		}
 		{
 			dependencies: ["6678398A93730B68"]
@@ -401,8 +410,8 @@
 				item: { count: 1, id: "neovitae:activation_crystal_weak" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: -0.875d
+			x: 1.25d
+			y: -1.125d
 		}
 		{
 			dependencies: ["33E5B1351885CBCE"]
@@ -428,8 +437,8 @@
 				item: { count: 1, id: "neovitae:incense_altar" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: 2.625d
+			x: -5.75d
+			y: -0.375d
 		}
 		{
 			dependencies: ["1043FBC3EE5F85BB"]
@@ -454,8 +463,8 @@
 				item: { count: 1, id: "neovitae:athanor" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: 0.875d
+			x: 1.0d
+			y: 3.25d
 		}
 		{
 			dependencies: [
@@ -484,8 +493,8 @@
 				item: { count: 1, id: "neovitae:blood_orb_magician" }
 				type: "item"
 			}]
-			x: 14.0d
-			y: 0.0d
+			x: 3.5d
+			y: 1.625d
 		}
 		{
 			dependencies: [
@@ -514,8 +523,8 @@
 				item: { count: 1, id: "neovitae:teleposer" }
 				type: "item"
 			}]
-			x: 16.0d
-			y: -0.875d
+			x: 6.0d
+			y: 3.75d
 		}
 		{
 			dependencies: [
@@ -528,7 +537,7 @@
 			id: "0D00FBD6E5D00B30"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:occult 1"
 					id: "1ECD789D95AE8507"
 					permission_level: 2
 					silent: true
@@ -547,8 +556,8 @@
 				item: { count: 1, id: "neovitae:lex_vitae" }
 				type: "item"
 			}]
-			x: 16.0d
-			y: 0.875d
+			x: 6.625d
+			y: 1.875d
 		}
 		{
 			dependencies: ["0D00FBD6E5D00B30"]
@@ -558,7 +567,7 @@
 			id: "79956F1A7D01DDF1"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:occult 1"
 					id: "22F1E9712D140D4F"
 					permission_level: 2
 					silent: true
@@ -577,8 +586,8 @@
 				item: { count: 1, id: "neovitae:deus_scribe_tool" }
 				type: "item"
 			}]
-			x: 18.0d
-			y: 0.0d
+			x: 9.0d
+			y: 2.875d
 		}
 		{
 			dependencies: ["0BCCE13FE16F5EFD"]
@@ -603,8 +612,8 @@
 				item: { count: 1, id: "neovitae:guide_book" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -1.75d
+			x: -14.125d
+			y: -3.625d
 		}
 		{
 			dependencies: ["14499DB1DC5AABD0"]
@@ -630,8 +639,8 @@
 				id: "3DBDB582363C46E4"
 				type: "advancement"
 			}]
-			x: 8.0d
-			y: 3.5d
+			x: -5.375d
+			y: 5.5d
 		}
 		{
 			dependencies: ["33E5B1351885CBCE"]
@@ -656,8 +665,8 @@
 				item: { count: 1, id: "neovitae:blood_lantern" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 3.5d
+			x: -4.0d
+			y: -0.75d
 		}
 		{
 			dependencies: ["00A027F0F6E654B9"]
@@ -682,8 +691,8 @@
 				item: { count: 1, id: "neovitae:sigil_holding" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: -2.625d
+			x: -0.625d
+			y: -2.5d
 		}
 		{
 			dependencies: ["00A027F0F6E654B9"]
@@ -708,8 +717,8 @@
 				item: { count: 1, id: "neovitae:sigil_green_grove" }
 				type: "item"
 			}]
-			x: 14.0d
-			y: -2.625d
+			x: -1.375d
+			y: -4.875d
 		}
 		{
 			dependencies: ["6DE4A25BC52F5DCB"]
@@ -735,8 +744,8 @@
 				id: "5F42EC0CF0573927"
 				type: "advancement"
 			}]
-			x: 14.0d
-			y: -1.75d
+			x: 3.5d
+			y: -1.875d
 		}
 		{
 			dependencies: [
@@ -774,8 +783,8 @@
 				id: "2D66D2564BE679A7"
 				type: "advancement"
 			}]
-			x: 16.0d
-			y: -2.625d
+			x: 6.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["4060040CD98A95BE"]
@@ -801,8 +810,8 @@
 				id: "168CFDA051FCB0B6"
 				type: "advancement"
 			}]
-			x: 18.0d
-			y: -3.5d
+			x: 7.75d
+			y: -3.75d
 		}
 		{
 			dependencies: ["4060040CD98A95BE"]
@@ -828,8 +837,8 @@
 				item: { count: 1, id: "neovitae:bloodstone_brick" }
 				type: "item"
 			}]
-			x: 18.0d
-			y: -1.75d
+			x: 8.375d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -847,7 +856,7 @@
 					xp: 250
 				}
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:occult 1"
 					id: "5846ED107602B9E9"
 					permission_level: 2
 					silent: true
@@ -859,8 +868,8 @@
 				item: { count: 1, id: "neovitae:blood_orb_master" }
 				type: "item"
 			}]
-			x: 20.0d
-			y: -0.875d
+			x: 10.25d
+			y: 0.125d
 		}
 		{
 			dependencies: ["0DB354D68F862E86"]
@@ -893,8 +902,8 @@
 					type: "item"
 				}
 			]
-			x: 22.0d
-			y: 0.0d
+			x: 12.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["600D5D480975FE2D"]
@@ -920,8 +929,8 @@
 				item: { count: 1, id: "neovitae:crystal_cluster" }
 				type: "item"
 			}]
-			x: 22.0d
-			y: -1.75d
+			x: 14.25d
+			y: -0.75d
 		}
 		{
 			dependencies: ["273598A81C9EC9AA"]
@@ -936,7 +945,7 @@
 					xp: 500
 				}
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:occult 1"
 					id: "1400E0FB3AC438F0"
 					permission_level: 2
 					silent: true
@@ -962,8 +971,8 @@
 				item: { count: 1, id: "neovitae:blood_orb_transcendent" }
 				type: "item"
 			}]
-			x: 24.0d
-			y: -0.875d
+			x: 13.25d
+			y: -3.25d
 		}
 		{
 			dependencies: ["1210AF3C76111BF1"]
@@ -989,8 +998,8 @@
 				id: "1A659FA54776EF82"
 				type: "advancement"
 			}]
-			x: 12.0d
-			y: 3.5d
+			x: -2.0d
+			y: 5.375d
 		}
 	]
 }
