@@ -7,7 +7,7 @@ Needs a new world. Everything in beta/worldbuilding, plus:
 - Made by tools/worldgen/blend_biomes.py; run it again after adding or updating biome mods.
 
 ## Unreleased (beta/worldbuilding)
-- Kragnoth's mods updated: Blightworks 1.3.0.2, Cog & Cultivar 0.2.28, Hallmarked 1.26.0, Skill Perks 1.8.0, Mob Rules 0.7.2, Rust & Rebar 3.6.2.5, Tarbound 0.68.0, Wasteland Visions 0.24.7, Workbench Wisdom 2.0.7 (as jars until they are on CurseForge).
+- Kragnoth's mods updated: Blightworks 1.3.0.2, Cog & Cultivar 0.2.28, Hallmarked 1.26.1, Skill Perks 1.8.0, Mob Rules 0.7.2, Rust & Rebar 3.6.2.5, Tarbound 0.68.0, Wasteland Visions 0.24.7, Workbench Wisdom 2.0.7 (as jars until they are on CurseForge).
 - Marks of the Maker: the inlay, Seal and Ashen Altar quests now say what to use, on which gear and at what odds; four new quests (two inlays, armour inlays, tempering, sealing). Inlays, Unappraised finds and tempering complete by doing them instead of ticking a box.
 - Bad gear can be fixed: one Smith's Stamp in the Assay Anvil replaces a bad mark (Forsaken, Rusted, Broken...) and a Shoddy grade, at the same price for any gear. Its tooltip says so.
 - JEI now documents all of Hallmarked: press U on the Assay Anvil for marks, grades, affixes, charms, sets and uniques, on a grindstone for salvage, on a Mountebank's Coffer for parcels and prices.
