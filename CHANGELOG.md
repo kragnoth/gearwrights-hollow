@@ -1,7 +1,7 @@
 # Changelog
 
 ## Unreleased (beta/worldbuilding)
-- Kragnoth's mods updated: Blightworks 1.3.0.2, Cog & Cultivar 0.2.28, Hallmarked 1.26.1, Skill Perks 1.9.0, Mob Rules 0.7.2, Rust & Rebar 3.6.2.5, Tarbound 0.68.0, Wasteland Visions 0.24.7, Workbench Wisdom 2.0.7 (as jars until they are on CurseForge).
+- Kragnoth's mods updated: Blightworks 1.3.0.1, Cog & Cultivar 0.2.28, Hallmarked 1.26.1, Skill Perks 1.9.0, Mob Rules 0.7.2, Rust & Rebar 3.6.2.4, Tarbound 0.68.0, Wasteland Visions 0.24.7, Workbench Wisdom 2.0.6 (all from CurseForge; Skill Perks as a jar until 1.9.0 is there).
 - Eight skill trees instead of one: Bulwark, Warpath, Deadeye, Pathfinder, Foreman, Occult, Industry and the Hollow Wheel. Each is drawn as what it is about (a shield, a sword, a bow, a compass...) on its own pixel art, and has its own levels and points, earned by doing what it teaches. Every skill is kept. In an existing world your spent points come back to the matching trees at login, to pick again.
 - Every quest chapter has a pixel art scene, and its quests stand in it: the stove quests on the stove, the Dragonslayer on the dragon. Over 30 quests that only showed their chapter's icon have their own.
 - Three thief skills after Shadow Walk (Pathfinder). Sneak and right-click a mob with an empty hand to steal something it wears or holds: 20%, 60%, then 90%. If you fail, it attacks.
