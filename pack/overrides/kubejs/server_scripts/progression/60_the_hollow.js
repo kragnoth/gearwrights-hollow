@@ -158,7 +158,7 @@ function handleAltar(event) {
 // The reward is the 'Hollowed' capstone node (no connections, cost 0; only this unlocks it)
 function grantCapstone(server, player) {
   for (let node of ['hollowed_1', 'hollow_sight_1', 'lens_sight_1'])
-    server.runCommandSilent(`puffish_skills skills unlock ${player.username} kskills:skill_tree ${node}`)
+    server.runCommandSilent(`puffish_skills skills unlock ${player.username} kskills:wheel ${node}`)
 }
 
 // Everyone starts locked in the Occult Foundry vision (server forceVision). Killing your copy also locks you per player
@@ -175,7 +175,7 @@ function markDefeated(player) {
   if (first && !player.tags.contains(ESCAPED)) {
     for (let piece of ['cowl', 'vestment', 'greaves', 'treads', 'censer'])   // the set's only source
       player.server.runCommandSilent(`execute as ${player.username} run hallmarked sets give hollowed ${piece}`)
-    player.tell(Text.of('Hollowed: a new node has opened at the edge of your skill tree.').darkPurple())
+    player.tell(Text.of('Hollowed: a new skill has opened in the Hollow Wheel, the last of your skill trees.').darkPurple())
     player.tell(Text.of('The Foundry has your shape now. It will not let you look away.').gray().italic())
   }
 }

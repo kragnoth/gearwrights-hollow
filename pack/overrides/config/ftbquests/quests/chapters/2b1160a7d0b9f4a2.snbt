@@ -7,7 +7,16 @@
 		id: "blightworks:grinder_head"
 	}
 	id: "2B1160A7D0B9F4A2"
-	images: [ ]
+	images: [{
+		height: 14.0000d
+		image: "gearwrights:textures/gui/quests/night.png"
+		order: -10
+		position_locked: true
+		rotation: 0.0d
+		width: 25.6667d
+		x: 0.0d
+		y: 0.0d
+	}]
 	order_index: 4
 	quest_links: [ ]
 	quests: [
@@ -37,8 +46,8 @@
 				item: { count: 1, id: "blightworks:witherbile" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 0.0d
+			x: -8.75d
+			y: 2.25d
 		}
 		{
 			dependencies: ["2B1160A7D0B9F501"]
@@ -65,8 +74,8 @@
 				id: "0B1160A7020000AA"
 				type: "advancement"
 			}]
-			x: 2.0d
-			y: 0.0d
+			x: -6.125d
+			y: 2.375d
 		}
 		{
 			dependencies: ["2B1160A7D0B9F502"]
@@ -93,8 +102,8 @@
 				id: "0B1160A7030000AA"
 				type: "advancement"
 			}]
-			x: 4.0d
-			y: -1.75d
+			x: -4.375d
+			y: 0.25d
 		}
 		{
 			dependencies: ["2B1160A7D0B9F503" "32E0A65FD167F57B"]
@@ -120,8 +129,8 @@
 				item: { count: 1, id: "blightworks:lensed_goggles" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: -2.625d
+			x: -3.25d
+			y: -2.25d
 		}
 		{
 			dependencies: ["2B1160A7D0B9F503"]
@@ -153,8 +162,8 @@
 				item: { count: 1, id: "blightworks:blackout_glass" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: -1.75d
+			x: -1.125d
+			y: -0.75d
 		}
 		{
 			dependencies: ["2B1160A7D0B9F505"]
@@ -180,7 +189,7 @@
 				item: { count: 1, id: "blightworks:lapis_light" }
 				type: "item"
 			}]
-			x: 8.0d
+			x: 1.375d
 			y: -2.625d
 		}
 		{
@@ -207,8 +216,8 @@
 				item: { count: 1, id: "blightworks:gloom_lantern" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: -1.75d
+			x: 3.375d
+			y: -0.75d
 		}
 		{
 			dependencies: ["2B1160A7D0B9F502" "3424FB5E01665A34"]
@@ -241,8 +250,8 @@
 				id: "0B1160A7080000AA"
 				type: "advancement"
 			}]
-			x: 4.0d
-			y: 0.0d
+			x: -3.375d
+			y: 2.375d
 		}
 		{
 			dependencies: ["2B1160A7D0B9F508" "00E2BA4FA89B0FA6"]
@@ -274,8 +283,8 @@
 				item: { count: 1, id: "blightworks:grinder_head" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.0d
+			x: -0.25d
+			y: 2.375d
 		}
 		{
 			dependencies: ["2B1160A7D0B9F509"]
@@ -308,8 +317,8 @@
 				id: "0B1160A70A0000AA"
 				type: "advancement"
 			}]
-			x: 8.0d
-			y: 0.0d
+			x: 2.75d
+			y: 2.375d
 		}
 		{
 			dependencies: ["2B1160A7D0B9F50A"]
@@ -335,8 +344,8 @@
 				id: "0B1160A70B0000AA"
 				type: "advancement"
 			}]
-			x: 10.0d
-			y: 0.0d
+			x: 5.375d
+			y: 2.375d
 		}
 		{
 			dependencies: ["2B1160A7D0B9F502"]
@@ -363,8 +372,8 @@
 				id: "0B1160A70C0000AA"
 				type: "advancement"
 			}]
-			x: 4.0d
-			y: 1.75d
+			x: -4.375d
+			y: 3.625d
 		}
 		{
 			dependencies: ["2B1160A7D0B9F50C"]
@@ -391,8 +400,8 @@
 				id: "0B1160A70D0000AA"
 				type: "advancement"
 			}]
-			x: 6.0d
-			y: 1.75d
+			x: -1.625d
+			y: 4.75d
 		}
 		{
 			dependencies: ["2B1160A7D0B9F50C" "244DF6AF8B1FC0A4"]
@@ -419,8 +428,8 @@
 				id: "0B1160A70E0000AA"
 				type: "advancement"
 			}]
-			x: 6.0d
-			y: 2.625d
+			x: 0.875d
+			y: 4.125d
 		}
 		{
 			dependencies: ["2B1160A7D0B9F50B"]
@@ -455,8 +464,8 @@
 				id: "0B1160A70F0000AA"
 				type: "advancement"
 			}]
-			x: 12.0d
-			y: 0.0d
+			x: 7.875d
+			y: 2.0d
 		}
 	]
 }

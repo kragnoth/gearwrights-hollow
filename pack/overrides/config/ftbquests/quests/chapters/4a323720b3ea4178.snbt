@@ -7,7 +7,16 @@
 		id: "farmersdelight:cooking_pot"
 	}
 	id: "4A323720B3EA4178"
-	images: [ ]
+	images: [{
+		height: 12.8333d
+		image: "gearwrights:textures/gui/quests/hearth.png"
+		order: -10
+		position_locked: true
+		rotation: 0.0d
+		width: 23.3333d
+		x: 0.0d
+		y: 0.0d
+	}]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -33,8 +42,8 @@
 				item: { count: 1, id: "farmersdelight:flint_knife" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 0.0d
+			x: -4.0d
+			y: 1.375d
 		}
 		{
 			dependencies: ["14DC927971B4192B"]
@@ -59,8 +68,8 @@
 				item: { count: 1, id: "farmersdelight:cutting_board" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -1.75d
+			x: -6.875d
+			y: 1.75d
 		}
 		{
 			dependencies: ["14DC927971B4192B"]
@@ -85,8 +94,8 @@
 				item: { count: 1, id: "farmersdelight:stove" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 0.0d
+			x: 7.25d
+			y: 2.875d
 		}
 		{
 			dependencies: ["17625355F3CCB5EE"]
@@ -112,8 +121,8 @@
 				item: { count: 1, id: "farmersdelight:skillet" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -3.5d
+			x: 6.0d
+			y: -0.125d
 		}
 		{
 			dependencies: ["173B132B7DB42AE6"]
@@ -136,8 +145,8 @@
 				item: { count: 1, id: "farmersdelight:rich_soil" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -1.75d
+			x: -2.375d
+			y: -0.875d
 		}
 		{
 			dependencies: ["19DE950E16E573C8"]
@@ -163,8 +172,8 @@
 				item: { count: 1, id: "farmersdelight:rice" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: -0.875d
+			x: -0.5d
+			y: -3.25d
 		}
 		{
 			dependencies: ["19DE950E16E573C8"]
@@ -186,8 +195,8 @@
 				item: { count: 1, id: "farmingforblockheads:market" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.875d
+			x: 1.625d
+			y: -1.25d
 		}
 		{
 			dependencies: ["55B592ECD3E28640"]
@@ -213,8 +222,8 @@
 				item: { count: 1, id: "farmingforblockheads:feeding_trough" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: -0.875d
+			x: 4.25d
+			y: -2.125d
 		}
 		{
 			dependencies: ["17625355F3CCB5EE"]
@@ -239,8 +248,8 @@
 				item: { count: 1, id: "minersdelight:copper_pot" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 0.0d
+			x: 4.25d
+			y: 1.5d
 		}
 		{
 			dependencies: ["173B132B7DB42AE6"]
@@ -267,8 +276,8 @@
 				item: { count: 1, id: "rusticdelight:cotton_seeds" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 1.75d
+			x: -8.5d
+			y: -0.25d
 		}
 		{
 			dependencies: [
@@ -296,8 +305,8 @@
 				item: { count: 1, id: "mynethersdelight:nether_bricks_stove" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 3.5d
+			x: 8.625d
+			y: -0.125d
 		}
 		{
 			dependencies: ["14DC927971B4192B"]
@@ -319,8 +328,8 @@
 				item: { count: 1, id: "solcarrot:food_book" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 1.75d
+			x: -5.375d
+			y: -1.875d
 		}
 		{
 			dependencies: [
@@ -334,7 +343,7 @@
 			id: "1D2D1B253C070038"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:bulwark 1"
 					id: "19AE2B1B95938603"
 					permission_level: 2
 					silent: true
@@ -366,8 +375,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 0.875d
+			x: 1.75d
+			y: 1.125d
 		}
 	]
 }

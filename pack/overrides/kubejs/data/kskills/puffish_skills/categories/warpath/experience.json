@@ -1,0 +1,106 @@
+{
+	"level_limit": 40,
+	"experience_per_level": {
+		"type": "expression",
+		"data": {
+			"expression": "20 + level * 7"
+		}
+	},
+	"sources": [
+		{
+			"type": "puffish_skills:kill_entity",
+			"data": {
+				"variables": {
+					"hp": {
+						"operations": [
+							{
+								"type": "get_killed_living_entity"
+							},
+							{
+								"type": "get_max_health"
+							}
+						],
+						"fallback": 0
+					},
+					"xp": {
+						"operations": [
+							{
+								"type": "get_dropped_experience"
+							}
+						],
+						"fallback": 0
+					},
+					"ok": {
+						"operations": [
+							{
+								"type": "get_damage_source"
+							},
+							{
+								"type": "get_type"
+							},
+							{
+								"type": "puffish_skills:test",
+								"data": {
+									"damage_type": "#minecraft:is_projectile"
+								}
+							}
+						],
+						"fallback": 0
+					}
+				},
+				"experience": [
+					{
+						"condition": "ok < 1",
+						"expression": "(xp + min(hp, 200) * 0.15) * 1"
+					}
+				],
+				"anti_farming_per_chunk": {
+					"limit_per_chunk": 15,
+					"reset_after_seconds": 300
+				}
+			}
+		},
+		{
+			"type": "puffish_skills:deal_damage",
+			"data": {
+				"variables": {
+					"dmg": {
+						"operations": [
+							{
+								"type": "get_dealt_damage"
+							}
+						],
+						"fallback": 0
+					},
+					"ok": {
+						"operations": [
+							{
+								"type": "get_damage_source"
+							},
+							{
+								"type": "get_type"
+							},
+							{
+								"type": "puffish_skills:test",
+								"data": {
+									"damage_type": "#minecraft:is_projectile"
+								}
+							}
+						],
+						"fallback": 0
+					}
+				},
+				"experience": [
+					{
+						"condition": "ok < 1",
+						"expression": "min(dmg, 20) * 0.4"
+					}
+				],
+				"anti_farming_per_entity": {
+					"limit_per_entity": 20,
+					"reset_after_seconds": 300
+				}
+			}
+		}
+	]
+}

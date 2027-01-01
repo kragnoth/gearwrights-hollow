@@ -7,7 +7,16 @@
 		id: "sophisticatedstorage:barrel"
 	}
 	id: "2AE42626CE7638A4"
-	images: [ ]
+	images: [{
+		height: 12.8333d
+		image: "gearwrights:textures/gui/quests/crates.png"
+		order: -10
+		position_locked: true
+		rotation: 0.0d
+		width: 23.3333d
+		x: 0.0d
+		y: 0.0d
+	}]
 	order_index: 3
 	quest_links: [ ]
 	quests: [
@@ -36,8 +45,8 @@
 				item: { count: 1, id: "sophisticatedstorage:barrel" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 0.0d
+			x: -8.125d
+			y: 0.375d
 		}
 		{
 			dependencies: ["16FAC7ED36D37B93"]
@@ -62,8 +71,8 @@
 				item: { count: 1, id: "sophisticatedstorage:iron_barrel" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -3.5d
+			x: -4.5d
+			y: -4.25d
 		}
 		{
 			dependencies: ["46BD39B12D79FEFF"]
@@ -96,8 +105,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -1.75d
+			x: 0.375d
+			y: -3.625d
 		}
 		{
 			dependencies: ["16FAC7ED36D37B93"]
@@ -129,8 +138,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -1.75d
+			x: -3.0d
+			y: -0.125d
 		}
 		{
 			dependencies: [
@@ -160,8 +169,8 @@
 				item: { count: 1, id: "toms_storage:adv_wireless_terminal" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 0.0d
+			x: 1.0d
+			y: 0.875d
 		}
 		{
 			dependencies: ["16FAC7ED36D37B93"]
@@ -187,8 +196,8 @@
 				item: { count: 1, id: "moderndynamics:item_pipe" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 0.0d
+			x: -5.75d
+			y: -1.375d
 		}
 		{
 			dependencies: [
@@ -229,8 +238,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 1.75d
+			x: 1.375d
+			y: -1.25d
 		}
 		{
 			dependencies: [
@@ -259,8 +268,8 @@
 				item: { count: 1, id: "tarbound:scrying_font" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 1.75d
+			x: -5.0d
+			y: 3.5d
 		}
 		{
 			dependencies: ["16FAC7ED36D37B93"]
@@ -293,8 +302,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 3.5d
+			x: -1.375d
+			y: 3.375d
 		}
 		{
 			dependencies: [
@@ -307,7 +316,7 @@
 			id: "16C11D1CA0974225"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:foreman 1"
 					id: "1E806EC4E581F24C"
 					permission_level: 2
 					silent: true
@@ -338,8 +347,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.0d
+			x: 5.375d
+			y: -0.75d
 		}
 	]
 }

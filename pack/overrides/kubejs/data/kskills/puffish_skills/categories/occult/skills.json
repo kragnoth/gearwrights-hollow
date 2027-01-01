@@ -1,0 +1,328 @@
+{
+	"o_travel_29": {
+		"x": 0,
+		"y": 42,
+		"definition": "o_travel"
+	},
+	"o_travel_30": {
+		"x": 0,
+		"y": 84,
+		"definition": "o_ring_b"
+	},
+	"o_travel_31": {
+		"x": 0,
+		"y": -132,
+		"definition": "o_ring_c"
+	},
+	"o_travel_32": {
+		"x": 71,
+		"y": -111,
+		"definition": "o_gate"
+	},
+	"o_travel_33": {
+		"x": 119,
+		"y": -54,
+		"definition": "o_ring_c"
+	},
+	"o_travel_34": {
+		"x": 130,
+		"y": 19,
+		"definition": "o_ring_b"
+	},
+	"o_spoke_59": {
+		"x": 0,
+		"y": -42,
+		"definition": "o_spoke"
+	},
+	"o_spoke_60": {
+		"x": 0,
+		"y": -84,
+		"definition": "o_spoke"
+	},
+	"o_root_61": {
+		"x": 0,
+		"y": 0,
+		"definition": "o_root",
+		"root": true
+	},
+	"o_spell_355": {
+		"x": -359,
+		"y": -40,
+		"definition": "o_spell"
+	},
+	"o_spell_356": {
+		"x": -318,
+		"y": -79,
+		"definition": "o_spell"
+	},
+	"o_spell_357": {
+		"x": -273,
+		"y": -114,
+		"definition": "o_spell_m"
+	},
+	"o_spell_358": {
+		"x": -225,
+		"y": -145,
+		"definition": "o_spell"
+	},
+	"o_spell_n_359": {
+		"x": -175,
+		"y": -172,
+		"definition": "o_spell_n"
+	},
+	"o_ccmag_360": {
+		"x": -137,
+		"y": -186,
+		"definition": "o_ccmag"
+	},
+	"o_ccmag_361": {
+		"x": -99,
+		"y": -200,
+		"definition": "o_ccmag"
+	},
+	"o_ccmag_362": {
+		"x": -60,
+		"y": -208,
+		"definition": "o_ccmag"
+	},
+	"o_overload_363": {
+		"x": -20,
+		"y": -215,
+		"definition": "o_overload"
+	},
+	"o_prof_364": {
+		"x": -194,
+		"y": -205,
+		"definition": "o_prof"
+	},
+	"o_prof_365": {
+		"x": -212,
+		"y": -239,
+		"definition": "o_prof_m"
+	},
+	"o_prof_366": {
+		"x": -226,
+		"y": -275,
+		"definition": "o_prof"
+	},
+	"o_adept_367": {
+		"x": -240,
+		"y": -310,
+		"definition": "o_adept"
+	},
+	"o_ward_368": {
+		"x": -360,
+		"y": 39,
+		"definition": "o_ward"
+	},
+	"o_ward_369": {
+		"x": -321,
+		"y": 77,
+		"definition": "o_ward"
+	},
+	"o_ward_370": {
+		"x": -276,
+		"y": 111,
+		"definition": "o_ward"
+	},
+	"o_ward_n_371": {
+		"x": -231,
+		"y": 143,
+		"definition": "o_ward_n"
+	},
+	"o_ward2_372": {
+		"x": -182,
+		"y": 168,
+		"definition": "o_ward2"
+	},
+	"o_ward2_373": {
+		"x": -129,
+		"y": 185,
+		"definition": "o_ward2_m"
+	},
+	"o_ward2_374": {
+		"x": -75,
+		"y": 200,
+		"definition": "o_ward2"
+	},
+	"o_ward_k_375": {
+		"x": -22,
+		"y": 215,
+		"definition": "o_ward_k"
+	},
+	"o_cd_376": {
+		"x": 360,
+		"y": 39,
+		"definition": "o_cd"
+	},
+	"o_cd_377": {
+		"x": 321,
+		"y": 77,
+		"definition": "o_cd"
+	},
+	"o_cd_378": {
+		"x": 276,
+		"y": 111,
+		"definition": "o_cd"
+	},
+	"o_cd_n_379": {
+		"x": 231,
+		"y": 143,
+		"definition": "o_cd_n"
+	},
+	"o_cd2_380": {
+		"x": 182,
+		"y": 168,
+		"definition": "o_cd2"
+	},
+	"o_cd2_381": {
+		"x": 129,
+		"y": 185,
+		"definition": "o_cd2_m"
+	},
+	"o_cd2_382": {
+		"x": 75,
+		"y": 200,
+		"definition": "o_cd2"
+	},
+	"o_cd_k_383": {
+		"x": 22,
+		"y": 215,
+		"definition": "o_cd_k"
+	},
+	"o_blood_384": {
+		"x": 349,
+		"y": -50,
+		"definition": "o_blood"
+	},
+	"o_blood_385": {
+		"x": 295,
+		"y": -97,
+		"definition": "o_blood"
+	},
+	"o_blood_386": {
+		"x": 238,
+		"y": -139,
+		"definition": "o_blood"
+	},
+	"o_blood_n_387": {
+		"x": 175,
+		"y": -172,
+		"definition": "o_blood_n"
+	},
+	"o_self_388": {
+		"x": 137,
+		"y": -186,
+		"definition": "o_self"
+	},
+	"o_self_389": {
+		"x": 99,
+		"y": -200,
+		"definition": "o_self_m"
+	},
+	"o_self_390": {
+		"x": 60,
+		"y": -208,
+		"definition": "o_self"
+	},
+	"o_martyr_391": {
+		"x": 20,
+		"y": -215,
+		"definition": "o_martyr"
+	},
+	"o_sigil_392": {
+		"x": 194,
+		"y": -205,
+		"definition": "o_sigil"
+	},
+	"o_sigil_393": {
+		"x": 212,
+		"y": -239,
+		"definition": "o_sigil"
+	},
+	"o_sigil_394": {
+		"x": 226,
+		"y": -275,
+		"definition": "o_sigil"
+	},
+	"o_sigil_k_395": {
+		"x": 240,
+		"y": -310,
+		"definition": "o_sigil_k"
+	},
+	"xo_h29_a_o_spell_572": {
+		"x": -400,
+		"y": 0,
+		"definition": "xo_h29_a_o_spell"
+	},
+	"xo_o_spell_o_ward_573": {
+		"x": 197,
+		"y": 14,
+		"definition": "xo_o_spell_o_ward"
+	},
+	"xo_o_ward_o_cd_574": {
+		"x": 265,
+		"y": 9,
+		"definition": "xo_o_ward_o_cd"
+	},
+	"xo_o_cd_o_blood_575": {
+		"x": 332,
+		"y": 5,
+		"definition": "xo_o_cd_o_blood"
+	},
+	"xo_o_blood_h34_a_576": {
+		"x": 400,
+		"y": 0,
+		"definition": "xo_o_blood_h34_a"
+	},
+	"o_ring_c_629": {
+		"x": 99,
+		"y": 86,
+		"definition": "o_ring_c"
+	},
+	"o_ring_d_630": {
+		"x": 37,
+		"y": 126,
+		"definition": "o_ring_d"
+	},
+	"arc_fo_b_634": {
+		"x": -265,
+		"y": 9,
+		"definition": "arc_fo_b"
+	},
+	"o_ring_b_635": {
+		"x": -37,
+		"y": 126,
+		"definition": "o_ring_b"
+	},
+	"o_ring_e_636": {
+		"x": -99,
+		"y": 86,
+		"definition": "o_ring_e"
+	},
+	"o_ring_d_637": {
+		"x": -130,
+		"y": 19,
+		"definition": "o_ring_d"
+	},
+	"o_ring_c_638": {
+		"x": -119,
+		"y": -54,
+		"definition": "o_ring_c"
+	},
+	"o_ring_e_641": {
+		"x": -71,
+		"y": -111,
+		"definition": "o_ring_e"
+	},
+	"o_ring_b_642": {
+		"x": -197,
+		"y": 14,
+		"definition": "o_ring_b"
+	},
+	"arc_oi_a_643": {
+		"x": -332,
+		"y": 5,
+		"definition": "arc_oi_a"
+	}
+}

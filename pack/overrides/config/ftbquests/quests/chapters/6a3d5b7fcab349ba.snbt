@@ -7,14 +7,23 @@
 		id: "minecraft:blaze_rod"
 	}
 	id: "6A3D5B7FCAB349BA"
-	images: [ ]
+	images: [{
+		height: 14.0000d
+		image: "gearwrights:textures/gui/quests/depths.png"
+		order: -10
+		position_locked: true
+		rotation: 0.0d
+		width: 25.6667d
+		x: 0.0d
+		y: 0.0d
+	}]
 	order_index: 5
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["2341219980923606"]
 			icon: {
-				id: "minecraft:blaze_rod"
+				id: "minecraft:obsidian"
 			}
 			id: "070E24F3E92D4B6F"
 			rewards: [
@@ -36,13 +45,13 @@
 				id: "523E0994C42D7D77"
 				type: "dimension"
 			}]
-			x: 0.0d
-			y: 0.0d
+			x: -9.25d
+			y: -0.625d
 		}
 		{
 			dependencies: ["070E24F3E92D4B6F"]
 			icon: {
-				id: "minecraft:blaze_rod"
+				id: "minecraft:magma_block"
 			}
 			id: "35B1CCDBAD614213"
 			rewards: [
@@ -62,13 +71,13 @@
 				structure: "#dying_world:nether_foundries"
 				type: "structure"
 			}]
-			x: 2.0d
-			y: -1.75d
+			x: -6.25d
+			y: -2.25d
 		}
 		{
 			dependencies: ["070E24F3E92D4B6F"]
 			icon: {
-				id: "minecraft:blaze_rod"
+				id: "minecraft:gilded_blackstone"
 			}
 			id: "1425B0501B3F27A2"
 			rewards: [{
@@ -85,8 +94,8 @@
 				structure: "#dying_world:scavenger_strongholds"
 				type: "structure"
 			}]
-			x: 2.0d
-			y: 0.0d
+			x: -6.125d
+			y: -0.125d
 		}
 		{
 			dependencies: ["35B1CCDBAD614213"]
@@ -96,7 +105,7 @@
 			id: "60D4C0E4C7720E32"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:deadeye 1"
 					id: "193FE7A3FEB093FE"
 					permission_level: 2
 					silent: true
@@ -118,8 +127,8 @@
 				type: "kill"
 				value: 8L
 			}]
-			x: 4.0d
-			y: -1.75d
+			x: -3.375d
+			y: -3.375d
 		}
 		{
 			dependencies: ["070E24F3E92D4B6F"]
@@ -145,8 +154,8 @@
 				item: { count: 1, id: "minecraft:ancient_debris" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 1.75d
+			x: -7.25d
+			y: 3.0d
 		}
 		{
 			dependencies: ["5207C9DA4C228358"]
@@ -164,8 +173,8 @@
 				item: { count: 1, id: "minecraft:netherite_ingot" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 0.0d
+			x: -4.25d
+			y: 3.25d
 		}
 		{
 			dependencies: ["35B1CCDBAD614213"]
@@ -191,18 +200,18 @@
 				item: { count: 1, id: "minecraft:wither_skeleton_skull" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 1.75d
+			x: -3.25d
+			y: -0.75d
 		}
 		{
 			dependencies: ["3D4A1BEBF9C314F1"]
 			icon: {
-				id: "minecraft:blaze_rod"
+				id: "minecraft:nether_star"
 			}
 			id: "4965BC2D6846DA0F"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:bulwark 1"
 					id: "1BF1E4A539AD48F2"
 					permission_level: 2
 					silent: true
@@ -222,8 +231,8 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 6.0d
-			y: -0.875d
+			x: -0.375d
+			y: -0.625d
 		}
 		{
 			dependencies: ["60D4C0E4C7720E32"]
@@ -249,13 +258,13 @@
 				item: { count: 1, id: "minecraft:ender_eye" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.875d
+			x: -0.375d
+			y: -3.375d
 		}
 		{
 			dependencies: ["10A4CC779CC59E78"]
 			icon: {
-				id: "minecraft:blaze_rod"
+				id: "minecraft:end_portal_frame"
 			}
 			id: "17C8F9BB8620D884"
 			rewards: [
@@ -275,13 +284,13 @@
 				structure: "minecraft:stronghold"
 				type: "structure"
 			}]
-			x: 8.0d
-			y: 0.0d
+			x: 2.5d
+			y: -0.625d
 		}
 		{
 			dependencies: ["17C8F9BB8620D884"]
 			icon: {
-				id: "minecraft:blaze_rod"
+				id: "minecraft:end_stone"
 			}
 			id: "244DF6AF8B1FC0A4"
 			rewards: [
@@ -301,18 +310,18 @@
 				id: "1098834DC50B4891"
 				type: "dimension"
 			}]
-			x: 10.0d
-			y: 0.0d
+			x: 6.625d
+			y: 2.375d
 		}
 		{
 			dependencies: ["244DF6AF8B1FC0A4"]
 			icon: {
-				id: "minecraft:blaze_rod"
+				id: "minecraft:dragon_head"
 			}
 			id: "4A437BA327C9FF46"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 2"
+					command: "/puffish_skills points add {p} kskills:deadeye 2"
 					id: "1A512CA12CCE0C80"
 					permission_level: 2
 					silent: true
@@ -339,8 +348,8 @@
 				type: "kill"
 				value: 1L
 			}]
-			x: 12.0d
-			y: 0.0d
+			x: 4.875d
+			y: -3.875d
 		}
 	]
 }

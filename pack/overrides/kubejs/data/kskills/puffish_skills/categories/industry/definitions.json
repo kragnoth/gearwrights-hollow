@@ -1,0 +1,3059 @@
+{
+	"i_root": {
+		"title": {
+			"text": "Homesteader",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+3% Block Break Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+1 Max Health",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crafting_table"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.25,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.03,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Somebody has to build the place.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Origin • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_till": {
+		"title": {
+			"text": "Tilled Earth",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.05 Fortune",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wooden_hoe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Industry • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_agri1": {
+		"title": {
+			"text": "Green Thumb",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Crops within 5 blocks grow ~2x faster\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+0.25 Luck",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wheat_seeds"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "crop_growth",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Things grow when you're around.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks"
+		]
+	},
+	"i_soil": {
+		"title": {
+			"text": "Fertile Soil",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.1 Fortune (levels)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bone_meal"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Industry • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"puffish_attributes"
+		]
+	},
+	"i_agri2": {
+		"title": {
+			"text": "Green Thumb II",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Crops within 7 blocks grow ~2.7x faster\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "✦ Auto-Replant: harvested crops replant themselves",
+				"color": "light_purple"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wheat"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "crop_growth",
+					"level": 2
+				}
+			},
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "auto_replant",
+					"level": 1
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "The whole field, not just the row you're standing in.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks"
+		]
+	},
+	"i_agri3": {
+		"title": {
+			"text": "Harvest Moon",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Crops within 9 blocks grow ~4.4x faster\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+0.5 Fortune (levels)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "crop_growth",
+					"level": 3
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Fields ripen while you watch.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks, puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks",
+			"puffish_attributes"
+		]
+	},
+	"i_herd": {
+		"title": {
+			"text": "Herdsman",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Eating Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lead"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Industry • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"puffish_attributes"
+		]
+	},
+	"i_rancher": {
+		"title": {
+			"text": "Rancher",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Baby animals within 8 blocks grow ~3x faster\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+10% Natural Regeneration",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:egg"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "rancher",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Calves, chicks and lambs grow up fast around you.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks, puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks",
+			"puffish_attributes"
+		]
+	},
+	"i_tinker": {
+		"title": {
+			"text": "Tinkerer",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.25 Mining Efficiency",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_nugget"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Industry • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_mech1": {
+		"title": {
+			"text": "Overclock",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Machines within 6 blocks run 2x speed",
+				"color": "light_purple"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:redstone"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "overclock",
+					"level": 1
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Your machines work harder when you're watching.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks"
+		]
+	},
+	"i_calib": {
+		"title": {
+			"text": "Calibration",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.5 Mining Efficiency",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:comparator"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Industry • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_mech2": {
+		"title": {
+			"text": "Overclock II",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Machines within 8 blocks run 3x speed",
+				"color": "light_purple"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:repeater"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "overclock",
+					"level": 2
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Every gear, every piston, a little faster.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks"
+		]
+	},
+	"i_mech3": {
+		"title": {
+			"text": "Overclocked Foundry",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Machines within 12 blocks run 5x speed",
+				"color": "light_purple"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:blast_furnace"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "overclock",
+					"level": 3
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "The whole workshop hums at your pace. Create machines are never affected.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks"
+		]
+	},
+	"i_wrench": {
+		"title": {
+			"text": "Field Repairs",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "-5% Anvil Repair Cost",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:anvil"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:repair_cost",
+					"value": -0.05,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Industry • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"puffish_attributes"
+		]
+	},
+	"i_mastermech": {
+		"title": {
+			"text": "Master Mechanic",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Stoker: furnaces near you burn fuel 50% longer\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "-30% Anvil Repair Cost\n",
+				"color": "green"
+			},
+			{
+				"text": "+2 Mining Efficiency",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:smithing_table"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "stoker",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:repair_cost",
+					"value": -0.3,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 2,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Anvils barely charge you anymore.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks, puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks",
+			"puffish_attributes"
+		]
+	},
+	"i_scaffold": {
+		"title": {
+			"text": "Scaffolder",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1 Safe Fall Distance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:scaffolding"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Industry • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_builder": {
+		"title": {
+			"text": "Master Builder",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Block Break Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+2 Safe Fall Distance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bricks"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.05,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 2,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Up the scaffolding and back down without a scratch.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_demo": {
+		"title": {
+			"text": "Demolition",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Pickaxe Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Axe Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Shovel Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_shovel"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:pickaxe_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Industry • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"puffish_attributes"
+		]
+	},
+	"i_demo_k": {
+		"title": {
+			"text": "Demolition Expert",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Careful Hands: tools wear 40% slower\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+20% Pickaxe Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+20% Axe Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+20% Shovel Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tnt"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "careful_hands",
+					"level": 1
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:pickaxe_speed",
+					"value": 0.2,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:axe_speed",
+					"value": 0.2,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:shovel_speed",
+					"value": 0.2,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Tear down a house in the time it took to build one wall.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks, puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks",
+			"puffish_attributes"
+		]
+	},
+	"i_roof": {
+		"title": {
+			"text": "Roofer",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Fall Damage Reduction",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:oak_stairs"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fall_reduction",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Industry • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"puffish_attributes"
+		]
+	},
+	"i_roof_k": {
+		"title": {
+			"text": "Rooftop Walker",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+40% Fall Damage Reduction\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.5 Step Height\n",
+				"color": "green"
+			},
+			{
+				"text": "+3 Safe Fall Distance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lightning_rod"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fall_reduction",
+					"value": 0.4,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.step_height",
+					"value": 0.5,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 3,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Falls off roofs are a thing of the past.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"puffish_attributes"
+		]
+	},
+	"i_haul": {
+		"title": {
+			"text": "Pack Rat",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% XP from Orbs",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bundle"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:experience",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Industry • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"puffish_attributes"
+		]
+	},
+	"i_magnet1": {
+		"title": {
+			"text": "Item Magnet",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Pulls items and XP within 5 blocks (toggle: Item Magnet key)",
+				"color": "light_purple"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_ingot"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "magnet",
+					"level": 1
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Drops find their way to you.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks"
+		]
+	},
+	"i_pack": {
+		"title": {
+			"text": "Salvager's Eye",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.2 Luck\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.05 Fortune (levels)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:spyglass"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Industry • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"puffish_attributes"
+		]
+	},
+	"i_magnet2": {
+		"title": {
+			"text": "Lodestone Pull",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Pulls items and XP within 10 blocks\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+10% XP from Orbs",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "magnet",
+					"level": 2
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:experience",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Everything you drop, and everything you break, comes home.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks, puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks",
+			"puffish_attributes"
+		]
+	},
+	"i_cook": {
+		"title": {
+			"text": "Home Cooking",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Eating Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bread"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Industry • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"puffish_attributes"
+		]
+	},
+	"i_hearth": {
+		"title": {
+			"text": "Hearth",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Regeneration I within 24 blocks of your bed/respawn point",
+				"color": "light_purple"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:campfire"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "hearth",
+					"level": 1
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "There's no place like home.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Notable • Cost 2\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks"
+		]
+	},
+	"i_rest": {
+		"title": {
+			"text": "Well Rested",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+10% Natural Regeneration",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:white_bed"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Industry • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"puffish_attributes"
+		]
+	},
+	"i_homestead": {
+		"title": {
+			"text": "Homestead",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Also Haste I near home\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+1 Stamina (slower hunger)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lantern"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "hearth",
+					"level": 2
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "You work faster in your own workshop.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: kskills_perks, puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks",
+			"puffish_attributes"
+		]
+	},
+	"i_shift": {
+		"title": {
+			"text": "Night Shift",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.5 Stamina (slower hunger)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:clock"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Industry • Minor • Cost 1\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"puffish_attributes"
+		]
+	},
+	"i_workaholic": {
+		"title": {
+			"text": "Workaholic",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+2 Stamina (slower hunger)\n",
+				"color": "green"
+			},
+			{
+				"text": "+15% XP from Orbs",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:experience_bottle"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:experience",
+					"value": 0.15,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Hunger is for people who take breaks.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Keystone • Cost 4\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Requires: puffish_attributes",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"puffish_attributes"
+		]
+	},
+	"i_travel": {
+		"title": {
+			"text": "Handiwork",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4% Block Break Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crafting_table"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.04,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Industry • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_spoke": {
+		"title": {
+			"text": "Handiwork Road",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+6% Block Break Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crafting_table"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.06,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Industry • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_herd_m": {
+		"title": {
+			"text": "Cattle Whisperer",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+20% Eating Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+10% Natural Regeneration",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:wheat"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.2,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.1,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "They follow. They always follow.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_wrench_m": {
+		"title": {
+			"text": "Journeyman's Tools",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "-10% Anvil Repair Cost\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.25 Mining Efficiency",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:grindstone"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:repair_cost",
+					"value": -0.1,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A good spanner outlasts its owner.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_roof_m": {
+		"title": {
+			"text": "Sure Grip",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+20% Fall Damage Reduction\n",
+				"color": "green"
+			},
+			{
+				"text": "+1 Safe Fall Distance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ladder"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fall_reduction",
+					"value": 0.2,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Three points of contact, always.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_pack_m": {
+		"title": {
+			"text": "Careful Salvage",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.4 Luck\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.1 Fortune (levels)\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% XP from Orbs",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:barrel"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:experience",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Nothing goes to waste.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_rest_m": {
+		"title": {
+			"text": "Deep Sleep",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+20% Natural Regeneration\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.25 Stamina (slower hunger)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:red_bed"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.2,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Eight hours and a clear conscience.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_ring_b": {
+		"title": {
+			"text": "Odd Jobs",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+3% XP from Orbs",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:bundle"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:experience",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Always something that needs doing.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_ring_c": {
+		"title": {
+			"text": "Quick Rest",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Natural Regeneration",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cauldron"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A bowl of something hot.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_gate": {
+		"title": {
+			"text": "Industry Gate",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+8% Block Break Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+3% XP from Orbs",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:furnace"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.08,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:experience",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Lights on, fires lit.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_ring_d": {
+		"title": {
+			"text": "Careful Hands",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.25 Mining Efficiency",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_nugget"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Measure twice.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_ring_e": {
+		"title": {
+			"text": "Hearty Appetite",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Eating Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:cooked_beef"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Fuel for the furnace.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_h35_a_i_till": {
+		"title": {
+			"text": "Workbench Whispers × Tilled Earth",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.75% XP from Orbs\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.0625 Magic Damage (Lodestone)\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.03 Fortune",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:experience",
+					"value": 0.0075,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 0.0625,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.03,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_i_till_i_tinker": {
+		"title": {
+			"text": "Tilled Earth × Tinkerer",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.03 Fortune\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.125 Mining Efficiency",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.03,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 0.125,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_i_tinker_i_scaffold": {
+		"title": {
+			"text": "Tinkerer × Scaffolder",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.125 Mining Efficiency\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.5 Safe Fall Distance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 0.125,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_i_scaffold_i_haul": {
+		"title": {
+			"text": "Scaffolder × Pack Rat",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.5 Safe Fall Distance\n",
+				"color": "green"
+			},
+			{
+				"text": "+2.5% XP from Orbs",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 0.5,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:experience",
+					"value": 0.025,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_i_haul_i_cook": {
+		"title": {
+			"text": "Pack Rat × Home Cooking",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2.5% XP from Orbs\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Eating Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:experience",
+					"value": 0.025,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_i_cook_b_vigor": {
+		"title": {
+			"text": "Home Cooking × Vigor",
+			"color": "white",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+5% Eating Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+1 Max Health",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.05,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 1.0,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry × Bulwark • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"arc_oi_b": {
+		"title": {
+			"text": "Artificer's Trance",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+8% Block Break Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.25 Magic Damage (Lodestone)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:brewing_stand"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.08,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Hands move; mind drifts.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult × Industry • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"arc_ib_a": {
+		"title": {
+			"text": "Forge Tempered",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+8% Block Break Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.5 Armor",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:anvil"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.08,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 0.5,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Beaten into shape.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry × Bulwark • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	}
+}

@@ -1,0 +1,53 @@
+{
+	"title": {
+		"text": "Deadeye",
+		"color": "#7fd16b",
+		"bold": true
+	},
+	"description": {
+		"text": "Bows, crossbows and keeping out of sight. Levels when your shots land.",
+		"color": "gray"
+	},
+	"icon": {
+		"type": "item",
+		"data": {
+			"item": "minecraft:bow"
+		}
+	},
+	"background": {
+		"texture": "gearwrights:textures/gui/skills/deadeye.png",
+		"width": 1546,
+		"height": 644,
+		"position": "fill_height"
+	},
+	"colors": {
+		"connections": {
+			"locked": {
+				"fill": "#4a4a4a",
+				"stroke": "#000000"
+			},
+			"available": {
+				"fill": "#a8a8a8",
+				"stroke": "#000000"
+			},
+			"affordable": {
+				"fill": "#ffffff",
+				"stroke": "#000000"
+			},
+			"unlocked": {
+				"fill": "#7fd16b",
+				"stroke": "#000000"
+			},
+			"excluded": {
+				"fill": "#6b1010",
+				"stroke": "#000000"
+			}
+		},
+		"points": {
+			"fill": "#7fd16b",
+			"stroke": "#000000"
+		}
+	},
+	"unlocked_by_default": true,
+	"starting_points": 1
+}

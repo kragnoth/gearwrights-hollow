@@ -7,14 +7,23 @@
 		id: "minecraft:nether_star"
 	}
 	id: "047B3BEDA87CB20D"
-	images: [ ]
+	images: [{
+		height: 12.8333d
+		image: "gearwrights:textures/gui/quests/master.png"
+		order: -10
+		position_locked: true
+		rotation: 0.0d
+		width: 21.0000d
+		x: 0.0d
+		y: 0.0d
+	}]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
 			dependencies: ["643F841BEB11A18B"]
 			icon: {
-				id: "minecraft:nether_star"
+				id: "minecraft:lantern"
 			}
 			id: "19B194ACE385364D"
 			rewards: [
@@ -36,7 +45,7 @@
 				type: "checkmark"
 			}]
 			x: 0.0d
-			y: 0.0d
+			y: 3.125d
 		}
 		{
 			dependencies: ["19B194ACE385364D"]
@@ -62,8 +71,8 @@
 				item: { count: 1, id: "create:precision_mechanism" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -3.5d
+			x: -6.5d
+			y: -0.75d
 		}
 		{
 			dependencies: [
@@ -92,8 +101,8 @@
 				item: { count: 1, id: "immersiveengineering:component_electronic" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -1.75d
+			x: -3.25d
+			y: 0.25d
 		}
 		{
 			dependencies: [
@@ -121,8 +130,8 @@
 				item: { count: 1, id: "neovitae:deus_scribe_tool" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 0.0d
+			x: 3.25d
+			y: 0.25d
 		}
 		{
 			dependencies: [
@@ -150,8 +159,8 @@
 				item: { count: 1, id: "hallmarked:gearwrights_seal" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 1.75d
+			x: 0.0d
+			y: 0.625d
 		}
 		{
 			dependencies: [
@@ -180,8 +189,8 @@
 				item: { count: 1, id: "enderio_evolution:stellar_alloy_ingot" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 3.5d
+			x: 6.5d
+			y: -0.75d
 		}
 		{
 			dependencies: [
@@ -198,7 +207,7 @@
 			id: "173CBECFD212577A"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 3"
+					command: "/puffish_skills points add {p} kskills:wheel 3"
 					id: "1431FBE931CD62E7"
 					permission_level: 2
 					silent: true
@@ -230,8 +239,8 @@
 				id: "3B3B65D8009D65F9"
 				type: "checkmark"
 			}]
-			x: 4.0d
-			y: 0.0d
+			x: 0.0d
+			y: -2.25d
 		}
 	]
 }

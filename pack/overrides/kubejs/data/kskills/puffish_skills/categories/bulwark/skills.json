@@ -1,0 +1,478 @@
+{
+	"b_travel_2": {
+		"x": 0,
+		"y": 37,
+		"definition": "b_gate"
+	},
+	"b_travel_3": {
+		"x": -44,
+		"y": 19,
+		"definition": "b_ring_c"
+	},
+	"b_travel_4": {
+		"x": -62,
+		"y": -25,
+		"definition": "b_ring_b"
+	},
+	"b_travel_41": {
+		"x": -44,
+		"y": -69,
+		"definition": "b_travel"
+	},
+	"b_travel_42": {
+		"x": 0,
+		"y": -122,
+		"definition": "b_ring_b"
+	},
+	"b_travel_43": {
+		"x": 0,
+		"y": -156,
+		"definition": "b_ring_c"
+	},
+	"b_spoke_44": {
+		"x": 62,
+		"y": -25,
+		"definition": "b_spoke"
+	},
+	"b_spoke_45": {
+		"x": 44,
+		"y": 19,
+		"definition": "b_spoke"
+	},
+	"b_root_46": {
+		"x": 0,
+		"y": -25,
+		"definition": "b_root",
+		"root": true
+	},
+	"b_vigor_65": {
+		"x": -45,
+		"y": -295,
+		"definition": "b_vigor"
+	},
+	"b_vigor_66": {
+		"x": -90,
+		"y": -295,
+		"definition": "b_vigor"
+	},
+	"b_vigor_67": {
+		"x": -135,
+		"y": -295,
+		"definition": "b_vigor_m"
+	},
+	"b_vigor_68": {
+		"x": -180,
+		"y": -295,
+		"definition": "b_vigor"
+	},
+	"b_iron_const_69": {
+		"x": -225,
+		"y": -295,
+		"definition": "b_iron_const"
+	},
+	"b_bulk_70": {
+		"x": -226,
+		"y": -238,
+		"definition": "b_bulk"
+	},
+	"b_bulk_71": {
+		"x": -226,
+		"y": -180,
+		"definition": "b_bulk_m"
+	},
+	"b_bulk_72": {
+		"x": -227,
+		"y": -123,
+		"definition": "b_bulk"
+	},
+	"b_juggernaut_73": {
+		"x": -228,
+		"y": -66,
+		"definition": "b_juggernaut"
+	},
+	"b_mend_74": {
+		"x": -188,
+		"y": -251,
+		"definition": "b_mend"
+	},
+	"b_mend_75": {
+		"x": -152,
+		"y": -206,
+		"definition": "b_mend"
+	},
+	"b_mend_76": {
+		"x": -115,
+		"y": -162,
+		"definition": "b_mend"
+	},
+	"b_second_wind_77": {
+		"x": -78,
+		"y": -118,
+		"definition": "b_second_wind"
+	},
+	"b_plate_78": {
+		"x": 45,
+		"y": -295,
+		"definition": "b_plate"
+	},
+	"b_plate_79": {
+		"x": 90,
+		"y": -295,
+		"definition": "b_plate"
+	},
+	"b_plate_80": {
+		"x": 135,
+		"y": -295,
+		"definition": "b_plate_m"
+	},
+	"b_plate_81": {
+		"x": 180,
+		"y": -295,
+		"definition": "b_plate"
+	},
+	"b_plates_n_82": {
+		"x": 225,
+		"y": -295,
+		"definition": "b_plates_n"
+	},
+	"b_tough_83": {
+		"x": 226,
+		"y": -238,
+		"definition": "b_tough"
+	},
+	"b_tough_84": {
+		"x": 226,
+		"y": -180,
+		"definition": "b_tough"
+	},
+	"b_tough_85": {
+		"x": 227,
+		"y": -123,
+		"definition": "b_tough"
+	},
+	"b_ironclad_86": {
+		"x": 228,
+		"y": -66,
+		"definition": "b_ironclad"
+	},
+	"b_qe_res_87": {
+		"x": 188,
+		"y": -251,
+		"definition": "b_qe_res"
+	},
+	"b_qe_res_88": {
+		"x": 152,
+		"y": -206,
+		"definition": "b_qe_res_m"
+	},
+	"b_qe_res_89": {
+		"x": 115,
+		"y": -162,
+		"definition": "b_qe_res"
+	},
+	"b_qe_key_90": {
+		"x": 78,
+		"y": -118,
+		"definition": "b_qe_key"
+	},
+	"b_dodge_91": {
+		"x": -221,
+		"y": 20,
+		"definition": "b_dodge"
+	},
+	"b_dodge_92": {
+		"x": -210,
+		"y": 63,
+		"definition": "b_dodge"
+	},
+	"b_dodge_93": {
+		"x": -195,
+		"y": 105,
+		"definition": "b_dodge_m"
+	},
+	"b_dodge_94": {
+		"x": -174,
+		"y": 145,
+		"definition": "b_dodge"
+	},
+	"b_dodge_n_95": {
+		"x": -150,
+		"y": 183,
+		"definition": "b_dodge_n"
+	},
+	"b_ghost_96": {
+		"x": -122,
+		"y": 210,
+		"definition": "b_ghost"
+	},
+	"b_ghost_97": {
+		"x": -93,
+		"y": 237,
+		"definition": "b_ghost_m"
+	},
+	"b_ghost_98": {
+		"x": -63,
+		"y": 262,
+		"definition": "b_ghost"
+	},
+	"b_revenant_99": {
+		"x": -30,
+		"y": 283,
+		"definition": "b_revenant"
+	},
+	"b_stealth_100": {
+		"x": -128,
+		"y": 153,
+		"definition": "b_stealth"
+	},
+	"b_stealth_101": {
+		"x": -106,
+		"y": 122,
+		"definition": "b_stealth"
+	},
+	"b_stealth_102": {
+		"x": -84,
+		"y": 92,
+		"definition": "b_stealth"
+	},
+	"b_unseen_103": {
+		"x": -62,
+		"y": 62,
+		"definition": "b_unseen"
+	},
+	"b_fire_104": {
+		"x": 0,
+		"y": -330,
+		"definition": "b_fire"
+	},
+	"b_fire_105": {
+		"x": 0,
+		"y": -365,
+		"definition": "b_fire"
+	},
+	"b_fire_106": {
+		"x": 0,
+		"y": -400,
+		"definition": "b_fire"
+	},
+	"b_fire_n_107": {
+		"x": 0,
+		"y": -435,
+		"definition": "b_fire_n"
+	},
+	"b_magprot_108": {
+		"x": -41,
+		"y": -421,
+		"definition": "b_magprot"
+	},
+	"b_magprot_109": {
+		"x": -66,
+		"y": -386,
+		"definition": "b_magprot"
+	},
+	"b_magprot_110": {
+		"x": -97,
+		"y": -361,
+		"definition": "b_magprot"
+	},
+	"b_warded_111": {
+		"x": -140,
+		"y": -352,
+		"definition": "b_warded"
+	},
+	"b_blast_112": {
+		"x": 41,
+		"y": -421,
+		"definition": "b_blast"
+	},
+	"b_blast_113": {
+		"x": 66,
+		"y": -386,
+		"definition": "b_blast_m"
+	},
+	"b_blast_114": {
+		"x": 97,
+		"y": -361,
+		"definition": "b_blast"
+	},
+	"b_blastproof_115": {
+		"x": 140,
+		"y": -352,
+		"definition": "b_blastproof"
+	},
+	"b_root_n_116": {
+		"x": 219,
+		"y": 31,
+		"definition": "b_root_n"
+	},
+	"b_root_n_117": {
+		"x": 203,
+		"y": 84,
+		"definition": "b_root_n"
+	},
+	"b_root_n_118": {
+		"x": 180,
+		"y": 135,
+		"definition": "b_root_n"
+	},
+	"b_rooted_n_119": {
+		"x": 150,
+		"y": 183,
+		"definition": "b_rooted_n"
+	},
+	"b_spite_120": {
+		"x": 122,
+		"y": 210,
+		"definition": "b_spite"
+	},
+	"b_spite_121": {
+		"x": 93,
+		"y": 237,
+		"definition": "b_spite_m"
+	},
+	"b_spite_122": {
+		"x": 63,
+		"y": 262,
+		"definition": "b_spite"
+	},
+	"b_spite_k_123": {
+		"x": 30,
+		"y": 283,
+		"definition": "b_spite_k"
+	},
+	"b_bshield_124": {
+		"x": 128,
+		"y": 153,
+		"definition": "b_bshield"
+	},
+	"b_bshield_125": {
+		"x": 106,
+		"y": 122,
+		"definition": "b_bshield"
+	},
+	"b_bshield_126": {
+		"x": 84,
+		"y": 92,
+		"definition": "b_bshield"
+	},
+	"b_bshield_k_127": {
+		"x": 62,
+		"y": 62,
+		"definition": "b_bshield_k"
+	},
+	"b_air_128": {
+		"x": 0,
+		"y": 75,
+		"definition": "b_air"
+	},
+	"b_air_129": {
+		"x": 0,
+		"y": 112,
+		"definition": "b_air"
+	},
+	"b_air_130": {
+		"x": 0,
+		"y": 150,
+		"definition": "b_air"
+	},
+	"b_air_n_131": {
+		"x": 0,
+		"y": 187,
+		"definition": "b_air_n"
+	},
+	"b_air_132": {
+		"x": 0,
+		"y": 225,
+		"definition": "b_air"
+	},
+	"b_air_133": {
+		"x": 0,
+		"y": 262,
+		"definition": "b_air"
+	},
+	"b_gasmask_134": {
+		"x": 0,
+		"y": 300,
+		"definition": "b_gasmask"
+	},
+	"xo_b_fire_b_root_n_545": {
+		"x": 0,
+		"y": -87,
+		"definition": "xo_b_fire_b_root_n"
+	},
+	"xo_b_root_n_b_air_546": {
+		"x": 44,
+		"y": -69,
+		"definition": "xo_b_root_n_b_air"
+	},
+	"xo_b_air_w_might_547": {
+		"x": 128,
+		"y": -25,
+		"definition": "xo_b_air_w_might"
+	},
+	"xo_b_vigor_b_plate_584": {
+		"x": 162,
+		"y": -25,
+		"definition": "xo_b_vigor_b_plate"
+	},
+	"xo_b_plate_b_dodge_585": {
+		"x": 195,
+		"y": -25,
+		"definition": "xo_b_plate_b_dodge"
+	},
+	"xo_b_dodge_b_fire_586": {
+		"x": 228,
+		"y": -25,
+		"definition": "xo_b_dodge_b_fire"
+	},
+	"b_ring_d_587": {
+		"x": 0,
+		"y": -191,
+		"definition": "b_ring_d"
+	},
+	"b_ring_c_588": {
+		"x": 0,
+		"y": -226,
+		"definition": "b_ring_c"
+	},
+	"b_ring_e_591": {
+		"x": 0,
+		"y": -260,
+		"definition": "b_ring_e"
+	},
+	"b_ring_b_592": {
+		"x": 0,
+		"y": -295,
+		"definition": "b_ring_b"
+	},
+	"arc_bw_a_593": {
+		"x": -228,
+		"y": -25,
+		"definition": "arc_bw_a"
+	},
+	"b_ring_c_649": {
+		"x": -95,
+		"y": -25,
+		"definition": "b_ring_c"
+	},
+	"b_ring_d_650": {
+		"x": -128,
+		"y": -25,
+		"definition": "b_ring_d"
+	},
+	"arc_ib_b_654": {
+		"x": 95,
+		"y": -25,
+		"definition": "arc_ib_b"
+	},
+	"b_ring_b_655": {
+		"x": -162,
+		"y": -25,
+		"definition": "b_ring_b"
+	},
+	"b_ring_e_656": {
+		"x": -195,
+		"y": -25,
+		"definition": "b_ring_e"
+	}
+}

@@ -1,0 +1,3214 @@
+{
+	"w_ring_d": {
+		"title": {
+			"text": "Red Edge",
+			"color": "#e05050",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1% Life Steal",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:fermented_spider_eye"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:life_steal",
+					"value": 0.01,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Never quite sated.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"d_ring_d": {
+		"title": {
+			"text": "Steady Aim",
+			"color": "#7fd16b",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+6% Crit Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:target"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.06,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Hold. Breathe. Loose.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"p_ring_d": {
+		"title": {
+			"text": "Soft Landing",
+			"color": "#5fb8e8",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "-3% Fall Damage Taken",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:hay_block"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.03,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Roll with it.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"f_ring_d": {
+		"title": {
+			"text": "Lucky Find",
+			"color": "#e0a040",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.03 Fortune",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rabbit_foot"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.03,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Right place, right swing.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"o_ring_d": {
+		"title": {
+			"text": "Warded Mind",
+			"color": "#b070e0",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.25 Magic Resistance",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:shield"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_resistance",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Closed doors stay closed.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"i_ring_d": {
+		"title": {
+			"text": "Careful Hands",
+			"color": "#c08a4a",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.25 Mining Efficiency",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_nugget"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.mining_efficiency",
+					"value": 0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Measure twice.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"awakening": {
+		"title": {
+			"text": "Awakening",
+			"color": "white",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2 Max Health\n",
+				"color": "green"
+			},
+			{
+				"text": "+1% Movement Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:nether_star"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.25,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.01,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Every road starts here.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Centre • Origin • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"x_hollowed": {
+		"title": {
+			"text": "Hollowed",
+			"color": "dark_purple",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ In the Foundry: Soul Siphon, Arcane Ward and Hex (see Hollow Sight)\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+4 Max Health\n",
+				"color": "green"
+			},
+			{
+				"text": "+1 Luck\n",
+				"color": "green"
+			},
+			{
+				"text": "+10% Magic Protection\n",
+				"color": "green"
+			},
+			{
+				"text": "+2 Magic Damage (Lodestone)\n",
+				"color": "green"
+			},
+			{
+				"text": "+5% Cooldown Reduction",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:reinforced_deepslate"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.5,
+		"cost": 0,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:magic_protection",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:cooldown_reduction",
+					"value": 0.05,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "It wore your face. Now you wear what it kept.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Capstone • Cannot be learned\n",
+				"color": "dark_aqua"
+			},
+			{
+				"text": "Earned by putting down what waits in the Hollow",
+				"color": "dark_purple"
+			}
+		],
+		"required_mods": [
+			"kskills_perks",
+			"neovitae",
+			"caverns_and_chasms",
+			"lodestone",
+			"apothic_attributes"
+		]
+	},
+	"x_hollow_sight": {
+		"title": {
+			"text": "Hollow Sight",
+			"color": "dark_purple",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Soul Siphon, Arcane Ward and Hex, wherever your path ran\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "+2 Armor\n",
+				"color": "green"
+			},
+			{
+				"text": "+1 Attack Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+4 Max Health\n",
+				"color": "green"
+			},
+			{
+				"text": "Only while the Foundry holds you (locked in its vision)",
+				"color": "gray"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ender_eye"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 0,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "soul_siphon",
+					"level": 1,
+					"while_tags": "wv_occult_foundry",
+					"unless_tags": "gh_escaped"
+				}
+			},
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "arcane_ward",
+					"level": 1,
+					"while_tags": "wv_occult_foundry",
+					"unless_tags": "gh_escaped"
+				}
+			},
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "hex",
+					"level": 1,
+					"while_tags": "wv_occult_foundry",
+					"unless_tags": "gh_escaped"
+				}
+			},
+			{
+				"type": "kskills_perks:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": 2,
+					"operation": "add",
+					"while_tags": "wv_occult_foundry",
+					"unless_tags": "gh_escaped"
+				}
+			},
+			{
+				"type": "kskills_perks:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 1,
+					"operation": "add",
+					"while_tags": "wv_occult_foundry",
+					"unless_tags": "gh_escaped"
+				}
+			},
+			{
+				"type": "kskills_perks:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": 4,
+					"operation": "add",
+					"while_tags": "wv_occult_foundry",
+					"unless_tags": "gh_escaped"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "The Foundry lends you what it took from them.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Capstone • Opens and closes with the vision",
+				"color": "dark_aqua"
+			}
+		],
+		"required_mods": [
+			"kskills_perks",
+			"neovitae",
+			"caverns_and_chasms",
+			"lodestone"
+		]
+	},
+	"x_lens_sight": {
+		"title": {
+			"text": "Lens Sight",
+			"color": "dark_purple",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "✦ Arcane Ward and Hex\n",
+				"color": "light_purple"
+			},
+			{
+				"text": "Only while you look through the Foundry Lens",
+				"color": "gray"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:spyglass"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 0,
+		"rewards": [
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "arcane_ward",
+					"level": 1,
+					"while_tags": [
+						"wv_occult_foundry",
+						"gh_escaped"
+					]
+				}
+			},
+			{
+				"type": "kskills_perks:perk",
+				"data": {
+					"perk": "hex",
+					"level": 1,
+					"while_tags": [
+						"wv_occult_foundry",
+						"gh_escaped"
+					]
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "What you let go of, you only borrow back.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Capstone • Released players, lens on",
+				"color": "dark_aqua"
+			}
+		],
+		"required_mods": [
+			"kskills_perks",
+			"caverns_and_chasms",
+			"lodestone"
+		]
+	},
+	"x_seam_11": {
+		"title": {
+			"text": "Hunter's March",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.5 Attack Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+4% Ranged Resistance\n",
+				"color": "green"
+			},
+			{
+				"text": "+6% Sneaking Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crossbow"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.5,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_resistance",
+					"value": 0.04,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.06,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Where the front gives way to the treeline.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath × Deadeye • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h11_a": {
+		"title": {
+			"text": "Hunter's Stride",
+			"color": "white",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1% Crit Chance\n",
+				"color": "green"
+			},
+			{
+				"text": "+2% Arrow Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:leather_boots"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.01,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warpath × Deadeye • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h11_n": {
+		"title": {
+			"text": "Predator's Instinct",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.75 Attack Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+6% Ranged Resistance\n",
+				"color": "green"
+			},
+			{
+				"text": "+9% Sneaking Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crossbow"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.75,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:ranged_resistance",
+					"value": 0.06,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.09,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "It knows where you will be.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath × Deadeye • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h11_k1": {
+		"title": {
+			"text": "Glass Cannon",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+25% Attack Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+25% Arrow Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "-30% Max Health",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:tnt"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": 0.25,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.25,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": -0.3,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "All the power, none of the padding.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath × Deadeye • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h11_k2": {
+		"title": {
+			"text": "Marked for Death",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+12% Crit Chance\n",
+				"color": "green"
+			},
+			{
+				"text": "+40% Crit Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "-15% Movement Speed",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:skeleton_skull"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_chance",
+					"value": 0.12,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:crit_damage",
+					"value": 0.4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": -0.15,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Whoever lands the first blow lands the last.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Warpath × Deadeye • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"x_seam_16": {
+		"title": {
+			"text": "Scout's Perch",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2 Safe Fall Distance\n",
+				"color": "green"
+			},
+			{
+				"text": "+6% Sneaking Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+2% Movement Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:spyglass"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.06,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Best view on the road.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye × Pathfinder • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h16_a": {
+		"title": {
+			"text": "Lookout's Poise",
+			"color": "white",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2% Arrow Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.01 Jump Strength",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ender_eye"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.02,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.01,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Deadeye × Pathfinder • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h16_n": {
+		"title": {
+			"text": "Longwatch",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4% Projectile Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+9% Sneaking Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+3% Movement Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:ender_pearl"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:projectile_damage",
+					"value": 0.04,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.09,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Patience, then precision.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye × Pathfinder • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h16_k1": {
+		"title": {
+			"text": "Ghost Archer",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+50% Sneaking Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+25% Stealth\n",
+				"color": "green"
+			},
+			{
+				"text": "+20% Arrow Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "-25% Draw Speed",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:phantom_membrane"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.5,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:stealth",
+					"value": 0.25,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": -0.25,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Unseen, unheard, unhurried.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye × Pathfinder • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h16_k2": {
+		"title": {
+			"text": "Snap Shot",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+40% Draw Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+20% Arrow Velocity\n",
+				"color": "green"
+			},
+			{
+				"text": "-15% Arrow Damage",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crossbow"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:draw_speed",
+					"value": 0.4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_velocity",
+					"value": 0.2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": -0.15,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Fast beats pretty.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye × Pathfinder • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"x_seam_17": {
+		"title": {
+			"text": "Trailhead",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2% Movement Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+8% Mount Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+6% Sneaking Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:saddle"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.08,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.06,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "The path forks; the arrows don't.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder × Deadeye • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h17_a": {
+		"title": {
+			"text": "Wayfinder's Patience",
+			"color": "white",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.01 Jump Strength\n",
+				"color": "green"
+			},
+			{
+				"text": "+2% Arrow Damage",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:filled_map"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.01,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.02,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pathfinder × Deadeye • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h17_n": {
+		"title": {
+			"text": "Wayfarer's Wits",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+3% Movement Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+12% Mount Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+9% Sneaking Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:compass"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:mount_speed",
+					"value": 0.12,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.sneaking_speed",
+					"value": 0.09,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Every trail teaches something.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder × Deadeye • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h17_k1": {
+		"title": {
+			"text": "Wanderlust",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+12% Movement Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+15% Terrain Efficiency\n",
+				"color": "green"
+			},
+			{
+				"text": "-6 Max Health",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:compass"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.12,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_efficiency",
+					"value": 0.15,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": -6,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "The road is the reward.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder × Deadeye • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h17_k2": {
+		"title": {
+			"text": "Featherfoot",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+3 Safe Fall Distance\n",
+				"color": "green"
+			},
+			{
+				"text": "-40% Fall Damage Taken\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.08 Jump Strength\n",
+				"color": "green"
+			},
+			{
+				"text": "-20% Attack Damage",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:feather"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.safe_fall_distance",
+					"value": 3,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.fall_damage_multiplier",
+					"value": -0.4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.08,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.attack_damage",
+					"value": -0.2,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Light feet make poor fists.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder × Deadeye • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"x_seam_23": {
+		"title": {
+			"text": "Quarry Road",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2% Movement Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+6% Block Break Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:rail"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.02,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.06,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Dust, gravel, and an honest day.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder × Foreman • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h23_a": {
+		"title": {
+			"text": "Prospector's Road",
+			"color": "white",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.01 Jump Strength\n",
+				"color": "green"
+			},
+			{
+				"text": "+1.5% Mining Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:iron_pickaxe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.01,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.015,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pathfinder × Foreman • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h23_n": {
+		"title": {
+			"text": "Surveyor's Eye",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+3% Movement Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+9% Block Break Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lodestone"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.03,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.09,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Reads the rock like a book.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder × Foreman • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h23_k1": {
+		"title": {
+			"text": "Deepcore Drill",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+40% Mining Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+30% Block Break Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "-10% Movement Speed",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:netherite_pickaxe"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.3,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": -0.1,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Heavy tools, heavy steps.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder × Foreman • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h23_k2": {
+		"title": {
+			"text": "Surveyor's Stride",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+8% Movement Speed\n+30% Movement Efficiency\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.25 Luck\n",
+				"color": "green"
+			},
+			{
+				"text": "-15% Block Break Speed",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:filled_map"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": 0.08,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_efficiency",
+					"value": 0.3,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 0.25,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": -0.15,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Pace it out first. Dig it later.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Pathfinder × Foreman • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"x_seam_29": {
+		"title": {
+			"text": "Deep Delve",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+6% Block Break Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.04 Fortune",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:lantern"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.06,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.04,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Dig far enough and the walls whisper.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman × Occult • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h29_a": {
+		"title": {
+			"text": "Delver's Lantern",
+			"color": "white",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1.5% Mining Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.125 Magic Damage (Lodestone)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:soul_lantern"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": 0.015,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 0.125,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Foreman × Occult • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h29_n": {
+		"title": {
+			"text": "Fortune's Favour",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+9% Block Break Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.06 Fortune",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:amethyst_cluster"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.09,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:fortune",
+					"value": 0.06,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "The vein wants to be found.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman × Occult • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h29_k1": {
+		"title": {
+			"text": "Gambler's Pact",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+1.5 Luck\n",
+				"color": "green"
+			},
+			{
+				"text": "+30% Experience Gained\n",
+				"color": "green"
+			},
+			{
+				"text": "-4 Armor",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:emerald"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.luck",
+					"value": 1.5,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.3,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.armor",
+					"value": -4,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "The house always collects. Eventually.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman × Occult • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h29_k2": {
+		"title": {
+			"text": "Scholar's Burden",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+40% Experience Gained\n",
+				"color": "green"
+			},
+			{
+				"text": "+20% Experience Boost\n",
+				"color": "green"
+			},
+			{
+				"text": "-15% Mining Speed",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:enchanted_book"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:experience_gained",
+					"value": 0.4,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "caverns_and_chasms:experience_boost",
+					"value": 0.2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:mining_speed",
+					"value": -0.15,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Knowledge weighs more than it looks.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Foreman × Occult • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"x_seam_34": {
+		"title": {
+			"text": "Tinkered Rite",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2 Sigil Cost Reduction\n",
+				"color": "green"
+			},
+			{
+				"text": "+4% Block Break Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:redstone_lamp"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:sigil_cost_reduction",
+					"value": 2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.04,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Spellwork with a wrench.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult × Industry • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h34_a": {
+		"title": {
+			"text": "Gearwright's Rite",
+			"color": "white",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.125 Magic Damage (Lodestone)\n",
+				"color": "green"
+			},
+			{
+				"text": "+1.5% XP from Orbs",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:comparator"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 0.125,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:experience",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Occult × Industry • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h34_n": {
+		"title": {
+			"text": "Rite of Gears",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+3 Sigil Cost Reduction\n",
+				"color": "green"
+			},
+			{
+				"text": "+6% Block Break Speed",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:clock"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:sigil_cost_reduction",
+					"value": 3,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.06,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Wound by hand, driven by will.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult × Industry • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h34_k1": {
+		"title": {
+			"text": "Blood Altar",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+30% Sacrifice Yield\n",
+				"color": "green"
+			},
+			{
+				"text": "+25% Spiritus Drops\n",
+				"color": "green"
+			},
+			{
+				"text": "-20% Max Health",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:redstone_block"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:bonus_sacrifice",
+					"value": 30,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:bonus_spiritus",
+					"value": 25,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.max_health",
+					"value": -0.2,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Paid in advance.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult × Industry • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h34_k2": {
+		"title": {
+			"text": "Overclocked Sigils",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "-30% Sigil LP Cost\n",
+				"color": "green"
+			},
+			{
+				"text": "+10% Cooldown Reduction\n",
+				"color": "green"
+			},
+			{
+				"text": "-25% Natural Regeneration",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:repeater"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:sigil_cost_reduction",
+					"value": 30,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:cooldown_reduction",
+					"value": 0.1,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": -0.25,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Past the red line, and humming.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult × Industry • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"x_seam_35": {
+		"title": {
+			"text": "Workshop Sanctum",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+4% Block Break Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+2 Sigil Cost Reduction",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:enchanting_table"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.04,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:sigil_cost_reduction",
+					"value": 2,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Hum of gears, hum of something else.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry × Occult • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h35_a": {
+		"title": {
+			"text": "Workbench Whispers",
+			"color": "white",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+1.5% XP from Orbs\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.125 Magic Damage (Lodestone)",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:crafting_table"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 1.0,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:experience",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 0.125,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Industry × Occult • Minor • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h35_n": {
+		"title": {
+			"text": "Hearth Ritual",
+			"color": "aqua",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+6% Block Break Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "+3 Sigil Cost Reduction",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:soul_campfire"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "goal"
+			}
+		},
+		"size": 1.0,
+		"cost": 2,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": 0.06,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "neovitae:sigil_cost_reduction",
+					"value": 3,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Warm hands, quiet words.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry × Occult • Notable • Cost 2",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h35_k1": {
+		"title": {
+			"text": "Gearwork Mind",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+15% Cooldown Reduction\n",
+				"color": "green"
+			},
+			{
+				"text": "+2 Magic Proficiency\n",
+				"color": "green"
+			},
+			{
+				"text": "-10% Block Break Speed",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:piston"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:cooldown_reduction",
+					"value": 0.15,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_proficiency",
+					"value": 2,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:player.block_break_speed",
+					"value": -0.1,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Every tooth meshes.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry × Occult • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"h35_k2": {
+		"title": {
+			"text": "Hearthbound",
+			"color": "gold",
+			"bold": true
+		},
+		"description": [
+			"",
+			{
+				"text": "+50% Natural Regeneration\n",
+				"color": "green"
+			},
+			{
+				"text": "+1.5 Stamina (slower hunger)\n",
+				"color": "green"
+			},
+			{
+				"text": "+20% Eating Speed\n",
+				"color": "green"
+			},
+			{
+				"text": "-15% Movement Speed",
+				"color": "red"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:campfire"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "challenge"
+			}
+		},
+		"size": 1.25,
+		"cost": 4,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:natural_regeneration",
+					"value": 0.5,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:stamina",
+					"value": 1.5,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:consuming_speed",
+					"value": 0.2,
+					"operation": "multiply_base"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.movement_speed",
+					"value": -0.15,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "Home is where the fire is.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Industry × Occult • Keystone • Cost 4",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_h16_a_h17_a": {
+		"title": {
+			"text": "Lookout's Poise × Wayfinder's Patience",
+			"color": "white",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+2% Arrow Damage\n",
+				"color": "green"
+			},
+			{
+				"text": "+0.01 Jump Strength",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "apothic_attributes:arrow_damage",
+					"value": 0.02,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "minecraft:generic.jump_strength",
+					"value": 0.01,
+					"operation": "add"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Deadeye × Pathfinder • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	},
+	"xo_h34_a_h35_a": {
+		"title": {
+			"text": "Gearwright's Rite × Workbench Whispers",
+			"color": "white",
+			"bold": false
+		},
+		"description": [
+			"",
+			{
+				"text": "+0.125 Magic Damage (Lodestone)\n",
+				"color": "green"
+			},
+			{
+				"text": "+1.5% XP from Orbs",
+				"color": "green"
+			}
+		],
+		"icon": {
+			"type": "item",
+			"data": {
+				"item": "minecraft:chain"
+			}
+		},
+		"frame": {
+			"type": "advancement",
+			"data": {
+				"frame": "task"
+			}
+		},
+		"size": 0.85,
+		"cost": 1,
+		"rewards": [
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "lodestone:magic_damage",
+					"value": 0.125,
+					"operation": "add"
+				}
+			},
+			{
+				"type": "puffish_skills:attribute",
+				"data": {
+					"attribute": "puffish_attributes:experience",
+					"value": 0.015,
+					"operation": "multiply_base"
+				}
+			}
+		],
+		"extra_description": [
+			"",
+			{
+				"text": "A shortcut between two ways of working.\n",
+				"color": "dark_gray",
+				"italic": true
+			},
+			{
+				"text": "Occult × Industry • Crossover • Cost 1",
+				"color": "dark_aqua"
+			}
+		]
+	}
+}

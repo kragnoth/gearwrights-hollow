@@ -7,7 +7,16 @@
 		id: "create:wrench"
 	}
 	id: "5BF0E4E55BAA45E5"
-	images: [ ]
+	images: [{
+		height: 15.1667d
+		image: "gearwrights:textures/gui/quests/gears.png"
+		order: -10
+		position_locked: true
+		rotation: 0.0d
+		width: 32.6667d
+		x: 0.0d
+		y: 0.0d
+	}]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -33,8 +42,8 @@
 				item: { count: 1, id: "create:wrench" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: 0.0d
+			x: -12.0d
+			y: -1.25d
 		}
 		{
 			dependencies: ["4CC9003A2E596184"]
@@ -67,8 +76,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -0.875d
+			x: -9.375d
+			y: -0.125d
 		}
 		{
 			dependencies: ["4CC9003A2E596184"]
@@ -93,8 +102,8 @@
 				item: { count: 1, id: "create:goggles" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 0.875d
+			x: -12.375d
+			y: 1.125d
 		}
 		{
 			dependencies: ["1D3FF85AB21ECA7F"]
@@ -117,8 +126,8 @@
 				item: { count: 1, id: "create:andesite_casing" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -2.625d
+			x: -7.125d
+			y: 0.0d
 		}
 		{
 			dependencies: ["1D3FF85AB21ECA7F"]
@@ -143,8 +152,8 @@
 				item: { count: 1, id: "create:water_wheel" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -0.875d
+			x: -11.375d
+			y: 3.5d
 		}
 		{
 			dependencies: ["1D3FF85AB21ECA7F"]
@@ -178,8 +187,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 0.875d
+			x: -9.0d
+			y: -2.5d
 		}
 		{
 			dependencies: [
@@ -207,8 +216,8 @@
 				item: { count: 1, id: "create:millstone" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: -0.875d
+			x: -4.625d
+			y: 2.25d
 		}
 		{
 			dependencies: [
@@ -236,8 +245,8 @@
 				item: { count: 1, id: "create:mechanical_press" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.875d
+			x: -4.5d
+			y: 0.125d
 		}
 		{
 			dependencies: ["1D3FF85AB21ECA7F"]
@@ -263,8 +272,8 @@
 				item: { count: 1, id: "create:belt_connector" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 2.625d
+			x: -7.375d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -292,8 +301,8 @@
 				item: { count: 1, id: "create:encased_fan" }
 				type: "item"
 			}]
-			x: 8.0d
-			y: -0.875d
+			x: -2.375d
+			y: 2.125d
 		}
 		{
 			dependencies: [
@@ -328,8 +337,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 0.875d
+			x: -2.5d
+			y: -2.0d
 		}
 		{
 			dependencies: [
@@ -357,8 +366,8 @@
 				item: { count: 1, id: "create:blaze_burner" }
 				type: "item"
 			}]
-			x: 10.0d
-			y: 0.0d
+			x: 0.0d
+			y: -0.75d
 		}
 		{
 			dependencies: ["7F704BE48487E60B"]
@@ -386,8 +395,8 @@
 				item: { count: 1, id: "create:brass_ingot" }
 				type: "item"
 			}]
-			x: 12.0d
-			y: -0.875d
+			x: 2.125d
+			y: -1.5d
 		}
 		{
 			dependencies: ["18D84EB3B7A2DBD3"]
@@ -413,8 +422,8 @@
 				item: { count: 1, id: "create:brass_casing" }
 				type: "item"
 			}]
-			x: 14.0d
-			y: -0.875d
+			x: 4.375d
+			y: -1.125d
 		}
 		{
 			dependencies: ["18D84EB3B7A2DBD3"]
@@ -440,8 +449,8 @@
 				item: { count: 1, id: "create:electron_tube" }
 				type: "item"
 			}]
-			x: 14.0d
-			y: 0.875d
+			x: 3.625d
+			y: -3.625d
 		}
 		{
 			dependencies: [
@@ -469,8 +478,8 @@
 				item: { count: 1, id: "create:deployer" }
 				type: "item"
 			}]
-			x: 16.0d
-			y: -2.625d
+			x: 6.25d
+			y: -3.5d
 		}
 		{
 			dependencies: ["7A4A46A438D5138B"]
@@ -485,7 +494,7 @@
 					type: "random"
 				}
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:foreman 1"
 					id: "34CA966A10768120"
 					permission_level: 2
 					silent: true
@@ -499,8 +508,8 @@
 				item: { count: 1, id: "create:precision_mechanism" }
 				type: "item"
 			}]
-			x: 18.0d
-			y: -1.75d
+			x: 8.75d
+			y: -3.75d
 		}
 		{
 			dependencies: [
@@ -529,8 +538,8 @@
 				item: { count: 1, id: "create:mechanical_crafter" }
 				type: "item"
 			}]
-			x: 16.0d
-			y: -0.875d
+			x: 6.625d
+			y: -1.5d
 		}
 		{
 			dependencies: ["1582F2BAEEC13269"]
@@ -557,8 +566,8 @@
 				item: { count: 1, id: "create:crushing_wheel" }
 				type: "item"
 			}]
-			x: 18.0d
-			y: 0.0d
+			x: 9.0d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -594,8 +603,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 0.875d
+			x: 8.25d
+			y: 3.0d
 		}
 		{
 			dependencies: ["00E2BA4FA89B0FA6"]
@@ -633,8 +642,8 @@
 					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 0.875d
+			x: 5.875d
+			y: 0.625d
 		}
 		{
 			dependencies: [
@@ -662,8 +671,8 @@
 				item: { count: 1, id: "create:mechanical_arm" }
 				type: "item"
 			}]
-			x: 20.0d
-			y: -1.75d
+			x: 12.0d
+			y: 0.75d
 		}
 		{
 			dependencies: ["5A578CF49600D837"]
@@ -701,8 +710,8 @@
 					type: "item"
 				}
 			]
-			x: 20.0d
-			y: 0.0d
+			x: 11.625d
+			y: -4.75d
 		}
 		{
 			dependencies: ["1F3B0FA167BF8B66"]
@@ -728,8 +737,8 @@
 				item: { count: 1, id: "create:copper_backtank" }
 				type: "item"
 			}]
-			x: 18.0d
-			y: 1.75d
+			x: 7.75d
+			y: 0.5d
 		}
 		{
 			dependencies: ["00E2BA4FA89B0FA6"]
@@ -755,8 +764,8 @@
 				item: { count: 1, id: "createdeco:yellow_industrial_iron_lamp" }
 				type: "item"
 			}]
-			x: 16.0d
-			y: 2.625d
+			x: 3.375d
+			y: 2.875d
 		}
 		{
 			dependencies: [
@@ -770,7 +779,7 @@
 			id: "643F841BEB11A18B"
 			rewards: [
 				{
-					command: "/puffish_skills points add {p} kskills:skill_tree 1"
+					command: "/puffish_skills points add {p} kskills:industry 1"
 					id: "1EC5198CBD48A6AE"
 					permission_level: 2
 					silent: true
@@ -810,8 +819,8 @@
 					type: "item"
 				}
 			]
-			x: 20.0d
-			y: 1.75d
+			x: 11.75d
+			y: -2.25d
 		}
 	]
 }

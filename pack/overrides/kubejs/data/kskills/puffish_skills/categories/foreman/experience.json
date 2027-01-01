@@ -1,0 +1,59 @@
+{
+	"level_limit": 40,
+	"experience_per_level": {
+		"type": "expression",
+		"data": {
+			"expression": "18 + level * 6"
+		}
+	},
+	"sources": [
+		{
+			"type": "puffish_skills:mine_block",
+			"data": {
+				"variables": {
+					"hard": {
+						"operations": [
+							{
+								"type": "get_mined_block_state"
+							},
+							{
+								"type": "get_block"
+							},
+							{
+								"type": "get_hardness"
+							}
+						],
+						"fallback": 0
+					},
+					"ore": {
+						"operations": [
+							{
+								"type": "get_mined_block_state"
+							},
+							{
+								"type": "get_block"
+							},
+							{
+								"type": "puffish_skills:test",
+								"data": {
+									"block": "#c:ores"
+								}
+							}
+						],
+						"fallback": 0
+					}
+				},
+				"experience": [
+					{
+						"condition": "hard > 0",
+						"expression": "min(hard, 5) * 0.2"
+					},
+					{
+						"condition": "ore > 0",
+						"expression": "4"
+					}
+				]
+			}
+		}
+	]
+}

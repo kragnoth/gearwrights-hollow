@@ -10,7 +10,7 @@
 	quest.09B0A9A33A74B374.quest_desc: ["&6Welcome, wanderer.", "The world is old, hungry, and full of gears, ghosts and things that should stay buried.", "The villages you find have mostly gone quiet. Burnt shells, empty hamlets, the odd waystone left standing. Someone lived well here once.", "Click the checkmark when you're ready to begin."]
 	quest.6CBDDBA7400112B7.title: "Wake the Wheel"
 	quest.6CBDDBA7400112B7.quest_subtitle: "Spend your first point"
-	quest.6CBDDBA7400112B7.quest_desc: ["Open the &6Skill Tree&r (default key &eK&r) and spend your starting point.", "Seven disciplines, one wheel: &7Bulwark&r, &cWarpath&r, &aDeadeye&r, &bPathfinder&r, &6Foreman&r, &5Occult&r and &6Industry&r.", "Every level earns more points, and many quest milestones hand out more. Choose your path."]
+	quest.6CBDDBA7400112B7.quest_desc: ["Open your &6skill trees&r (default key &eK&r). There is one point to spend in each.", "&7Bulwark&r, &cWarpath&r, &aDeadeye&r, &bPathfinder&r, &6Foreman&r, &5Occult&r and &6Industry&r each level up by doing their own kind of work: mine and the Foreman learns, shoot and the Deadeye does.", "&dThe Hollow Wheel&r grows slowly with everything, and holds skills for two trades at once. Many quests hand out points too."]
 	quest.51A51D42AFB7F6CC.title: "Workbench"
 	quest.51A51D42AFB7F6CC.quest_subtitle: "Everything starts on a table"
 	quest.51A51D42AFB7F6CC.quest_desc: ["Wood in, tools out. Craft a crafting table.", "Trees are thinner on the ground than you remember. Plant what you cut."]
@@ -78,7 +78,7 @@
 	quest.5C314A044EB796F4.quest_desc: ["Every new food you eat raises your maximum health (Spice of Life: Carrot Edition). The book tracks what you've tried. Cook widely."]
 	quest.1D2D1B253C070038.title: "Head Chef"
 	quest.1D2D1B253C070038.quest_subtitle: "A kitchen worth the name"
-	quest.1D2D1B253C070038.quest_desc: ["A working kitchen: pot, stove and a proper field of rich soil. The &6Foreman&r branch of the skill tree likes a well-fed crew."]
+	quest.1D2D1B253C070038.quest_desc: ["A working kitchen: pot, stove and a proper field of rich soil. A point for the &7Bulwark&r tree: a well-fed crew stands longer."]
 	chapter.17EF47503A06BF01.title: "Seed and Sprocket"
 	chapter.17EF47503A06BF01.chapter_subtitle: ["Cog \\& Cultivar: crop genetics and breeding"]
 	quest.14CF30178E4475A0.title: "Something to Climb"
@@ -205,7 +205,7 @@
 	quest.5963DB0E92299570.quest_desc: ["Find the proving grounds, where the research staff tested their gear underground, and survive what they left running. The vaults still open for a trial key."]
 	quest.63BEA6A674BACF06.title: "Pathfinder"
 	quest.63BEA6A674BACF06.quest_subtitle: "Seen it all, almost"
-	quest.63BEA6A674BACF06.quest_desc: ["You've walked the ruins and the proving grounds. The &bPathfinder&r branch of the skill tree rewards exactly this."]
+	quest.63BEA6A674BACF06.quest_desc: ["You've walked the ruins and the proving grounds. The &bPathfinder&r skill tree rewards exactly this."]
 	chapter.5AB79DC7FAD446F7.title: "Marks of the Maker"
 	chapter.5AB79DC7FAD446F7.chapter_subtitle: ["Hallmarked: quality, inlays and found gear"]
 	quest.6CFFD5378624442A.title: "Every Forged Thing"
@@ -349,7 +349,7 @@
 	quest.7A4A46A438D5138B.quest_desc: ["A deployer uses whatever it holds: places blocks, clicks items, applies tools. It's half of sequenced assembly."]
 	quest.5A578CF49600D837.title: "Precision Mechanism"
 	quest.5A578CF49600D837.quest_subtitle: "The peak of the craft"
-	quest.5A578CF49600D837.quest_desc: ["Sequenced assembly: a golden sheet passes under deployers and presses, cogwheel, large cogwheel and iron nugget, five times round. Some come out scrap.", "The &6Industry&r branch of the skill tree makes your machines hum faster."]
+	quest.5A578CF49600D837.quest_desc: ["Sequenced assembly: a golden sheet passes under deployers and presses, cogwheel, large cogwheel and iron nugget, five times round. Some come out scrap.", "A point for the &6Foreman&r tree, and the &6Industry&r tree makes your machines hum faster."]
 	quest.1582F2BAEEC13269.title: "Mechanical Crafters"
 	quest.1582F2BAEEC13269.quest_subtitle: "A table as big as you need"
 	quest.1582F2BAEEC13269.quest_desc: ["Crafters link into big grids for recipes too large for any table: crushing wheels, the flywheels of late Create."]
@@ -570,7 +570,7 @@
 	quest.1043FBC3EE5F85BB.quest_desc: ["An iron sword forged with a filled gem. It hits harder the more spiritus you carry."]
 	quest.6678398A93730B68.title: "Master Ritual"
 	quest.6678398A93730B68.quest_subtitle: "Stones in the right places"
-	quest.6678398A93730B68.quest_desc: ["Ritual stones around a master stone, inscribed with the scribe tools, form a ritual. Activate with a crystal.", "The &5Occult&r branch of the skill tree turns this power on yourself."]
+	quest.6678398A93730B68.quest_desc: ["Ritual stones around a master stone, inscribed with the scribe tools, form a ritual. Activate with a crystal.", "The &5Occult&r skill tree turns this power on yourself."]
 	quest.6DE4A25BC52F5DCB.title: "Activation Crystal"
 	quest.6DE4A25BC52F5DCB.quest_subtitle: "The key to every ritual"
 	quest.6DE4A25BC52F5DCB.quest_desc: ["A lava crystal in the altar. It starts rituals and pays their EV."]
