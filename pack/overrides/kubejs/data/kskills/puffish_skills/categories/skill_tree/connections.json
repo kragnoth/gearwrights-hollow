@@ -3056,6 +3056,18 @@
 			[
 				"b_stealth_101",
 				"b_magprot_110"
+			],
+			[
+				"p_sneak_k_264",
+				"p_thief_1"
+			],
+			[
+				"p_thief_1",
+				"p_thief_2"
+			],
+			[
+				"p_thief_2",
+				"p_thief_3"
 			]
 		]
 	}

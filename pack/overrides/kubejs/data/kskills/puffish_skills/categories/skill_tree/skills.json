@@ -3294,5 +3294,20 @@
 		"x": -40,
 		"y": -308,
 		"definition": "b_ring_e"
+	},
+	"p_thief_1": {
+		"x": 501,
+		"y": 573,
+		"definition": "p_thief_1"
+	},
+	"p_thief_2": {
+		"x": 524,
+		"y": 599,
+		"definition": "p_thief_2"
+	},
+	"p_thief_3": {
+		"x": 547,
+		"y": 625,
+		"definition": "p_thief_3"
 	}
 }
